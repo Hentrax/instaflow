@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The culinary ambition of a feline is always met with a bit of... 'flair.' 🥞🐈 Who knew pancake flipping was a contact sport? #catchef #kitchenchaos #pancakefail #felineculinary #cookingfail #funnycats"
+  "tiktok_text": "The culinary ambition of a feline is always met with a bit of... 'flair.' 🥞🐈 Who knew pancake flipping was a contact sport? #catchef #kitchenchaos #pancakefail #felineculinary #cookingfail #funnycats",
+  "instagram_tried": true,
+  "instagram_media_id": "18124252201942404",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18652546270007950",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0b24c15d4376bde3ce5ad9",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
