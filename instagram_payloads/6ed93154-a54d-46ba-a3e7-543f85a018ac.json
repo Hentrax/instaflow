@@ -1,0 +1,43 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "6ed93154-a54d-46ba-a3e7-543f85a018ac",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_05.jpg"
+  ],
+  "caption": "Finalizing the blueprint for Raw Signal.\n\nScrubbing through the archives with Julian to pin down our spots. \n\nWe’re moving into the scouting phase now. \n\nEverything is starting to feel real. 🦾",
+  "next_time": 1796218200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_fb_reel_242.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_story_slide_242_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6ed93154_slide_242_05.jpg"
+  ],
+  "threads_caption": "Finalizing the blueprint for Raw Signal.\n\nScrubbing through the archives with Julian to pin down our spots. \n\nWe’re moving into the scouting phase now. \n\nEverything is starting to feel real. 🦾",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
