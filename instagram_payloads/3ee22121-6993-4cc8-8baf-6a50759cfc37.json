@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "This model rebuilds the famous time-travel sequence from Back to the Future where the DeLorean hits 88 mph. The scale model features a gleaming stainless-steel finish and a period-accurate 1985 interior, capturing the exact moment of temporal displacement. It’s fascinating how quickly the 'future' can become a bit dusty."
+  "tiktok_text": "This model rebuilds the famous time-travel sequence from Back to the Future where the DeLorean hits 88 mph. The scale model features a gleaming stainless-steel finish and a period-accurate 1985 interior, capturing the exact moment of temporal displacement. It’s fascinating how quickly the 'future' can become a bit dusty.",
+  "instagram_tried": true,
+  "instagram_media_id": "17915673951378681",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17880596655650923",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0c3fa4f3fb620256406a6d",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
