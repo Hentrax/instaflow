@@ -1,0 +1,34 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "c76067e1-4b03-46f8-b81f-8b17a6d8dcfe",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_02.jpg"
+  ],
+  "caption": "Scouting for Raw Signal is finally over for today.\n\nThe warehouse was exhausting. \nThe city is much quieter from my balcony.\nA misting Pulse-Cup is the only way to end a productive day. 🌃",
+  "next_time": 1796244300,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_02.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_fb_reel_245.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_story_slide_245_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_c76067e1_slide_245_02.jpg"
+  ],
+  "threads_caption": "Scouting for Raw Signal is finally over for today.\n\nThe warehouse was exhausting. \nThe city is much quieter from my balcony.\nA misting Pulse-Cup is the only way to end a productive day. 🌃",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
