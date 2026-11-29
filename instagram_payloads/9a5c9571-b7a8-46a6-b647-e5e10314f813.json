@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Built a jungle ruin level out of sculpted clay today. That Growth Orb really took things to a new scale!"
+  "tiktok_text": "Built a jungle ruin level out of sculpted clay today. That Growth Orb really took things to a new scale!",
+  "instagram_tried": true,
+  "instagram_media_id": "18111829763217266",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18189446830422637",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0be7f75d138ae0a850bbc9",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
