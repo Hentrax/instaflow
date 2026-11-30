@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The bobsleigh had other plans for the ski lift station today! 🏎️❄️\n\n#miniatureworld #wintersports #modelmaking"
+  "tiktok_text": "The bobsleigh had other plans for the ski lift station today! 🏎️❄️\n\n#miniatureworld #wintersports #modelmaking",
+  "instagram_tried": true,
+  "instagram_media_id": "17957433399290743",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18116238587521472",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0d2e7611708d9fc88f1745",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
