@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I was merely inspecting the structural integrity of the sidewalk. It is not like I panicked at all. 💅🐾\n\n#streetart #catlife #opticalillusion #shibuyastreet #funnycats"
+  "tiktok_text": "I was merely inspecting the structural integrity of the sidewalk. It is not like I panicked at all. 💅🐾\n\n#streetart #catlife #opticalillusion #shibuyastreet #funnycats",
+  "instagram_tried": true,
+  "instagram_media_id": "17969550321078318",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18111739136260445",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0dae01935a1cc47edd4290",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
