@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I finally finished 'Neo-Luxor.' I spent nearly 730 days meticulously gluing every piece of card and painting every single window to capture that specific Art Deco grandeur. You can see the individual textures of the balsa wood and the weathered plaster on the skyscrapers—it’s a piece of my soul on a table. Well, it was, until the 'little' visitors decided to have a bit too much fun. Watch until the end to see my literal heart break in real-time. 💔"
+  "tiktok_text": "I finally finished 'Neo-Luxor.' I spent nearly 730 days meticulously gluing every piece of card and painting every single window to capture that specific Art Deco grandeur. You can see the individual textures of the balsa wood and the weathered plaster on the skyscrapers—it’s a piece of my soul on a table. Well, it was, until the 'little' visitors decided to have a bit too much fun. Watch until the end to see my literal heart break in real-time. 💔",
+  "instagram_tried": true,
+  "instagram_media_id": "17914906710663675",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18103027160207086",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0d9151a5e8535973db7a74",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
