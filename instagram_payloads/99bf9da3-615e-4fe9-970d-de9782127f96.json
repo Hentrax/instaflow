@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "99bf9da3-615e-4fe9-970d-de9782127f96",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_99bf9da3_video_7374.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Près de 52 % des fonctionnalités d'IA déployées par les entreprises échouent en production, alors qu'elles avaient réussi leurs tests internes. 🚨\n\nLe problème est que les listes de contrôle classiques ne suffisent plus face à des systèmes dynamiques où les modèles, les prompts et les permissions changent sans cesse. Pour sécuriser les données, les experts préconisent des tests de 'chemins de défaillance' : des scénarios concrets pour prouver que les limites de confidentialité sont réellement respectées. Il faut par exemple vérifier que le contenu public n'influence jamais le contexte privé, une faille déjà observée dans certains outils de messagerie. Il est aussi crucial de s'assurer que lorsqu'un utilisateur refuse l'entraînement, ses données ne s'écoulent pas vers des pipelines internes cachés. Enfin, les agents IA doivent être testés pour éviter qu'ils n'agissent au-delà de leur mission initiale à cause d'instructions ambiguës. Cette méthode est cruciale pour les développeurs et les responsables de la confidentialité qui doivent transformer la sécurité en une discipline de déploiement continue.\n\nSource : VentureBeat\n\n#IA #Confidentialité #Cybersécurité #LLM",
+  "next_time": 1796299200,
+  "storage": "release",
+  "threads_caption": "Près de 52 % des fonctionnalités d'IA déployées par les entreprises échouent en production, alors qu'elles avaient réussi leurs tests internes. 🚨\n\nLe problème est que les listes de contrôle classiques ne suffisent plus face à des systèmes dynamiques où les modèles, les prompts et les permissions changent sans cesse.\n\nSource : VentureBeat\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
