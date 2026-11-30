@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "b6ab9855-ae5e-40c4-9011-cb0a288a22fe",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_b6ab9855_video_219.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "There is a certain stillness in the desert, yet every grain of sand seems to tell a story of a journey. Sometimes, I think the merchant is just waiting for the next caravan to arrive.",
+  "next_time": 1796655600,
+  "storage": "release",
+  "threads_caption": "There is a certain stillness in the desert, yet every grain of sand seems to tell a story of a journey. Sometimes, I think the merchant is just waiting for the next caravan to arrive.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "There is a certain stillness in the desert, yet every grain of sand seems to tell a story of a journey. Sometimes, I think the merchant is just waiting for the next caravan to arrive."
+}
