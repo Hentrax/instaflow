@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The Bengal thinks he’s a sophisticated heist mastermind, but the loot just wants to be free. 🐆🍪 #BengalCat #KitchenHeist #CatLogic #FoodieFeline #GravityIsOptional #WildFeline"
+  "tiktok_text": "The Bengal thinks he’s a sophisticated heist mastermind, but the loot just wants to be free. 🐆🍪 #BengalCat #KitchenHeist #CatLogic #FoodieFeline #GravityIsOptional #WildFeline",
+  "instagram_tried": true,
+  "instagram_media_id": "18063112058799935",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18139670980635665",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0f00aa81a3e68d41341ebf",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
