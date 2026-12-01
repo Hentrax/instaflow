@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "b13a926d-642d-40da-a7e1-5ea556b852ca",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_b13a926d_video_7426.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Anthropic a découvert une faille théorique dans les systèmes de chiffrement censés résister aux futurs ordinateurs quantiques. 🔐\n\nPour protéger nos données, les États migrent vers la cryptographie « post-quantique », notamment les standards ML-KEM et ML-DSA basés sur des réseaux euclidiens. En utilisant un modèle Claude interne, le laboratoire a identifié un algorithme capable de résoudre ces problèmes mathématiques plus efficacement que les méthodes connues. Cette faille est toutefois qualifiée de « galactique » : elle ne devient rapide que pour des tailles de problèmes irréalistes, bien au-delà de ce qui est utilisé aujourd'hui. Pour valider cette découverte, Anthropic a fait traduire les théorèmes dans Lean 4, un logiciel qui vérifie mathématiquement chaque étape de la démonstration. Anthropic précise que la méthode reste bien trop lente pour constituer une menace pratique immédiate, bien qu'elle réduise la confiance à long terme dans ces standards. Cette étude est cruciale pour les cryptographes et les responsables de la sécurité gouvernementale qui doivent choisir les protocoles de protection pour les infrastructures critiques.\n\nSources : Numerama · Technology Review\n\n#IA #Cybersécurité #Anthropic #Cryptographie #Quantique",
+  "next_time": 1796144400,
+  "storage": "release",
+  "threads_caption": "Anthropic a découvert une faille théorique dans les systèmes de chiffrement censés résister aux futurs ordinateurs quantiques. 🔐\n\nPour protéger nos données, les États migrent vers la cryptographie « post-quantique », notamment les standards ML-KEM et ML-DSA basés sur des réseaux euclidiens.\n\nSources : Numerama · Technology Review\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
