@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A quiet corner of the kitchen has become a bustling miniature community. It’s quite the view from the spice rack, though the residents might find the local weather a bit... piquantly intense today."
+  "tiktok_text": "A quiet corner of the kitchen has become a bustling miniature community. It’s quite the view from the spice rack, though the residents might find the local weather a bit... piquantly intense today.",
+  "instagram_tried": true,
+  "instagram_media_id": "18119816207164933",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18095761253207739",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0e7f94a097325632d822d7",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
