@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "ff9014bb-1c03-4066-b415-86d23cd6cf95",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_ff9014bb_video_200.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A bit of a drizzle in the village square today. It’s always a bit of a surprise when the local sky decides to let loose so... directly. 🌧️✨",
+  "next_time": 1796742000,
+  "storage": "release",
+  "threads_caption": "A bit of a drizzle in the village square today. It’s always a bit of a surprise when the local sky decides to let loose so... directly. 🌧️✨",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A bit of a drizzle in the village square today. It’s always a bit of a surprise when the local sky decides to let loose so... directly. 🌧️✨"
+}
