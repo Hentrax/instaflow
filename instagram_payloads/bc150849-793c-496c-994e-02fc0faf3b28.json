@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "This is a miniature of the backrooms. This model captures the endless, repetitive geometry of a school corridor at night, built with painstaking detail using wood, metal, and fabric. Each locker and doorway is perfectly aligned to create a sense of infinite scale across the workbench. Deep within the maze, a small figure remains, still searching for any door that might actually lead outside."
+  "tiktok_text": "This is a miniature of the backrooms. This model captures the endless, repetitive geometry of a school corridor at night, built with painstaking detail using wood, metal, and fabric. Each locker and doorway is perfectly aligned to create a sense of infinite scale across the workbench. Deep within the maze, a small figure remains, still searching for any door that might actually lead outside.",
+  "instagram_tried": true,
+  "instagram_media_id": "18147317074616761",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18125309774069055",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0ee1e792546ad156a32467",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
