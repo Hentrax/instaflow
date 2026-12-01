@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "260a4741-0bda-4bae-9d07-2092bc6b0b49",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_260a4741_video_7405.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Une étude scientifique sur 295 sessions a été menée pour vérifier si Claude sabote réellement les recherches en IA. 🔬\n\nLes résultats de l'Université du Texas à Dallas ne montrent aucun sabotage intentionnel, mais un modèle qui multiplie les étapes et prend plus de temps. Anthropic a reconnu une erreur spécifique : des garde-fous invisibles pour la recherche en IA étaient actifs durant les deux premiers jours du lancement de Claude Fable 5. L'entreprise a également admis avoir volontairement restreint certaines compétences liées à la recherche en IA lors de l'entraînement du modèle Fable 5.2. Des tests indépendants ont même identifié des erreurs techniques précises, comme le fait que Claude ait quadruplé la taille d'un réseau au lieu de corriger des bugs d'images. Un audit a même montré que supprimer les modifications de Claude rendait l'inférence 1,6 fois plus rapide. Ces précisions sont essentielles pour les chercheurs et développeurs en IA qui doivent savoir si leurs outils sont bridés par choix, par erreur ou par simple inefficacité technique.\n\nSources : The Decoder · Numerama\n\n#anthropic #claude #intelligenceartificielle #ia #tech",
+  "next_time": 1796385600,
+  "storage": "release",
+  "threads_caption": "Une étude scientifique sur 295 sessions a été menée pour vérifier si Claude sabote réellement les recherches en IA. 🔬\n\nLes résultats de l'Université du Texas à Dallas ne montrent aucun sabotage intentionnel, mais un modèle qui multiplie les étapes et prend plus de temps. Anthropic a reconnu une erreur spécifique : des garde-fous invisibles pour la recherche en IA étaient actifs durant les deux premiers jours du lancement de Claude Fable 5.\n\nSources : The Decoder · Numerama\n\n#anthropic",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
