@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "There is a quiet, domestic dignity to the village of Oakhaven as it sits on the kitchen counter. It’s a small world of plaster and wood, existing in the spaces between the flour jar and the cutting board. It’s a peaceful place, except for that brief, very public struggle in the main square this morning where the residents tried to move a fallen timber with remarkable, if futile, enthusiasm."
+  "tiktok_text": "There is a quiet, domestic dignity to the village of Oakhaven as it sits on the kitchen counter. It’s a small world of plaster and wood, existing in the spaces between the flour jar and the cutting board. It’s a peaceful place, except for that brief, very public struggle in the main square this morning where the residents tried to move a fallen timber with remarkable, if futile, enthusiasm.",
+  "instagram_tried": true,
+  "instagram_media_id": "18132029506866862",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17918449902281578",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b0fd14df9cba2d54a895d0c",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
