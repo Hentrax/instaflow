@@ -1,0 +1,37 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "684748ea-f561-499b-9abc-5f89f9167fe3",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_03.jpg"
+  ],
+  "caption": "Found the \"Raw Signal\" textures in a forgotten corner of the mid-levels.\n\nThe mood board is finally complete. \nJust what we needed for the campaign. 🏗️",
+  "next_time": 1796467500,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_fb_reel_249.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_story_slide_249_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_684748ea_slide_249_03.jpg"
+  ],
+  "threads_caption": "Found the \"Raw Signal\" textures in a forgotten corner of the mid-levels.\n\nThe mood board is finally complete. \nJust what we needed for the campaign. 🏗️",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
