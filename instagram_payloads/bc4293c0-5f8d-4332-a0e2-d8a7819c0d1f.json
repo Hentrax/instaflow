@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "bc4293c0-5f8d-4332-a0e2-d8a7819c0d1f",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_bc4293c0_slide_248_00.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Morning silence is my favorite luxury. ☕️\n\nThe city is still waking up.\nFinally catching my breath after a busy few days.\nJust me and the mist.",
+  "next_time": 1796373000,
+  "storage": "release",
+  "threads_caption": "Morning silence is my favorite luxury. ☕️\n\nThe city is still waking up.\nFinally catching my breath after a busy few days.\nJust me and the mist.",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
