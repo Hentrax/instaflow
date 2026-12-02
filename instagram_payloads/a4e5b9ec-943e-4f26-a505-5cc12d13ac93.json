@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "a4e5b9ec-943e-4f26-a505-5cc12d13ac93",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_06.jpg"
+  ],
+  "caption": "SpaceX va saturer l'orbite terrestre avec 1 million de satellites pour booster l'IA 🚀\n\nLa FCC a donné son feu vert à SpaceX pour le projet \"Starmind\". L'idée ? Transformer l'espace en immense centre de données pour alimenter les futurs besoins de calcul de l'intelligence artificielle. Mais cette ambition se heurte à une opposition massive des astronomes qui craignent une pollution lumineuse et radio sans précédent, rendant le ciel nocturne presque illisible. 🌌🛰️⚠️\n\nCette infrastructure change la donne pour les chercheurs en IA et les astronomes qui luttent pour préserver le ciel.\n\nSource : Numerama\n\n#IA #SpaceX #Astronomie #Technologie #Espace #Innovation",
+  "next_time": 1796472000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_slide_7494_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_fb_reel_7494.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_story_slide_7494_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_story_slide_7494_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_story_slide_7494_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_story_slide_7494_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_story_slide_7494_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_story_slide_7494_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a4e5b9ec_story_slide_7494_06.jpg"
+  ],
+  "threads_caption": "SpaceX va saturer l'orbite terrestre avec 1 million de satellites pour booster l'IA 🚀\n\nLa FCC a donné son feu vert à SpaceX pour le projet \"Starmind\". L'idée ? Transformer l'espace en immense centre de données pour alimenter les futurs besoins de calcul de l'intelligence artificielle. Mais cette ambition se heurte à une opposition massive des astronomes qui craignent une pollution lumineuse et radio sans précédent, rendant le ciel nocturne presque illisible.\n\nSource : Numerama\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
