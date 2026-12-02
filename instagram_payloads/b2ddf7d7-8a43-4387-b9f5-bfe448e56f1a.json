@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "b2ddf7d7-8a43-4387-b9f5-bfe448e56f1a",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_b2ddf7d7_video_7449.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Amazon lance Ergo, un modèle d'IA à poids ouverts capable de générer jusqu'à 2 200 tokens par seconde. 🚀\n\nCe modèle de 1,1 billion de paramètres est conçu spécifiquement pour le développement logiciel et les flux de travail complexes en entreprise. Il tourne sur les puces Trainium3 d'Amazon, ce qui lui permet d'être jusqu'à 19 fois plus rapide que Claude Opus 5.5 en mode Turbo. Sur les tests de code, Ergo surpasse même plusieurs modèles propriétaires actuels, tout en étant bien plus efficace en termes de calcul. En proposant des poids ouverts, Amazon permet aux entreprises de faire tourner l'IA sur leurs propres serveurs pour protéger leurs données confidentielles. Le modèle est disponible sur Hugging Face, mais sa licence restreint les revendeurs dont le chiffre d'affaires dépasse 20 millions de dollars. C'est une solution idéale pour les développeurs et les responsables informatiques qui veulent automatiser des tâches complexes sans dépendre d'un fournisseur externe.\n\nSources : VentureBeat · The Decoder · TechCrunch\n\n#Amazon #IA #Ergo #MachineLearning #CloudComputing",
+  "next_time": 1796454000,
+  "storage": "release",
+  "threads_caption": "Amazon lance Ergo, un modèle d'IA à poids ouverts capable de générer jusqu'à 2 200 tokens par seconde. 🚀\n\nCe modèle de 1,1 billion de paramètres est conçu spécifiquement pour le développement logiciel et les flux de travail complexes en entreprise. Il tourne sur les puces Trainium3 d'Amazon, ce qui lui permet d'être jusqu'à 19 fois plus rapide que Claude Opus 5.5 en mode Turbo.\n\nSources : VentureBeat · The Decoder · TechCrunch\n\n#Amazon",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
