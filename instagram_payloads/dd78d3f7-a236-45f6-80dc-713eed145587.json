@@ -5,7 +5,7 @@
   "media_type": "VIDEO",
   "image_url": null,
   "caption": "Mistral lance des outils pour identifier les contenus générés par l'IA. 🔍\n\nIls combinent le tatouage numérique, invisible pour l'humain, et les métadonnées selon la norme C2PA. Leur technologie « Keyrings » permet d'intégrer ces signaux sans dégrader la qualité ou la diversité du texte. Le détecteur associé, TextOrca, atteint un taux de détection de 91 à 95 % avec très peu de faux positifs. Le système est conçu pour fonctionner avec les techniques d'accélération d'inférence sans perte de performance. La fonction est activée par défaut sur Vibe, disponible en option pour l'API et le Studio, avec une page de vérification publique. Cela aide les créateurs de contenu, les entreprises et les régulateurs à garantir la transparence et la conformité avec l'IA Act européen.\n\nSources : Mistral\n\n#IA #Mistral #Transparence #IAAct #Watermarking",
-  "next_time": 1796540400,
+  "next_time": 1796558400,
   "storage": "release",
   "threads_caption": "Mistral lance des outils pour identifier les contenus générés par l'IA. 🔍\n\nIls combinent le tatouage numérique, invisible pour l'humain, et les métadonnées selon la norme C2PA. Leur technologie « Keyrings » permet d'intégrer ces signaux sans dégrader la qualité ou la diversité du texte. Le détecteur associé, TextOrca, atteint un taux de détection de 91 à 95 % avec très peu de faux positifs.\n\nSources : Mistral\n\n#IA",
   "schedule": {
