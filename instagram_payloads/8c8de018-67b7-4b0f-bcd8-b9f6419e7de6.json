@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "8c8de018-67b7-4b0f-bcd8-b9f6419e7de6",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_8c8de018_video_1414.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Took the keys, took the whip. The chairs weren't invited to the party. 😼💨\n\n#GTA6 #GTAVI #GTA",
+  "next_time": 1796918400,
+  "storage": "release",
+  "threads_caption": "Took the keys, took the whip. The chairs weren't invited to the party.\n\n😼💨 #GTA6",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Took the keys, took the whip. The chairs weren't invited to the party. 😼💨\n\n#GTA6 #GTAVI #GTA"
+}
