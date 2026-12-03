@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "017f72a7-7a40-4e2e-980f-4d2468dbe732",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_06.jpg"
+  ],
+  "caption": "L'IA menace de briser nos codes secrets : les agences de cybersécurité passent à l'alerte maximale 🔐\n\nFace à la progression fulgurante de l'IA, les agences américaines et l'agence allemande BSI appellent à une transition urgente vers le chiffrement \"post-quantique\". Les modèles d'IA deviennent capables de résoudre les calculs complexes qui protègent nos données privées. Des géants comme Google, Microsoft et OpenAI soutiennent déjà ce mouvement pour contrer la stratégie \"récolter maintenant, décrypter plus tard\". 🛡️💻🚀\n\nPour les responsables de la cybersécurité et les administrateurs systèmes : il est temps d'anticiper le remplacement des standards actuels pour éviter une obsolescence totale de vos protections.\n\nSources : The Decoder\n\n#IntelligenceArtificielle #Cybersécurité #Cryptographie #PQC #Cloudflare #BSI #NSA",
+  "next_time": 1796367600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_slide_7565_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_fb_reel_7565.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_story_slide_7565_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_story_slide_7565_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_story_slide_7565_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_story_slide_7565_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_story_slide_7565_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_story_slide_7565_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_017f72a7_story_slide_7565_06.jpg"
+  ],
+  "threads_caption": "L'IA menace de briser nos codes secrets : les agences de cybersécurité passent à l'alerte maximale 🔐\n\nFace à la progression fulgurante de l'IA, les agences américaines et l'agence allemande BSI appellent à une transition urgente vers le chiffrement \"post-quantique\". Les modèles d'IA deviennent capables de résoudre les calculs complexes qui protègent nos données privées.\n\nSources : The Decoder\n\n#IntelligenceArtificielle",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
