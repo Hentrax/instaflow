@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The residents of our coastal town have been whispering about the need for a bit of culture since the winter frost. Finally, the long-awaited Grand Theater has opened its doors! A huge benefactor (we think we saw a thumb-sized shadow nearby) gifted it to the community. Now, the premiere is about to begin."
+  "tiktok_text": "The residents of our coastal town have been whispering about the need for a bit of culture since the winter frost. Finally, the long-awaited Grand Theater has opened its doors! A huge benefactor (we think we saw a thumb-sized shadow nearby) gifted it to the community. Now, the premiere is about to begin.",
+  "instagram_tried": true,
+  "instagram_media_id": "18235382197328263",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18000931353103931",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b11234f5e9ca1697742ffb6",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
