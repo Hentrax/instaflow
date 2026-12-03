@@ -5,7 +5,7 @@
   "media_type": "VIDEO",
   "image_url": null,
   "caption": "Le modèle Ergo d'Amazon est un modèle de raisonnement pour le code qui utilise une architecture \"Mixture-of-Experts\" : il n'en mobilise que 55 milliards de paramètres par token. 🚀\n\nIl est 50 % plus rapide et 10 % moins cher que le modèle chinois Kimi K3.1 Pro pour les tâches de développement. Cependant, il reste légèrement en retrait sur les benchmarks de performance pure face au même concurrent chinois. Il tourne sur la puce Trainium3SR et coûte 1 dollar par million de tokens en entrée sur Amazon Bedrock. Ce lancement marque l'entrée d'Amazon dans l'open weight pour soutenir la souveraineté technologique américaine. L'objectif est de contrer la progression rapide des modèles ouverts développés en Chine. C'est une solution pour les développeurs et les entreprises qui veulent des agents de code puissants, rapides et moins coûteux que les modèles propriétaires.\n\nSource : Numerama\n\n#Amazon #IA #Ergo #MachineLearning #CloudComputing",
-  "next_time": 1796558400,
+  "next_time": 1796576400,
   "storage": "release",
   "threads_caption": "Le modèle Ergo d'Amazon est un modèle de raisonnement pour le code qui utilise une architecture \"Mixture-of-Experts\" : il n'en mobilise que 55 milliards de paramètres par token. 🚀\n\nIl est 50 % plus rapide et 10 % moins cher que le modèle chinois Kimi K3.1 Pro pour les tâches de développement. Cependant, il reste légèrement en retrait sur les benchmarks de performance pure face au même concurrent chinois.\n\nSource : Numerama\n\n#Amazon",
   "schedule": {

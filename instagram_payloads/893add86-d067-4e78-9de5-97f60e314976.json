@@ -5,7 +5,7 @@
   "media_type": "VIDEO",
   "image_url": null,
   "caption": "Mistral vient de publier Clipstral, un nouveau modèle \"open-weight\" capable de comprendre simultanément des images, des vidéos et du texte. 📸🎥✍️\n\nAvec seulement 1,2 milliard de paramètres, il transforme ces différents contenus en une base de données commune appelée \"espace d'embedding\". Clipstral surpasse des modèles beaucoup plus volumineux pour la recherche et la classification d'images et de vidéos, tout en restant extrêmement rapide. Contrairement à beaucoup de ses concurrents, il traite les images à leur résolution native et accepte des descriptions textuelles de n'importe quelle longueur. Il est aussi multilingue : il peut rechercher des contenus en 36 langues différentes avec une précision quasi identique à celle de l'anglais. Le modèle est disponible gratuitement sur Hugging Face sous licence Apache 2.0 pour une utilisation locale ou sur serveur privé. Il est idéal pour les développeurs et les entreprises qui souhaitent fouiller des heures de vidéos avec une simple phrase ou trier automatiquement des milliers de photos.\n\nSource : Mistral\n\n#IA #Mistral #OpenSource #Multimodal #TechNews",
-  "next_time": 1796367600,
+  "next_time": 1796385600,
   "storage": "release",
   "threads_caption": "Mistral vient de publier Clipstral, un nouveau modèle \"open-weight\" capable de comprendre simultanément des images, des vidéos et du texte. 📸🎥✍️\n\nAvec seulement 1,2 milliard de paramètres, il transforme ces différents contenus en une base de données commune appelée \"espace d'embedding\". Clipstral surpasse des modèles beaucoup plus volumineux pour la recherche et la classification d'images et de vidéos, tout en restant extrêmement rapide.\n\nSource : Mistral\n\n#IA",
   "schedule": {
