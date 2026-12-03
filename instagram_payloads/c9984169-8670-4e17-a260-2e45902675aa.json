@@ -18,5 +18,24 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A dense forest temple showdown! Jolteon's speed was just too much for Nidoking to handle."
+  "tiktok_text": "A dense forest temple showdown! Jolteon's speed was just too much for Nidoking to handle.",
+  "instagram_tried": true,
+  "instagram_media_id": "18122495855050460",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true
+  },
+  "attempts": {},
+  "fetch_wait_since": {
+    "threads": 1796310592
+  },
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b118641a4f6933b6ccaa97e",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
