@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "My donut unicycle is outpacing the CEO! 🍩 HR says I need a seatbelt but I'm too fast! 🏎️ Don't touch the sprinkles on my face! 😤 #catlife #funny #worklife #donutlove #zoomies #catsofinstagram"
+  "tiktok_text": "My donut unicycle is outpacing the CEO! 🍩 HR says I need a seatbelt but I'm too fast! 🏎️ Don't touch the sprinkles on my face! 😤 #catlife #funny #worklife #donutlove #zoomies #catsofinstagram",
+  "instagram_tried": true,
+  "instagram_media_id": "18122274706789437",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18121506277806147",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b128207ff444ce6affea91b",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
