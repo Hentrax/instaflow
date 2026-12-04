@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "c89a3094-fd03-4588-9c51-ff4f826f1df1",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c89a3094_video_454.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A quiet corner of Coral Harbor, rendered in plaster and paper. A tiny, high-speed getaway for the resident of the turquoise hatchback. #GTA6 #GTAVI #GTA",
+  "next_time": 1796976000,
+  "storage": "release",
+  "threads_caption": "A quiet corner of Coral Harbor, rendered in plaster and paper. A tiny, high-speed getaway for the resident of the turquoise hatchback.\n\n#GTA6",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A quiet corner of Coral Harbor, rendered in plaster and paper. A tiny, high-speed getaway for the resident of the turquoise hatchback. #GTA6 #GTAVI #GTA"
+}
