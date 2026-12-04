@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The local goat decided it was time for a change of scenery today, and the residents of the farmhouse didn't seem to mind one bit! They traded the garden paths for a high-altitude adventure. A five-star ride with excellent scenery and a very stoic, fuzzy chauffeur. 🐐✨"
+  "tiktok_text": "The local goat decided it was time for a change of scenery today, and the residents of the farmhouse didn't seem to mind one bit! They traded the garden paths for a high-altitude adventure. A five-star ride with excellent scenery and a very stoic, fuzzy chauffeur. 🐐✨",
+  "instagram_tried": true,
+  "instagram_media_id": "18182691127447725",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18078238892763896",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b12d69122b30324791e51cd",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
