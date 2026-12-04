@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The cat brewed an entire reservoir of espresso and decided the mug was an enemy of the state. ☕️\n\n#caffeinecat #espresso #catproblems #funnycats"
+  "tiktok_text": "The cat brewed an entire reservoir of espresso and decided the mug was an enemy of the state. ☕️\n\n#caffeinecat #espresso #catproblems #funnycats",
+  "instagram_tried": true,
+  "instagram_media_id": "17972895912192837",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18116471990177791",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b12f36ed8e0a5f40b9a951a",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
