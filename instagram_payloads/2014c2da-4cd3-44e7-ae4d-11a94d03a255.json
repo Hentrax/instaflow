@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "2014c2da-4cd3-44e7-ae4d-11a94d03a255",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_2014c2da_video_1356.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I was conducting a very serious safety inspection of the local infrastructure. 🐾\n\nThe ground tried to leave without me, so I had to perform an emergency tactical retreat. Honestly, I was just testing its gravity. 😂 #RomeStreetArt #SavannahCat #StreetPanic #FunnyCats",
+  "next_time": 1797004800,
+  "storage": "release",
+  "threads_caption": "I was conducting a very serious safety inspection of the local infrastructure. 🐾\n\nThe ground tried to leave without me, so I had to perform an emergency tactical retreat. Honestly, I was just testing its gravity.\n\n😂 #RomeStreetArt",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "I was conducting a very serious safety inspection of the local infrastructure. 🐾\n\nThe ground tried to leave without me, so I had to perform an emergency tactical retreat. Honestly, I was just testing its gravity. 😂 #RomeStreetArt #SavannahCat #StreetPanic #FunnyCats"
+}
