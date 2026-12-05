@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "This Bengal cat thought he was a master pastry chef, but the cream had other plans! 🙀 A fluffy disaster in the making. #BengalCat #KitchenChaos #CatChef #WhiskingWoes #FluffyFail #PastryPanic"
+  "tiktok_text": "This Bengal cat thought he was a master pastry chef, but the cream had other plans! 🙀 A fluffy disaster in the making. #BengalCat #KitchenChaos #CatChef #WhiskingWoes #FluffyFail #PastryPanic",
+  "instagram_tried": true,
+  "instagram_media_id": "18137055679756552",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17948536701365724",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b13d4587dfe7571aa462e57",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
