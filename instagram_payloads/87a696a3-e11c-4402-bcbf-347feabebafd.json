@@ -1,0 +1,40 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "87a696a3-e11c-4402-bcbf-347feabebafd",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_04.jpg"
+  ],
+  "caption": "Prepping the 'Raw Signal' kinetic-mesh dress this morning.\n\nIt’s designed to react to the studio environment in real-time. \n\nLove how the laser-cutter handles those transitions. ⚡",
+  "next_time": 1796985000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_fb_reel_265.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_story_slide_265_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_87a696a3_slide_265_04.jpg"
+  ],
+  "threads_caption": "Prepping the 'Raw Signal' kinetic-mesh dress this morning.\n\nIt’s designed to react to the studio environment in real-time. \n\nLove how the laser-cutter handles those transitions. ⚡",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
