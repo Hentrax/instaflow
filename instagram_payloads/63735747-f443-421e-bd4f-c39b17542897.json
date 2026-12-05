@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The Azure Express is preparing for its daily journey across the coastal cliffs. It's a steady rhythm we work to maintain, a small world governed by our steady hands behind the scenes."
+  "tiktok_text": "The Azure Express is preparing for its daily journey across the coastal cliffs. It's a steady rhythm we work to maintain, a small world governed by our steady hands behind the scenes.",
+  "instagram_tried": true,
+  "instagram_media_id": "18149673898580201",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17899898352614712",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b13c63da9e9f3efc014deb2",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
