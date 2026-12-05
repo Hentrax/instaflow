@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "8766222e-6035-4275-b36c-ce54d4bee619",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_8766222e_video_400.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A masterpiece of miniature craftsmanship: a sprawling, detailed scale model of Venice, where every stone and spire has been meticulously placed on the workbench. Today, however, a very large visitor has made an unexpected appearance in the center of the city.",
+  "next_time": 1797062400,
+  "storage": "release",
+  "threads_caption": "A masterpiece of miniature craftsmanship: a sprawling, detailed scale model of Venice, where every stone and spire has been meticulously placed on the workbench. Today, however, a very large visitor has made an unexpected appearance in the center of the city.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A masterpiece of miniature craftsmanship: a sprawling, detailed scale model of Venice, where every stone and spire has been meticulously placed on the workbench. Today, however, a very large visitor has made an unexpected appearance in the center of the city."
+}
