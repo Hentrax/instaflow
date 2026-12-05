@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "ece751e2-4cce-44db-9bf5-2cec21bc76ef",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ece751e2_video_7637.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Qwen4-35B-A3B, le modèle ouvert d'Alibaba, tient désormais dans un portable : les versions compressées demandent entre 18 et 25 gigaoctets de mémoire, de quoi tourner sur un MacBook Air 24 gigaoctets ou un PC portable Windows à 32 gigaoctets. 💻\n\nLe nom ment un peu : le modèle pèse 56,82 milliards de paramètres sur le disque, soit environ 113 gigaoctets non compressés. Mais seuls 3 milliards s'activent à chaque jeton. Et 20 milliards de paramètres forment une table d'embeddings n-grammes, qui peut rester sur le SSD au lieu d'encombrer la mémoire graphique. Pour tenir ses très longues entrées sans exploser la mémoire, il alterne des couches d'attention linéaire, qui économisent la mémoire, et des couches d'attention éparse, qui gardent un rappel précis sur des centaines de pages ou une vidéo d'une heure : ce modèle lit aussi la vidéo, pas seulement les images. Côté mesures, il passe devant Qwen3.8-Flash-Next, trois fois plus gros, sur plusieurs tests de code et d'automation : 61,8 contre 58,7 sur DeepSWE, 47,4 contre 34,8 sur HealthBench Professional. Par rapport à son prédécesseur, il prend 16 points sur Terminal-Bench, à 21,2 %. Ses limites sont assumées : il est très bavard, dernier d'une classe de seize modèles en jetons générés, et il décroche sur le rappel factuel, à 18,9 %. Mais il refuse de deviner dans près de 80 % des cas plutôt que d'inventer. Et il reste loin des systèmes fermés de pointe, à 65 points pour Claude Fable 5.2 et 62 pour Gemini 4 Neon. Un point à vérifier pour les équipes juridiques : Alibaba publie les poids et le code, mais pas ses données d'entraînement. Ça concerne d'abord les développeurs et les DSI qui doivent garder leurs données chez eux : un simple PC de bureau avec une carte graphique grand public comme une RTX 4090 suffit, avec des versions prêtes à l'emploi dès le premier jour pour llama.cpp, LM Studio ou les puces AMD Ryzen AI.\n\nSource : VentureBeat\n\n#IA #Qwen #Alibaba #ModèleOuvert #OpenSource #AgentIA #LLM #VeilleIA",
+  "next_time": 1796731200,
+  "storage": "release",
+  "threads_caption": "Qwen4-35B-A3B, le modèle ouvert d'Alibaba, tient désormais dans un portable : les versions compressées demandent entre 18 et 25 gigaoctets de mémoire, de quoi tourner sur un MacBook Air 24 gigaoctets ou un PC portable Windows à 32 gigaoctets. 💻\n\nLe nom ment un peu : le modèle pèse 56,82 milliards de paramètres sur le disque, soit environ 113 gigaoctets non compressés. Mais seuls 3 milliards s'activent à chaque jeton.\n\nSource : VentureBeat\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
