@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "He really thinks that lizard is trying to escape his kingdom! 😂 Why is he so determined?! \n\n#catsoftiktok #funnycat #predator #livingroomvibes"
+  "tiktok_text": "He really thinks that lizard is trying to escape his kingdom! 😂 Why is he so determined?! \n\n#catsoftiktok #funnycat #predator #livingroomvibes",
+  "instagram_tried": true,
+  "instagram_media_id": "17903970204610436",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18242585677320371",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1445c3b72dcf877c51938c",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
