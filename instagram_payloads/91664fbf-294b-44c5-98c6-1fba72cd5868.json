@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "91664fbf-294b-44c5-98c6-1fba72cd5868",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_91664fbf_video_1278.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "This Snow Leopard bus just took a literal leap of faith and swiped a news kiosk out of existence. 🐆🚌💨 #SnowLeopardExpress #CityCommute",
+  "next_time": 1797066000,
+  "storage": "release",
+  "threads_caption": "This Snow Leopard bus just took a literal leap of faith and swiped a news kiosk out of existence.\n\n🐆🚌💨 #SnowLeopardExpress",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "This Snow Leopard bus just took a literal leap of faith and swiped a news kiosk out of existence. 🐆🚌💨 #SnowLeopardExpress #CityCommute"
+}
