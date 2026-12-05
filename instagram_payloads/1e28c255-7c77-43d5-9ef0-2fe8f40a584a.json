@@ -1,0 +1,43 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "1e28c255-7c77-43d5-9ef0-2fe8f40a584a",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_05.jpg"
+  ],
+  "caption": "Raw Signal is officially in motion.\n\nToasted to the production timeline with Hana tonight. The project is moving fast, but these fusion appetizers are doing most of the heavy lifting for me. One step closer. 🥂\n\n#RawSignal #NeoTokyo #NeonDistrict",
+  "next_time": 1796930100,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_fb_reel_264.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_story_slide_264_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_1e28c255_slide_264_05.jpg"
+  ],
+  "threads_caption": "Raw Signal is officially in motion.\n\nToasted to the production timeline with Hana tonight. The project is moving fast, but these fusion appetizers are doing most of the heavy lifting for me. One step closer.\n\n🥂 #RawSignal",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
