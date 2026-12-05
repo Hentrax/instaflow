@@ -1,0 +1,40 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "69b96f77-1b96-4775-b905-c8e011379589",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_04.jpg"
+  ],
+  "caption": "The grind before the gloss.\n\nNailing the 'Raw Signal' choreography this morning.\nIt’s all about the muscle memory before the lights come on. 🦾\n\n#RawSignal #NeoTokyo",
+  "next_time": 1796725800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_04.jpg"
+  ],
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_story_slide_260_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_04.jpg"
+  ],
+  "threads_caption": "The grind before the gloss.\n\nNailing the 'Raw Signal' choreography this morning.\nIt’s all about the muscle memory before the lights come on.\n\n🦾 #RawSignal",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  },
+  "story_only": true
+}
