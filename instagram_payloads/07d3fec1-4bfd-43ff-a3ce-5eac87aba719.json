@@ -1,0 +1,20 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "07d3fec1-4bfd-43ff-a3ce-5eac87aba719",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_07d3fec1_slide_262_00.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Polishing the 'Raw Signal' timeline before I see Julian. ✍️\n\nNeed every texture and industrial detail to be exact before the final sign-off.\nOne last look at the notes before the real work begins.\n\n#RawSignal #NeoTokyo",
+  "next_time": 1796802300,
+  "storage": "release",
+  "threads_caption": "Polishing the 'Raw Signal' timeline before I see Julian. ✍️\n\nNeed every texture and industrial detail to be exact before the final sign-off.\nOne last look at the notes before the real work begins.\n\n#RawSignal",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  },
+  "story_only": true
+}
