@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I commanded the Dragon-Flame Hearth to provide a mere spark, but it gifted me a violet inferno instead! 💜🔥\n\nMy subjects will know that royal power requires a steady hand, not a sudden burst of magical heat. I am currently deciding whether to exile the brazier or simply demand a new floor. #CatPrincess #DragonMagic #RoyalDrama"
+  "tiktok_text": "I commanded the Dragon-Flame Hearth to provide a mere spark, but it gifted me a violet inferno instead! 💜🔥\n\nMy subjects will know that royal power requires a steady hand, not a sudden burst of magical heat. I am currently deciding whether to exile the brazier or simply demand a new floor. #CatPrincess #DragonMagic #RoyalDrama",
+  "instagram_tried": true,
+  "instagram_media_id": "18085459043739176",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17998612293023249",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1587ced2f760b7337f2ab4",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
