@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Things are starting to snow a bit too much today! ❄️ Our seaside residents are learning a very cold lesson about gravity. #miniatures #winterwonderland #tinycrafts"
+  "tiktok_text": "Things are starting to snow a bit too much today! ❄️ Our seaside residents are learning a very cold lesson about gravity. #miniatures #winterwonderland #tinycrafts",
+  "instagram_tried": true,
+  "instagram_media_id": "18032972150857305",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18082057412434540",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b151ec6b4760ec00e5ec1f1",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
