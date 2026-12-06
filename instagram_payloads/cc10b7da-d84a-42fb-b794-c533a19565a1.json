@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "cc10b7da-d84a-42fb-b794-c533a19565a1",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_cc10b7da_video_1373.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The lidar turret caught my tail's glow, but I'm faster than its refresh rate. 🐈‍⬛💨 Just a routine neural-spike grab in the Foundry.\n\n#NeuralSpike #AgentPaw #NeonRain",
+  "next_time": 1797152400,
+  "storage": "release",
+  "threads_caption": "The lidar turret caught my tail's glow, but I'm faster than its refresh rate. 🐈‍⬛💨 Just a routine neural-spike grab in the Foundry.\n\n#NeuralSpike",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The lidar turret caught my tail's glow, but I'm faster than its refresh rate. 🐈‍⬛💨 Just a routine neural-spike grab in the Foundry.\n\n#NeuralSpike #AgentPaw #NeonRain"
+}
