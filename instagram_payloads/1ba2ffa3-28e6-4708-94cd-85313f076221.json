@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "1ba2ffa3-28e6-4708-94cd-85313f076221",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_1ba2ffa3_video_253.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The Aegean Hopper makes its way through the grove today, carrying the quiet rhythm of the morning harvest. It is a small journey in a world we build piece by piece, a tiny pulse of life sustained by long nights and steady hands in the workshop.",
+  "next_time": 1797174000,
+  "storage": "release",
+  "threads_caption": "The Aegean Hopper makes its way through the grove today, carrying the quiet rhythm of the morning harvest. It is a small journey in a world we build piece by piece, a tiny pulse of life sustained by long nights and steady hands in the workshop.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The Aegean Hopper makes its way through the grove today, carrying the quiet rhythm of the morning harvest. It is a small journey in a world we build piece by piece, a tiny pulse of life sustained by long nights and steady hands in the workshop."
+}
