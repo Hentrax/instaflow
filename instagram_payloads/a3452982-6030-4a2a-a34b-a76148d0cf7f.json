@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "a3452982-6030-4a2a-a34b-a76148d0cf7f",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_a3452982_video_381.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A dusty desert oasis trading post where the residents found a strange artifact to drive a massive freighter. They learned the controls a bit too quickly.",
+  "next_time": 1797260400,
+  "storage": "release",
+  "threads_caption": "A dusty desert oasis trading post where the residents found a strange artifact to drive a massive freighter. They learned the controls a bit too quickly.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A dusty desert oasis trading post where the residents found a strange artifact to drive a massive freighter. They learned the controls a bit too quickly."
+}
