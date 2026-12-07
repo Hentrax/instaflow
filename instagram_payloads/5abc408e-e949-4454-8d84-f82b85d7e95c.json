@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "5abc408e-e949-4454-8d84-f82b85d7e95c",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_5abc408e_video_1199.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Taking my daily lap on this ledge. Honestly, the ground is just a bit of a mess down there. 🐾🏙️ #catlife #adventure #heights",
+  "next_time": 1797264000,
+  "storage": "release",
+  "threads_caption": "Taking my daily lap on this ledge. Honestly, the ground is just a bit of a mess down there.\n\n🐾🏙️ #catlife",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Taking my daily lap on this ledge. Honestly, the ground is just a bit of a mess down there. 🐾🏙️ #catlife #adventure #heights"
+}
