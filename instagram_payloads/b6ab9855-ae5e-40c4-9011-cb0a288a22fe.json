@@ -25,7 +25,8 @@
     "instagram": true,
     "instagram_story": true,
     "facebook": true,
-    "facebook_story": true
+    "facebook_story": true,
+    "tiktok": true
   },
   "attempts": {},
   "fetch_wait_since": {
@@ -34,7 +35,7 @@
   "buffer_posts": {
     "tiktok": {
       "post_id": "6b16cb8dd4e0b52ed9933273",
-      "status": "sending",
+      "status": "sent",
       "creation_uncertain": false
     }
   }
