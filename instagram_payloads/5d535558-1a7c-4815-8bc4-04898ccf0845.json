@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Just my morning stroll on the crane! Everyone's acting like the drop is a big deal, but it's actually quite breezy. 🐾✨ #viewfromthetop #dailywalk"
+  "tiktok_text": "Just my morning stroll on the crane! Everyone's acting like the drop is a big deal, but it's actually quite breezy. 🐾✨ #viewfromthetop #dailywalk",
+  "instagram_tried": true,
+  "instagram_media_id": "18121752769806196",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18485282860142788",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1676ae7a1542a24fd961ae",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
