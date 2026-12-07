@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "aa299d1d-77e3-4611-905f-a9ddb8239f15",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_aa299d1d_video_220.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "There is a unique peace in a world where every movement is a deliberate ritual. You can almost hear the rhythmic scrape of a blade being honed in the morning mist.",
+  "next_time": 1797235200,
+  "storage": "release",
+  "threads_caption": "There is a unique peace in a world where every movement is a deliberate ritual. You can almost hear the rhythmic scrape of a blade being honed in the morning mist.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "There is a unique peace in a world where every movement is a deliberate ritual. You can almost hear the rhythmic scrape of a blade being honed in the morning mist."
+}
