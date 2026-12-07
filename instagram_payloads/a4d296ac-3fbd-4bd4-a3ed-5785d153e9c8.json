@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The Alpine village's first snowboarding competition took a very icy turn! 🏂❄️\n\n#miniatures #snowboarding #winterworkshop"
+  "tiktok_text": "The Alpine village's first snowboarding competition took a very icy turn! 🏂❄️\n\n#miniatures #snowboarding #winterworkshop",
+  "instagram_tried": true,
+  "instagram_media_id": "18653696233030445",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17909692506351548",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b166879d51de05ba6673100",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
