@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "093b7be8-9215-4784-a2bb-73e1d357f88c",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_093b7be8_video_389.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A sunny afternoon in this Mediterranean village is interrupted by a souvenir left behind on the stones. It seems some find the local landmarks a bit too convincing to be real.",
+  "next_time": 1797321600,
+  "storage": "release",
+  "threads_caption": "A sunny afternoon in this Mediterranean village is interrupted by a souvenir left behind on the stones. It seems some find the local landmarks a bit too convincing to be real.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A sunny afternoon in this Mediterranean village is interrupted by a souvenir left behind on the stones. It seems some find the local landmarks a bit too convincing to be real."
+}
