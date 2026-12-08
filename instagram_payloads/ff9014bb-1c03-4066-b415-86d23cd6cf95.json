@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A bit of a drizzle in the village square today. It’s always a bit of a surprise when the local sky decides to let loose so... directly. 🌧️✨"
+  "tiktok_text": "A bit of a drizzle in the village square today. It’s always a bit of a surprise when the local sky decides to let loose so... directly. 🌧️✨",
+  "instagram_tried": true,
+  "instagram_media_id": "18109801292641604",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17880225105582555",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b181e15800d63eb533a88ac",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
