@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "63c199cd-7fb7-4a2d-9993-2bfe704afd82",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_63c199cd_video_1189.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I launched the great timber to the high hall and it smashed the village shield! 🪵🛡️ A warrior’s work is never done. #VikingCat #LonghouseLife #ValhallaBound",
+  "next_time": 1797350400,
+  "storage": "release",
+  "threads_caption": "I launched the great timber to the high hall and it smashed the village shield! 🪵🛡️ A warrior’s work is never done.\n\n#VikingCat",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "I launched the great timber to the high hall and it smashed the village shield! 🪵🛡️ A warrior’s work is never done. #VikingCat #LonghouseLife #ValhallaBound"
+}
