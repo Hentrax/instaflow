@@ -1,16 +1,16 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 07/12/2026 18:36:03
+✅ **Dernier run sans erreur** — 08/12/2026 00:55:41
 
 📦 **Total publiés historiquement :** 995
 
 ### 📱 État des comptes
 | Compte | Posts en attente | Prochaine publication | Fin de programmation | Autonomie | Aperçu |
 | :--- | :---: | :--- | :--- | :---: | :---: |
-| CYBERPUNK_STORY | **5** | 08/12 11:30 | 11/12 11:30 | 4 j | <img src='https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_01.jpg' width='50'> |
-| IA_ACTUS | **5** | 08/12 08:00 | 09/12 13:00 | ⚠️ **1 j** | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_9ed3f745_video_7569.mp4' target='_blank'>🎬</a> |
-| MEOWGINEEREDAI | **12** | 08/12 10:00 | 13/12 17:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_9db89159_video_1381.mp4' target='_blank'>🎬</a> |
-| MINIATURE | **12** | 08/12 09:00 | 13/12 16:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_398e1d58_video_382.mp4' target='_blank'>🎬</a> |
+| CYBERPUNK_STORY | **5** | 08/12 11:30 | 11/12 11:30 | 3 j | <img src='https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_69b96f77_slide_260_01.jpg' width='50'> |
+| IA_ACTUS | **9** | 08/12 08:00 | 10/12 18:00 | ⚠️ **2 j** | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_9ed3f745_video_7569.mp4' target='_blank'>🎬</a> |
+| MEOWGINEEREDAI | **14** | 08/12 10:00 | 14/12 17:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_9db89159_video_1381.mp4' target='_blank'>🎬</a> |
+| MINIATURE | **14** | 08/12 09:00 | 14/12 16:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_398e1d58_video_382.mp4' target='_blank'>🎬</a> |
 
-> ⚠️ **File bientôt vide** (moins de 3 jours de programmation) : **IA_ACTUS** (1 j) — pense à générer de nouveaux posts.
+> ⚠️ **File bientôt vide** (moins de 3 jours de programmation) : **IA_ACTUS** (2 j) — pense à générer de nouveaux posts.
 
