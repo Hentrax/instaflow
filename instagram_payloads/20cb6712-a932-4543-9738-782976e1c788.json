@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Why is this world so broken?! I tried to sit on my throne and it swallowed me whole. 😤💢 #glitchyworld #catproblems #90sgame"
+  "tiktok_text": "Why is this world so broken?! I tried to sit on my throne and it swallowed me whole. 😤💢 #glitchyworld #catproblems #90sgame",
+  "instagram_tried": true,
+  "instagram_media_id": "18143072215729943",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18095330366221892",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b182bc1e6860d8a243b3c7d",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
