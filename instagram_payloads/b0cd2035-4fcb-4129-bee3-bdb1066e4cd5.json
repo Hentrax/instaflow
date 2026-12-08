@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "b0cd2035-4fcb-4129-bee3-bdb1066e4cd5",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_b0cd2035_video_1081.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The ultimate prize of the living room: a wooden bird and a whole lot of attitude. 😼 One loses their dignity, the other gets the loot. #catdrama #livingroomwars #felinerivalry #catlife #tuxedocat #gingertabby",
+  "next_time": 1797325200,
+  "storage": "release",
+  "threads_caption": "The ultimate prize of the living room: a wooden bird and a whole lot of attitude. 😼 One loses their dignity, the other gets the loot.\n\n#catdrama",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The ultimate prize of the living room: a wooden bird and a whole lot of attitude. 😼 One loses their dignity, the other gets the loot. #catdrama #livingroomwars #felinerivalry #catlife #tuxedocat #gingertabby"
+}
