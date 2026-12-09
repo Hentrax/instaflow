@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "My Savannah cat nuked my heirloom glass and porcelain because of a puff of air 😱. How do I fix this?! #catfail #savannahcat #interiordesign #ohno"
+  "tiktok_text": "My Savannah cat nuked my heirloom glass and porcelain because of a puff of air 😱. How do I fix this?! #catfail #savannahcat #interiordesign #ohno",
+  "instagram_tried": true,
+  "instagram_media_id": "17931113673439547",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18187139458436304",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b197c5e3476e64646aee5ef",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
