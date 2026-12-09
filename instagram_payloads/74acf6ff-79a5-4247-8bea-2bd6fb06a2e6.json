@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "74acf6ff-79a5-4247-8bea-2bd6fb06a2e6",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_74acf6ff_video_7762.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Muse, l'agent de Meta lancé en Europe le 7 décembre, a multiplié par 4,6 son trafic sur les sites marchands français. 🛒\n\nLes utilisateurs naviguant en français y sont devenus majoritaires en quelques heures, avec un pic à 20 heures. Meta cite Carrefour, Fnac, Darty, Leboncoin ou Cdiscount. Mais un marchand qui n'a rien signé reçoit l'agent pareil. Sur le réseau de l'entreprise Forter, Muse a passé 41 % des commandes d'agents pendant la Cyber Week, devant ChatGPT à 26 %. Le hic : une commande passée par Muse porte le nom et l'adresse d'un client, et le formulaire de paiement n'a aucune case pour l'agent. Amazon a déjà bloqué Muse en septembre, y voyant un « agent d'IA non autorisé ». Meta signe une partie de ses requêtes depuis le 12 octobre, sans l'annoncer : la signature ne prouve que la plateforme, pas les droits de l'agent. Pour les équipes e-commerce et antifraude des marchands, la détection comportementale devient le seul moyen de repérer un agent sans étiquette.\n\nSource : ActuIA\n\n#IA #Meta #Muse #AgentIA #Ecommerce #IntelligenceArtificielle",
+  "next_time": 1796972400,
+  "storage": "release",
+  "threads_caption": "Muse, l'agent de Meta lancé en Europe le 7 décembre, a multiplié par 4,6 son trafic sur les sites marchands français. 🛒\n\nLes utilisateurs naviguant en français y sont devenus majoritaires en quelques heures, avec un pic à 20 heures. Meta cite Carrefour, Fnac, Darty, Leboncoin ou Cdiscount. Mais un marchand qui n'a rien signé reçoit l'agent pareil. Sur le réseau de l'entreprise Forter, Muse a passé 41 % des commandes d'agents pendant la Cyber Week, devant ChatGPT à 26 %.\n\nSource : ActuIA\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
