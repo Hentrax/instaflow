@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "2559d734-56df-47e1-8764-380a216b1b32",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_2559d734_video_1136.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The gravity of bread-based decisions is heavier than I expected. 🍞💥 #catlife #kitchenfail #sourdough #felinechaos #breadcrime #domesticdistress",
+  "next_time": 1797411600,
+  "storage": "release",
+  "threads_caption": "The gravity of bread-based decisions is heavier than I expected.\n\n🍞💥 #catlife",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The gravity of bread-based decisions is heavier than I expected. 🍞💥 #catlife #kitchenfail #sourdough #felinechaos #breadcrime #domesticdistress"
+}
