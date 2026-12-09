@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I told him his \"Tidal Claw\" was just a puddle in my ocean. 🌊\n\nStay mad, little blue fluff. 💅 #CatFighter #Gaming #MaineCoonDomination"
+  "tiktok_text": "I told him his \"Tidal Claw\" was just a puddle in my ocean. 🌊\n\nStay mad, little blue fluff. 💅 #CatFighter #Gaming #MaineCoonDomination",
+  "instagram_tried": true,
+  "instagram_media_id": "18022663853994439",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18132615172911593",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1919913df816a45e521629",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
