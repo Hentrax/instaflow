@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "58456738-9475-4cb2-b362-57d56da4124f",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_58456738_video_1287.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Get those zoomies ready with my new favorite Electrolyte Drink! 🐾 Use code MEOW20 for a discount! Link in bio. ✨ #ZoomieFuel #CatInfluencer",
+  "next_time": 1797436800,
+  "storage": "release",
+  "threads_caption": "Get those zoomies ready with my new favorite Electrolyte Drink! 🐾 Use code MEOW20 for a discount! Link in bio.\n\n✨ #ZoomieFuel",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Get those zoomies ready with my new favorite Electrolyte Drink! 🐾 Use code MEOW20 for a discount! Link in bio. ✨ #ZoomieFuel #CatInfluencer"
+}
