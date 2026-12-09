@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "4162dc59-a96b-428b-93c8-fe7888a0117b",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_4162dc59_video_7758.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Muse Ember 1.1 : Meta annonce un modèle compact, environ deux fois moins cher par tâche, devant Claude Haiku 5.5 et GPT-6 Luna sur plusieurs tests. 📉\n\nC'est un modèle multimodal : texte, image, audio, vidéo et PDF. Meta le décrit comme un ouvrier, un sous-agent qu'un modèle plus gros pilote. 🧩 Le vrai changement est technique : Meta a refait la mécanique d'exécution pour qu'un très long prompt ne fasse plus exploser la facture. 🔧 Concrètement, 256 000 tokens coûtent ce que 48 000 coûtaient le mois dernier. La majoration qui triplait la note au-delà de 200 000 tokens a disparu. Sur l'indice d'intelligence d'Artificial Analysis, il coche 41, contre 36,5 pour Haiku 5.5 et 28 pour GPT-6 Luna. En code terminal : 54 contre 33 et 13. Reste des limites : Claude Haiku 5.5 garde l'avantage sur les fusions de code, et les mesures indépendantes n'ont pas encore été publiées. Gratuit jusqu'au 15 décembre 2026, puis 0,07 dollar le million de tokens en entrée. Les devs d'agents, de RAG ou d'extraction de PDF paieront moins, sans rogner le contexte. 🛠️\n\nSource : VentureBeat\n\n#IA #Meta #MuseEmber #LLM #API #AgentIA #Developers #VeilleIA",
+  "next_time": 1796990400,
+  "storage": "release",
+  "threads_caption": "Muse Ember 1.1 : Meta annonce un modèle compact, environ deux fois moins cher par tâche, devant Claude Haiku 5.5 et GPT-6 Luna sur plusieurs tests. 📉\n\nC'est un modèle multimodal : texte, image, audio, vidéo et PDF. Meta le décrit comme un ouvrier, un sous-agent qu'un modèle plus gros pilote. 🧩 Le vrai changement est technique : Meta a refait la mécanique d'exécution pour qu'un très long prompt ne fasse plus exploser la facture.\n\nSource : VentureBeat\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
