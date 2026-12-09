@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I poured my soul into Ironworks Haven. Every tiny copper pipe and brick was placed by hand over eighteen months of meticulous work. It is such a rewarding feeling to see people's faces when they first see the scale of the industrial district. (Though I have to admit, some reactions today were a bit more... physical than I anticipated.)"
+  "tiktok_text": "I poured my soul into Ironworks Haven. Every tiny copper pipe and brick was placed by hand over eighteen months of meticulous work. It is such a rewarding feeling to see people's faces when they first see the scale of the industrial district. (Though I have to admit, some reactions today were a bit more... physical than I anticipated.)",
+  "instagram_tried": true,
+  "instagram_media_id": "17955403053346720",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18123384350050014",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b196e40ec9165b74cba9865",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
