@@ -1,0 +1,20 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "a2b71e50-1e38-44e9-975b-2de3b58154c6",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_a2b71e50_slide_266_00.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The prize machine wouldn't read my hand. The stall one level down still takes cash.\n\nWon the fox tonight at the arcade; the prize column only opened because the attendant came with a service key.\n\nSo: folded notes on the counter, fox propped against the salt jar out of the broth splash line, and the counter's heat strip glowing pale white under the bowl because it can still tell where my food is.\n\nInterface off, gates can't see me, and this is the one place on the level that never needed to. 🍜\n\n#neondistrict #nocardneeded #chromegecko",
+  "next_time": 1797113400,
+  "storage": "release",
+  "threads_caption": "The prize machine wouldn't read my hand. The stall one level down still takes cash.\n\nWon the fox tonight at the arcade; the prize column only opened because the attendant came with a service key.\n\nSo: folded notes on the counter, fox propped against the salt jar out of the broth splash line, and the counter's heat strip glowing pale white under the bowl because it can still tell where my food is.\n\n🍜 #neondistrict",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  },
+  "story_only": true
+}
