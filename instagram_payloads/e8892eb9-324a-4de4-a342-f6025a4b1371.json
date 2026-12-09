@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "e8892eb9-324a-4de4-a342-f6025a4b1371",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e8892eb9_video_7764.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Reflection Robotics présente RM-1, un modèle de fondation pour bras robotisés d'usine. Il apprend une tâche de précision après une seule démonstration. 🤖\n\nSur les vidéos montrées, plusieurs bras travaillent ensemble : ils posent des cartes Arduino dans un boîtier radiateur, puis les vissent. 🔩 Le modèle est entraîné sur quelques dizaines de milliers d'heures de vidéo, sans simulation. Son cofondateur Arsalan Mousavian rappelle qu'à Nvidia, six mois d'ingénieurs ont servi à simuler un simple écrou. Pour viser juste, la startup a ajouté une caméra spéciale sur les bras : elle donne une précision sous le millimètre, de quoi visser ou clipser un processeur. Surtout, RM-1 vise les millions de bras déjà installés. Pas de robot propriétaire : l'usine garde la marque qu'elle connaît et ses pinces habituelles. L'enjeu, c'est le temps de mise en service : aujourd'hui, une automatisation demande six à douze mois et des millions d'euros, pour une ligne qui change souvent de commande. Concret pour les intégrateurs de lignes, les techniciens de maintenance robotique et les PME de l'électronique : adapter une ligne à une nouvelle commande sans tout réinstaller.\n\nSource : TechCrunch\n\n#IA #robotique #intelligenceartificielle #industrie #automatisation #usine #manufacturing #reflectionrobotics",
+  "next_time": 1797058800,
+  "storage": "release",
+  "threads_caption": "Reflection Robotics présente RM-1, un modèle de fondation pour bras robotisés d'usine. Il apprend une tâche de précision après une seule démonstration. 🤖\n\nSur les vidéos montrées, plusieurs bras travaillent ensemble : ils posent des cartes Arduino dans un boîtier radiateur, puis les vissent. 🔩 Le modèle est entraîné sur quelques dizaines de milliers d'heures de vidéo, sans simulation.\n\nSource : TechCrunch\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
