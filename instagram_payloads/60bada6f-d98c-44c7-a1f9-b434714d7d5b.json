@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "60bada6f-d98c-44c7-a1f9-b434714d7d5b",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_60bada6f_video_1415.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Borrowed a car, hit a fountain, made a clean getaway. 😼🚗\n#GTA6 #GTAVI #GTA",
+  "next_time": 1797523200,
+  "storage": "release",
+  "threads_caption": "Borrowed a car, hit a fountain, made a clean getaway.\n\n😼🚗 #GTA6",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Borrowed a car, hit a fountain, made a clean getaway. 😼🚗\n#GTA6 #GTAVI #GTA"
+}
