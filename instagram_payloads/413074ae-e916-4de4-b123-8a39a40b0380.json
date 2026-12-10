@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "413074ae-e916-4de4-b123-8a39a40b0380",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_413074ae_video_7880.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Le filigrane de texte d'OpenAI, textGrain, résiste mal aux retouches : en supprimant 20 % des mots d'un texte de GPT-5.4, la détection tombe de 90 % à 47 %. 🔍\n\nUn filigrane textuel guide un peu le choix des mots du modèle. Ça laisse une trace invisible pour le lecteur, repérable par un détecteur. C'est ce qu'a mesuré une étude élargie publiée récemment : sur un texte intact, textGrain reconnaît environ 90 % des textes filigranés de GPT-5.4. Avec 20 % des mots effacés au hasard, il reste à 47 %. C'est encore le mieux des trois : SynthID-Text, de Google DeepMind, plafonne à 43 %, TextSeal à 39 %. Remplacer des mots fait moins mal : en changeant 6 % du texte par des synonymes, la détection tient encore à 80 %. Les auteurs parlent d'un compromis : on règle la force du filigrane, et les réponses restent proches en qualité de celles sans filigrane. Le code est publié en libre accès. Ces taux restent trop faibles pour un usage courant, et effacer des mots au hasard n'équivaut pas à réécrire. Pour les enseignants qui veulent repérer un devoir écrit par une IA, la trace suffit encore peu.\n\nSource : The Decoder\n\n#IA #OpenAI #ChatGPT #GPT5 #Filigrane #Recherche #SynthID",
+  "next_time": 1797181200,
+  "storage": "release",
+  "threads_caption": "Le filigrane de texte d'OpenAI, textGrain, résiste mal aux retouches : en supprimant 20 % des mots d'un texte de GPT-5.4, la détection tombe de 90 % à 47 %. 🔍\n\nUn filigrane textuel guide un peu le choix des mots du modèle. Ça laisse une trace invisible pour le lecteur, repérable par un détecteur. C'est ce qu'a mesuré une étude élargie publiée récemment : sur un texte intact, textGrain reconnaît environ 90 % des textes filigranés de GPT-5.4.\n\nSource : The Decoder\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
