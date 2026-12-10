@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A soft, white silence fell over the cobblestone square this afternoon. It started with a single tuft from the workshop corner, quickly turning into a heavy, cozy snowfall for our little residents. ✨"
+  "tiktok_text": "A soft, white silence fell over the cobblestone square this afternoon. It started with a single tuft from the workshop corner, quickly turning into a heavy, cozy snowfall for our little residents. ✨",
+  "instagram_tried": true,
+  "instagram_media_id": "18417740125089648",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18132269852005937",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1a5d44563a660e27a72631",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
