@@ -1,0 +1,43 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "cdc18578-6b7b-4e84-bf5e-6e562c330fa7",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_05.jpg"
+  ],
+  "caption": "Today something worked. I paid cash for it and nothing scanned me.\n\nThat dead mirrorless has been on my shelf for weeks. I took it down this morning and carried it under the old elevated tracks in Old Tokyo, to a folding repair kiosk wedged between two brick arches.\n\nNo network at that stall. It answers to a printed paper manual and a stylus. A dusty many-armed service rig holds the camera open and prints a replacement shutter spring out of a spool of grey part-resin, and I take the back plate off myself, screws lined up on the folded receipt.\n\nI key the model number in by hand on a keypad older than the whole rig. The price is a paper card taped to the wall. Coins, not a scan.\n\nContext for the people who found me here: I spent this week on the Raw Signal campaign. Movement practice for the sequences, a production timeline signed off with Julian, and a kinetic-mesh dress a robot tailor argued with me over for an hour about one seam. Gates don't recognise my face, so I read printed signs out loud and pay cash wherever cash still exists.\n\nSo every machine I asked that week said no. Transit, scanners, a scanner-shaped robot calling me friend. And then a shutter release frees up under my thumb and the thing clicks back to life.\n\nFirst test photo, taken through the arch. Not a bad morning 🤍\n\n#analoggear #oldtokyo #cashonly",
+  "next_time": 1797158400,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_fb_reel_267.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_story_slide_267_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_cdc18578_slide_267_05.jpg"
+  ],
+  "threads_caption": "Today something worked. I paid cash for it and nothing scanned me.\n\nThat dead mirrorless has been on my shelf for weeks. I took it down this morning and carried it under the old elevated tracks in Old Tokyo, to a folding repair kiosk wedged between two brick arches.\n\nNo network at that stall. It answers to a printed paper manual and a stylus.\n\n🤍 #analoggear",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
