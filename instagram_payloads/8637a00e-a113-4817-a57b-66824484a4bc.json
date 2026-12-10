@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "8637a00e-a113-4817-a57b-66824484a4bc",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_8637a00e_video_7786.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Rumble-2-Flash, un modèle de transcription vocale de 0,5 milliard de paramètres, passe devant Whisper large-v3. 🎙️\n\nIl transcrit plus de 40 langues. Sur le Open ASR Leaderboard, il fait 6,96 % d'erreur en moyenne sur neuf langues, dont le français, devant Meta omniASR-LLM 7B, un modèle 15 fois plus gros. Sur de vrais appels de centre d'appels, bruités, avec 14 accents anglais, il est à 7,86 % d'erreur : à peine derrière un modèle NVIDIA de 30 milliards de paramètres. Et il va vite : une heure d'audio transcrite en une demi-seconde. Cette taille, il la doit à la distillation : il transcrit lui-même, et le grand modèle corrige sa transcription mot après mot. Les poids sont libres, sous licence Apache 2.0, et il tourne dans Transformers comme dans vLLM. Utile à celles et ceux qui transcrivent des appels clients, des heures d'archives ou des sous-titres : la transcription multilingue tient dans un minuscule modèle.\n\nSource : Hugging Face\n\n#IA #transcription #voix #opensource #Rumble2Flash #ASR #speechtotext",
+  "next_time": 1797145200,
+  "storage": "release",
+  "threads_caption": "Rumble-2-Flash, un modèle de transcription vocale de 0,5 milliard de paramètres, passe devant Whisper large-v3. 🎙️\n\nIl transcrit plus de 40 langues. Sur le Open ASR Leaderboard, il fait 6,96 % d'erreur en moyenne sur neuf langues, dont le français, devant Meta omniASR-LLM 7B, un modèle 15 fois plus gros.\n\nSource : Hugging Face\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
