@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Took the keys, took the whip. The chairs weren't invited to the party. 😼💨\n\n#GTA6 #GTAVI #GTA"
+  "tiktok_text": "Took the keys, took the whip. The chairs weren't invited to the party. 😼💨\n\n#GTA6 #GTAVI #GTA",
+  "instagram_tried": true,
+  "instagram_media_id": "18117475496127449",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18123169516769076",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1acde477f57f7ee1e14881",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
