@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "5936a1f5-caf8-4600-8d05-a81bae081222",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_5936a1f5_video_334.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The village square was perfectly still until the workshop's 'mountain' decided to speak. A sudden, heavy blizzard of sawdust is currently drifting through our streets, turning an ordinary afternoon into a winter wonderland of wood shavings. You can almost hear the planer humming just out of reach. 🪵💨",
+  "next_time": 1797494400,
+  "storage": "release",
+  "threads_caption": "The village square was perfectly still until the workshop's 'mountain' decided to speak. A sudden, heavy blizzard of sawdust is currently drifting through our streets, turning an ordinary afternoon into a winter wonderland of wood shavings. You can almost hear the planer humming just out of reach. 🪵💨",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The village square was perfectly still until the workshop's 'mountain' decided to speak. A sudden, heavy blizzard of sawdust is currently drifting through our streets, turning an ordinary afternoon into a winter wonderland of wood shavings. You can almost hear the planer humming just out of reach. 🪵💨"
+}
