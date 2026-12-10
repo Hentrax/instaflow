@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The inhabitants of the coastal village decided that two-dimensional life was no longer enough. They've successfully migrated to the walnut surface, and their first order of business is reclaiming the 'Silver Spire' to fly their colors. I see you watching, phone owner; they’re just exploring their new kingdom at a much larger scale."
+  "tiktok_text": "The inhabitants of the coastal village decided that two-dimensional life was no longer enough. They've successfully migrated to the walnut surface, and their first order of business is reclaiming the 'Silver Spire' to fly their colors. I see you watching, phone owner; they’re just exploring their new kingdom at a much larger scale.",
+  "instagram_tried": true,
+  "instagram_media_id": "18142236772730613",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18460636918120226",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1abfb1e968c730bc5bb43e",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
