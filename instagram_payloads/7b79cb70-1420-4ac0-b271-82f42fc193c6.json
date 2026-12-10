@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "7b79cb70-1420-4ac0-b271-82f42fc193c6",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7b79cb70_video_269.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Found a room with no screens in it, and I didn't even have to lie about who I am.\nWalls of paper records, one spotlight, a trio playing loud enough to move the air.\nMy glass is pale gold while they tune and goes dark amber every time the bass lands, so mostly I just watch that.\nStaying for another. The till is a metal tray and I like that too. 🎷",
+  "next_time": 1797283200,
+  "storage": "release",
+  "threads_caption": "Found a room with no screens in it, and I didn't even have to lie about who I am.\nWalls of paper records, one spotlight, a trio playing loud enough to move the air.\nMy glass is pale gold while they tune and goes dark amber every time the bass lands, so mostly I just watch that.\nStaying for another. The till is a metal tray and I like that too. 🎷",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
