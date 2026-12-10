@@ -1,0 +1,43 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "345f5aca-f173-4d59-bdb3-98e035b1e191",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_05.jpg"
+  ],
+  "caption": "🎙️ Cohere place Transcribe 2 en tête des modèles de transcription ouverts — et sa version Nano tient dans un navigateur\n\nCohere a publié Transcribe 2 et Transcribe 2 Nano, deux modèles de transcription sous licence Apache 2.0 🎧. Le grand modèle, 2 milliards de paramètres, affiche 4,39 % d'erreur sur les ensembles de données anglais et se classe premier des modèles ouverts du classement Open ASR de Hugging Face, devant des modèles fermés comme ElevenLabs Scribe v3 📊. Les deux ajoutent l'horodatage mot à mot, la détection automatique de la langue et une sortie brute ou nettoyée, en 14 langues ✅. La Nano, 450 millions de paramètres, tourne sur un appareil grand public ; quantifiée à environ 290 Mo, elle a même transcrit en direct dans un navigateur, sur iPhone ⚡.\nPour les devs d'applis de dictée et la prise de notes en réunion : la transcription peut rester en local 🔒\nSources : TechCrunch · The Decoder · Simon Willison\n#IA #IntelligenceArtificielle #Transcription #OpenSource #Voix #Dictée #Cohere",
+  "next_time": 1797163200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_slide_7835_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_fb_reel_7835.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_story_slide_7835_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_story_slide_7835_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_story_slide_7835_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_story_slide_7835_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_story_slide_7835_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_345f5aca_story_slide_7835_05.jpg"
+  ],
+  "threads_caption": "🎙️ Cohere place Transcribe 2 en tête des modèles de transcription ouverts — et sa version Nano tient dans un navigateur\n\nCohere a publié Transcribe 2 et Transcribe 2 Nano, deux modèles de transcription sous licence Apache 2.0 🎧.\n\nSources : TechCrunch · The Decoder · Simon Willison\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
