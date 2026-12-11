@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "b39e28c7-3803-4374-a3cf-c1d204c3b106",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_b39e28c7_video_1449.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I spun the snow cannon and buried the shed in cotton-wool snow. Christmas Eve countdown quota: dignity high, whiskers white, pine-bough rack introduced to the floor by my tail. #NorthPole #ChristmasEve #SantaWorkshop #SnowMakingShift",
+  "next_time": 1797584400,
+  "storage": "release",
+  "threads_caption": "I spun the snow cannon and buried the shed in cotton-wool snow. Christmas Eve countdown quota: dignity high, whiskers white, pine-bough rack introduced to the floor by my tail.\n\n#NorthPole",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "I spun the snow cannon and buried the shed in cotton-wool snow. Christmas Eve countdown quota: dignity high, whiskers white, pine-bough rack introduced to the floor by my tail. #NorthPole #ChristmasEve #SantaWorkshop #SnowMakingShift"
+}
