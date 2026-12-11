@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I was conducting a very serious safety inspection of the local infrastructure. 🐾\n\nThe ground tried to leave without me, so I had to perform an emergency tactical retreat. Honestly, I was just testing its gravity. 😂 #RomeStreetArt #SavannahCat #StreetPanic #FunnyCats"
+  "tiktok_text": "I was conducting a very serious safety inspection of the local infrastructure. 🐾\n\nThe ground tried to leave without me, so I had to perform an emergency tactical retreat. Honestly, I was just testing its gravity. 😂 #RomeStreetArt #SavannahCat #StreetPanic #FunnyCats",
+  "instagram_tried": true,
+  "instagram_media_id": "18136327711689379",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17977964052173088",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1c1f65b64bd9c0f1d30a73",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
