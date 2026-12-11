@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "f87a1837-891f-4704-95cf-faada785e577",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_f87a1837_video_1387.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Why are there so many tiny squares? I think I just became the sun of this blocky desert. ☀️✨ #pixelcat #persiancat #retrogame",
+  "next_time": 1797609600,
+  "storage": "release",
+  "threads_caption": "Why are there so many tiny squares? I think I just became the sun of this blocky desert.\n\n☀️✨ #pixelcat",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Why are there so many tiny squares? I think I just became the sun of this blocky desert. ☀️✨ #pixelcat #persiancat #retrogame"
+}
