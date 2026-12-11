@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "4ad3be1b-013f-47d6-8d5e-d29407da055a",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_4ad3be1b_video_455.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A meticulous reconstruction of Azure Heights, where wood and fabric textures create a tactile coastal dream. A quiet masterpiece capturing a moment of high-speed chaos. #GTA6 #GTAVI #GTA",
+  "next_time": 1797606000,
+  "storage": "release",
+  "threads_caption": "A meticulous reconstruction of Azure Heights, where wood and fabric textures create a tactile coastal dream. A quiet masterpiece capturing a moment of high-speed chaos.\n\n#GTA6",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A meticulous reconstruction of Azure Heights, where wood and fabric textures create a tactile coastal dream. A quiet masterpiece capturing a moment of high-speed chaos. #GTA6 #GTAVI #GTA"
+}
