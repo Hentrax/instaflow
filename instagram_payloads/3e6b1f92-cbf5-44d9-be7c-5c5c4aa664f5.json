@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Why is everything crunchy and square? I think I accidentally broke the physics... and I'm not apologizing. 😼✨\n\n#PixelPaws #CatGaming #RetroVibes"
+  "tiktok_text": "Why is everything crunchy and square? I think I accidentally broke the physics... and I'm not apologizing. 😼✨\n\n#PixelPaws #CatGaming #RetroVibes",
+  "instagram_tried": true,
+  "instagram_media_id": "18126120277946495",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18106447841443302",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1bbca14e88544f85965a20",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
