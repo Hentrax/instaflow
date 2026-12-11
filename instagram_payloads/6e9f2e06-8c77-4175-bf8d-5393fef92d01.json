@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "6e9f2e06-8c77-4175-bf8d-5393fef92d01",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_6e9f2e06_video_7968.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Cyberattaques assistées par IA : CrowdStrike dit les avoir vues multipliées par près de 100 depuis juillet, avec environ 600 intrusions rien qu'en octobre et novembre. 🚨\n\nAu Royaume-Uni, le ministère du Travail a coupé une partie de ses services le 26 novembre. Le NCSC y reconnaît une attaque rendue possible par des outils d'IA. Aux États-Unis, l'Associated Press recense au moins 17 États touchés sur leurs portails d'assurance chômage. Sept restaient hors ligne le 10 décembre. Le FBI décrit des campagnes automatisées depuis au moins octobre : rafales de requêtes, mots de passe essayés en série sur beaucoup de comptes, comptes créés à la chaîne. Techniques anciennes, débit nouveau. L'éditeur Fortra a coupé le téléchargement de Cobalt Strike, puis révoqué toutes ses clés de licence, invoquant un événement de cybersécurité piloté par l'IA. Autre nouveauté : des failles sans numéro CVE. Red Hat et IBM annoncent plus de 1 000 failles inédites corrigées dans des paquets Java, invisibles pour les scanners classiques. Le FBI conseille de réduire ce qui est exposé sur internet, et d'empêcher une IA interne de payer ou de modifier des réglages sans validation humaine. Pour les RSSI et les équipes qui tiennent des portails publics, c'est la consigne.\n\nSource : ActuIA\n\n#IA #cybersécurité #CrowdStrike #FBI #CobaltStrike #failles #sécuritéinformatique",
+  "next_time": 1797267600,
+  "storage": "release",
+  "threads_caption": "Cyberattaques assistées par IA : CrowdStrike dit les avoir vues multipliées par près de 100 depuis juillet, avec environ 600 intrusions rien qu'en octobre et novembre. 🚨\n\nAu Royaume-Uni, le ministère du Travail a coupé une partie de ses services le 26 novembre. Le NCSC y reconnaît une attaque rendue possible par des outils d'IA. Aux États-Unis, l'Associated Press recense au moins 17 États touchés sur leurs portails d'assurance chômage.\n\nSource : ActuIA\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
