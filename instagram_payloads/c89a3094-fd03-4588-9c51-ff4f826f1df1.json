@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A quiet corner of Coral Harbor, rendered in plaster and paper. A tiny, high-speed getaway for the resident of the turquoise hatchback. #GTA6 #GTAVI #GTA"
+  "tiktok_text": "A quiet corner of Coral Harbor, rendered in plaster and paper. A tiny, high-speed getaway for the resident of the turquoise hatchback. #GTA6 #GTAVI #GTA",
+  "instagram_tried": true,
+  "instagram_media_id": "17901567987416146",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18119130152142426",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1bae87623bb28540566478",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
