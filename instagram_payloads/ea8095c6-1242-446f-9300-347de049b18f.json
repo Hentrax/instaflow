@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The beach club just got its first VIP transport today! 🏖️🐕 One of the neighbors decided to offer a 'ferry' service, and honestly, the residents of Seaside Cove didn't mind one bit. They’re already planning the next trip! Who knew a local resident could be such a natural at transportation? (P.S. We think the driver is going to demand some extra treats for his excellent service.)"
+  "tiktok_text": "The beach club just got its first VIP transport today! 🏖️🐕 One of the neighbors decided to offer a 'ferry' service, and honestly, the residents of Seaside Cove didn't mind one bit. They’re already planning the next trip! Who knew a local resident could be such a natural at transportation? (P.S. We think the driver is going to demand some extra treats for his excellent service.)",
+  "instagram_tried": true,
+  "instagram_media_id": "18119044592615447",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18092805725290342",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1c10f59c37ae59d6080b66",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
