@@ -1,0 +1,43 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "5ba657a6-85bd-4fe0-89b8-d5ba2220f1e5",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_05.jpg"
+  ],
+  "caption": "Jensen Huang change la façon dont Nvidia vend son infrastructure IA : fini les puces vendues seules 📦\n\nDevant le comité du Renseignement de la Chambre des représentants, le PDG de Nvidia a annoncé un nouveau modèle commercial : livrer des systèmes informatiques complets, et non des composants isolés 🧩. Nvidia en garderait la propriété pendant toute leur utilisation, et les clouds devraient déclarer tous leurs utilisateurs finaux 👥. Quand elle est requise, une licence du département du Commerce s'impose, avec en plus des inspections physiques des machines 🔍. Les néoclouds non américains devront en outre utiliser Fleet, un logiciel open-source qui suit l'activité des GPU après livraison 📊. Huang affirme que de telles règles auraient permis d'éviter le détournement de puces par Megaspeed ⚠️.\n\nPour les néoclouds et hébergeurs GPU : Jensen Huang impose de déclarer chaque client final et d'ouvrir les machines ✅\n\nSource : TechCrunch\n\n#Nvidia #JensenHuang #Puces #Exportations #Cloud #GPU #IntelligenceArtificielle",
+  "next_time": 1797231600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_fb_reel_7930.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_story_slide_7930_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_story_slide_7930_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_story_slide_7930_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_story_slide_7930_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_story_slide_7930_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_story_slide_7930_05.jpg"
+  ],
+  "threads_caption": "Jensen Huang change la façon dont Nvidia vend son infrastructure IA : fini les puces vendues seules 📦\n\nDevant le comité du Renseignement de la Chambre des représentants, le PDG de Nvidia a annoncé un nouveau modèle commercial : livrer des systèmes informatiques complets, et non des composants isolés 🧩. Nvidia en garderait la propriété pendant toute leur utilisation, et les clouds devraient déclarer tous leurs utilisateurs finaux 👥.\n\nSource : TechCrunch\n\n#Nvidia",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
