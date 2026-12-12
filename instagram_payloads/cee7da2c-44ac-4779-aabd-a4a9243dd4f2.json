@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The Maine Coon thought he was the master of the dough, but the dough had other plans! 🍞🐾 #MaineCoon #KitchenChaos #CatChef #PastryFail #FunnyCats #BreadMaking"
+  "tiktok_text": "The Maine Coon thought he was the master of the dough, but the dough had other plans! 🍞🐾 #MaineCoon #KitchenChaos #CatChef #PastryFail #FunnyCats #BreadMaking",
+  "instagram_tried": true,
+  "instagram_media_id": "17919556857552074",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17921475774556736",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1d7064e4127730e16e5714",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
