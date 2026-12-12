@@ -1,0 +1,37 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "ca87cc62-3f78-4340-9373-c41fdc6f8d1a",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_03.jpg"
+  ],
+  "caption": "Affaire Megaspeed : l'enquête du Congrès sur Jensen Huang déborde maintenant sur Washington 🏛️\n\nAprès son passage devant le comité du Renseignement, en séance classifiée, les députés ne cachent pas leur mécontentement ⚠️. Pat Fallon : impossible de savoir s'il s'agit d'une activité criminelle ou d'une négligence incroyable. Surtout, le Wall Street Journal rapporte qu'ils veulent élarger : une enquête sur la gestion des contrôles à l'export par le département du Commerce 📊.\n\nPour les clouds et néoclouds acheteurs de GPU : après Jensen Huang, c'est toute la chaîne d'exportation qui est passée au crible ✅\n\nSource : TechCrunch\n\n#Nvidia #JensenHuang #Puces #Exportations #Congrès #IntelligenceArtificielle #Chine",
+  "next_time": 1797318000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_fb_reel_7987.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_story_slide_7987_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_story_slide_7987_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_story_slide_7987_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_story_slide_7987_03.jpg"
+  ],
+  "threads_caption": "Affaire Megaspeed : l'enquête du Congrès sur Jensen Huang déborde maintenant sur Washington 🏛️\n\nAprès son passage devant le comité du Renseignement, en séance classifiée, les députés ne cachent pas leur mécontentement ⚠️. Pat Fallon : impossible de savoir s'il s'agit d'une activité criminelle ou d'une négligence incroyable.\n\nSource : TechCrunch\n\n#Nvidia",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
