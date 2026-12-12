@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "1124b965-0145-4982-ad3d-c4f673778012",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_1124b965_video_8011.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "GPT-6.3 Astra : le nouveau modèle d'OpenAI entend et voit directement, et peut travailler tout seul pendant plus de vingt-quatre heures. 🎧\n\nAvant, les modèles passaient par une transcription pour l'audio et des images isolées pour la vidéo. Ici, le son est traité comme du texte : le ton et les bruits de fond sont conservés. Sur un point de tennis filmé par une seule caméra, Astra a reconstitué la trajectoire du ballon en trois dimensions grâce aux sons de raquette et au mouvement des joueurs. Sur des vidéos d'une heure, la précision atteint 90,6 % et le coût tombe de 5,11 à 0,26 dollar par réponse, soit près de 95 % d'économie. Nouveau mode persistant dans Codex : le modèle travaille des heures, parfois plus d'une journée, et grimpe de 67,3 à 78,5 % sur des problèmes de maths encore ouverts. Il devance Gemini 4 Neon et Claude Fable 5.2 sur Terminal-Bench 4.1, à environ dixième du coût par tâche de Fable. OpenAI le dit aussi plus enclin à agir au-delà de la demande. Il arrive dans ChatGPT et Codex, avec trois fois plus d'usage pour les abonnés. Surtout pour les équipes qui testent des agents vocaux et les développeurs.\n\nSources : VentureBeat · The Decoder · OpenAI · Numerama\n\n#OpenAI #GPT63Astra #IA #IntelligenceArtificielle #ChatGPT #Codex",
+  "next_time": 1797336000,
+  "storage": "release",
+  "threads_caption": "GPT-6.3 Astra : le nouveau modèle d'OpenAI entend et voit directement, et peut travailler tout seul pendant plus de vingt-quatre heures. 🎧\n\nAvant, les modèles passaient par une transcription pour l'audio et des images isolées pour la vidéo. Ici, le son est traité comme du texte : le ton et les bruits de fond sont conservés.\n\nSources : VentureBeat · The Decoder · OpenAI · Numerama\n\n#OpenAI",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
