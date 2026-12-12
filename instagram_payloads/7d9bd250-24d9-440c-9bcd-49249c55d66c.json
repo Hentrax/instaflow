@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "7d9bd250-24d9-440c-9bcd-49249c55d66c",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_7d9bd250_video_158.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Bringing a bit of Manhattan to the kitchen counter for breakfast. It’s a perfectly scaled commute until a local 'behemoth' decides to make an appearance. #miniature #scalemodel #tiltshift #tinyworld #miniaturephotography",
+  "next_time": 1797692400,
+  "storage": "release",
+  "threads_caption": "Bringing a bit of Manhattan to the kitchen counter for breakfast. It’s a perfectly scaled commute until a local 'behemoth' decides to make an appearance.\n\n#miniature",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Bringing a bit of Manhattan to the kitchen counter for breakfast. It’s a perfectly scaled commute until a local 'behemoth' decides to make an appearance. #miniature #scalemodel #tiltshift #tinyworld #miniaturephotography"
+}
