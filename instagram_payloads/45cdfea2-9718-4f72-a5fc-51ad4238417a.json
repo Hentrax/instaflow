@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Lost in the details of this biophilic coastal oasis. Every terraced garden and glass dome was crafted to feel like a living, breathing sanctuary. It's impressive how even the smallest gardener is so focused on his work."
+  "tiktok_text": "Lost in the details of this biophilic coastal oasis. Every terraced garden and glass dome was crafted to feel like a living, breathing sanctuary. It's impressive how even the smallest gardener is so focused on his work.",
+  "instagram_tried": true,
+  "instagram_media_id": "18146068090722496",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18027775619712574",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1d63b9eb81417f37170aa6",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
