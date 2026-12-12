@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "f4db774f-cc76-4f8c-9df3-98505bf95735",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_f4db774f_video_1452.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "He is flat on the floor, eyes huge, lining up my camera like it owes him nine lives. The wiggle has entered serious negotiations. 😼 #cat #serval #wigglewarning #floorstalker #deadpanpets #cameravictim",
+  "next_time": 1797670800,
+  "storage": "release",
+  "threads_caption": "He is flat on the floor, eyes huge, lining up my camera like it owes him nine lives. The wiggle has entered serious negotiations.\n\n😼 #cat",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "He is flat on the floor, eyes huge, lining up my camera like it owes him nine lives. The wiggle has entered serious negotiations. 😼 #cat #serval #wigglewarning #floorstalker #deadpanpets #cameravictim"
+}
