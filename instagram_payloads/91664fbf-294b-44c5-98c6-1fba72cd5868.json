@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "This Snow Leopard bus just took a literal leap of faith and swiped a news kiosk out of existence. 🐆🚌💨 #SnowLeopardExpress #CityCommute"
+  "tiktok_text": "This Snow Leopard bus just took a literal leap of faith and swiped a news kiosk out of existence. 🐆🚌💨 #SnowLeopardExpress #CityCommute",
+  "instagram_tried": true,
+  "instagram_media_id": "18130675078922273",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18180064033455205",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1d0f3deb81417f37fca5a2",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
