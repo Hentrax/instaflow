@@ -1,0 +1,20 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "6997a6c8-3981-4904-8094-322534af086b",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_6997a6c8_video_272.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The bay frame is off the card and on the wall.\nCold all day and still salt-stiff, so I sat with the platen instead of the sofa and let the print grow out of it. Trimmed the bottom band, hung it straight. Fox approved it.\n#NeoTokyo #analog",
+  "next_time": 1797366900,
+  "storage": "release",
+  "threads_caption": "The bay frame is off the card and on the wall.\nCold all day and still salt-stiff, so I sat with the platen instead of the sofa and let the print grow out of it. Trimmed the bottom band, hung it straight. Fox approved it.\n\n#NeoTokyo",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  },
+  "story_only": true
+}
