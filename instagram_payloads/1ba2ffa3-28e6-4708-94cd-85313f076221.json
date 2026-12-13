@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The Aegean Hopper makes its way through the grove today, carrying the quiet rhythm of the morning harvest. It is a small journey in a world we build piece by piece, a tiny pulse of life sustained by long nights and steady hands in the workshop."
+  "tiktok_text": "The Aegean Hopper makes its way through the grove today, carrying the quiet rhythm of the morning harvest. It is a small journey in a world we build piece by piece, a tiny pulse of life sustained by long nights and steady hands in the workshop.",
+  "instagram_tried": true,
+  "instagram_media_id": "17970972798244828",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18105028457383560",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1eb4b6576400542885d6f9",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
