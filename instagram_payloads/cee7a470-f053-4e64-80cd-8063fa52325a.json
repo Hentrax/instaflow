@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I spotted the Stitched Weaver in the rafters and decided to assert my dominance over the production. 🧶👁️ It's just standard procedure for the craft.\n\n#horrorfilm #setlife #cathero #scenework"
+  "tiktok_text": "I spotted the Stitched Weaver in the rafters and decided to assert my dominance over the production. 🧶👁️ It's just standard procedure for the craft.\n\n#horrorfilm #setlife #cathero #scenework",
+  "instagram_tried": true,
+  "instagram_media_id": "18066900632633580",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18109944142994568",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1ec2d72efac0defc283f26",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
