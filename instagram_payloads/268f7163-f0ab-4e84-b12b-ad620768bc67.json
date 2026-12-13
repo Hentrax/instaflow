@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "268f7163-f0ab-4e84-b12b-ad620768bc67",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_268f7163_video_310.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Indiana Jones and the Raiders of the Lost Ark. The characters are crafted from needle-felted wool, their fuzzy textures catching the light with a soft, matte glow. A peculiar stone pedestal appears to have been placed in the heart of the sanctuary.",
+  "next_time": 1797778800,
+  "storage": "release",
+  "threads_caption": "Indiana Jones and the Raiders of the Lost Ark. The characters are crafted from needle-felted wool, their fuzzy textures catching the light with a soft, matte glow. A peculiar stone pedestal appears to have been placed in the heart of the sanctuary.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Indiana Jones and the Raiders of the Lost Ark. The characters are crafted from needle-felted wool, their fuzzy textures catching the light with a soft, matte glow. A peculiar stone pedestal appears to have been placed in the heart of the sanctuary."
+}
