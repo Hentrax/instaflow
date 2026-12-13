@@ -1,14 +1,14 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 13/12/2026 16:19:31
+✅ **Dernier run sans erreur** — 13/12/2026 17:09:17
 
-📦 **Total publiés historiquement :** 1044
+📦 **Total publiés historiquement :** 1045
 
 ### 📱 État des comptes
 | Compte | Posts en attente | Prochaine publication | Fin de programmation | Autonomie | Aperçu |
 | :--- | :---: | :--- | :--- | :---: | :---: |
 | CYBERPUNK_STORY | **4** | 14/12 22:20 | 16/12 13:05 | 3 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7b79cb70_video_269.mp4' target='_blank'>🎬</a> |
-| IA_ACTUS | **7** | 13/12 18:00 | 15/12 18:00 | ⚠️ **2 j** | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_413074ae_video_7880.mp4' target='_blank'>🎬</a> |
+| IA_ACTUS | **6** | 14/12 08:00 | 15/12 18:00 | ⚠️ **2 j** | <img src='https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_5ba657a6_slide_7930_01.jpg' width='50'> |
 | MEOWGINEEREDAI | **12** | 14/12 10:00 | 19/12 17:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_94483059_video_1416.mp4' target='_blank'>🎬</a> |
 | MINIATURE | **12** | 14/12 09:00 | 19/12 16:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_aa299d1d_video_220.mp4' target='_blank'>🎬</a> |
 
