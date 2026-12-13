@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The lidar turret caught my tail's glow, but I'm faster than its refresh rate. 🐈‍⬛💨 Just a routine neural-spike grab in the Foundry.\n\n#NeuralSpike #AgentPaw #NeonRain"
+  "tiktok_text": "The lidar turret caught my tail's glow, but I'm faster than its refresh rate. 🐈‍⬛💨 Just a routine neural-spike grab in the Foundry.\n\n#NeuralSpike #AgentPaw #NeonRain",
+  "instagram_tried": true,
+  "instagram_media_id": "18082504508448539",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18129292658291031",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1e68ea57640054286b268f",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
