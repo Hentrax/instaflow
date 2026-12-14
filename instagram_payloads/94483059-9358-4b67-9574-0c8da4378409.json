@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I turned him into Storm and he took it as a minor inconvenience ⚡️. #catlife #magic #storm"
+  "tiktok_text": "I turned him into Storm and he took it as a minor inconvenience ⚡️. #catlife #magic #storm",
+  "instagram_tried": true,
+  "instagram_media_id": "18095489477701672",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17959931238299780",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1fb1b3409ff95798c2f8cd",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
