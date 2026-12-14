@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "There is a unique peace in a world where every movement is a deliberate ritual. You can almost hear the rhythmic scrape of a blade being honed in the morning mist."
+  "tiktok_text": "There is a unique peace in a world where every movement is a deliberate ritual. You can almost hear the rhythmic scrape of a blade being honed in the morning mist.",
+  "instagram_tried": true,
+  "instagram_media_id": "18136364977770498",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18098330963697596",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b1fa3accc218f1d97f6bb2a",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
