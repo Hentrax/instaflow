@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A dusty desert oasis trading post where the residents found a strange artifact to drive a massive freighter. They learned the controls a bit too quickly."
+  "tiktok_text": "A dusty desert oasis trading post where the residents found a strange artifact to drive a massive freighter. They learned the controls a bit too quickly.",
+  "instagram_tried": true,
+  "instagram_media_id": "18125980892472129",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18133392187890808",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b200630fdbcb87ed41e8977",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
