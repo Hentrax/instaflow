@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Taking my daily lap on this ledge. Honestly, the ground is just a bit of a mess down there. 🐾🏙️ #catlife #adventure #heights"
+  "tiktok_text": "Taking my daily lap on this ledge. Honestly, the ground is just a bit of a mess down there. 🐾🏙️ #catlife #adventure #heights",
+  "instagram_tried": true,
+  "instagram_media_id": "18124476970748887",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18106744481057554",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b2014449a0d4f4cee290bf5",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
