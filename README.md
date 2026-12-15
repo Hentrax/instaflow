@@ -1,14 +1,16 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 14/12/2026 21:27:47
+✅ **Dernier run sans erreur** — 15/12/2026 03:52:54
 
 📦 **Total publiés historiquement :** 1053
 
 ### 📱 État des comptes
 | Compte | Posts en attente | Prochaine publication | Fin de programmation | Autonomie | Aperçu |
 | :--- | :---: | :--- | :--- | :---: | :---: |
-| CYBERPUNK_STORY | **4** | 15/12 16:40 | 17/12 17:05 | 3 j | <img src='https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_117b6945_slide_271_01.jpg' width='50'> |
-| IA_ACTUS | **9** | 15/12 08:00 | 17/12 18:00 | 3 j | <img src='https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_01.jpg' width='50'> |
-| MEOWGINEEREDAI | **14** | 15/12 10:00 | 21/12 17:00 | 7 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_b0cd2035_video_1081.mp4' target='_blank'>🎬</a> |
-| MINIATURE | **14** | 15/12 09:00 | 21/12 16:00 | 7 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_093b7be8_video_389.mp4' target='_blank'>🎬</a> |
+| CYBERPUNK_STORY | **4** | 15/12 16:40 | 17/12 17:05 | ⚠️ **2 j** | <img src='https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_117b6945_slide_271_01.jpg' width='50'> |
+| IA_ACTUS | **9** | 15/12 08:00 | 17/12 18:00 | ⚠️ **2 j** | <img src='https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ca87cc62_slide_7987_01.jpg' width='50'> |
+| MEOWGINEEREDAI | **14** | 15/12 10:00 | 21/12 17:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_b0cd2035_video_1081.mp4' target='_blank'>🎬</a> |
+| MINIATURE | **14** | 15/12 09:00 | 21/12 16:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_093b7be8_video_389.mp4' target='_blank'>🎬</a> |
+
+> ⚠️ **File bientôt vide** (moins de 3 jours de programmation) : **CYBERPUNK_STORY** (2 j), **IA_ACTUS** (2 j) — pense à générer de nouveaux posts.
 
