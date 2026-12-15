@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "3e4e561a-3d26-4243-af8c-f7da80e3c78f",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_3e4e561a_video_505.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "All evening the village made the tinsel garland a favorite road: one hooked ride, one tumble in cotton snow, one run back to the ladders, then another. The needles were poor lumber and excellent canopy, and the little people seemed delighted that their best sledding hill was simply a tree.",
+  "next_time": 1797951600,
+  "storage": "release",
+  "threads_caption": "All evening the village made the tinsel garland a favorite road: one hooked ride, one tumble in cotton snow, one run back to the ladders, then another. The needles were poor lumber and excellent canopy, and the little people seemed delighted that their best sledding hill was simply a tree.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "All evening the village made the tinsel garland a favorite road: one hooked ride, one tumble in cotton snow, one run back to the ladders, then another. The needles were poor lumber and excellent canopy, and the little people seemed delighted that their best sledding hill was simply a tree."
+}
