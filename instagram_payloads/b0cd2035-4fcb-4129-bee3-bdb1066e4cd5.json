@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The ultimate prize of the living room: a wooden bird and a whole lot of attitude. 😼 One loses their dignity, the other gets the loot. #catdrama #livingroomwars #felinerivalry #catlife #tuxedocat #gingertabby"
+  "tiktok_text": "The ultimate prize of the living room: a wooden bird and a whole lot of attitude. 😼 One loses their dignity, the other gets the loot. #catdrama #livingroomwars #felinerivalry #catlife #tuxedocat #gingertabby",
+  "instagram_tried": true,
+  "instagram_media_id": "18648582892021245",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17898311607437978",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b2102c8afd874d9d05883ac",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
