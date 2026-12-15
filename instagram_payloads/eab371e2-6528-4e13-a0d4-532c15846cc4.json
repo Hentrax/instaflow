@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "eab371e2-6528-4e13-a0d4-532c15846cc4",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_eab371e2_video_8111.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Skydive, c'est le nouveau mode de ChatGPT sur Mac : vous parlez, et l'IA pilote elle-même votre ordinateur, en direct. 🖥️\n\nAvant, il enchaînait capture d'écran, réflexion, clic, nouvelle capture. Skydive reçoit un flux vidéo continu du bureau, votre voix en direct, et peut dessiner par-dessus vos logiciels pour montrer où cliquer. Conséquence : des réactions 17 fois plus rapides, 26 fois en mode « le plus rapide », soit plus de 300 clics par minute. Il lance souvent la première étape pendant que vous décrivez encore la suite. Sur des tâches de bureau réelles, il tourne autour de deux minutes, contre onze avant. Vous restez aux commandes : bouger la souris suffit pour reprendre la main, et il marque une pause avant d'envoyer un message ou de supprimer un fichier. OpenAI ne conserve ni vidéo ni audio de votre écran. Mais si un contrôle de sécurité signale un risque, un résumé texte et le journal des actions sont gardés 30 jours. Pour l'instant, Mac seulement, pour les Pro hors Europe, Royaume-Uni et Suisse, avec des quotas vite épuisés. Et ça change tout pour qui ne peut plus utiliser clavier et souris : montage vidéo à la voix.\n\nSources : The Decoder · OpenAI · TechCrunch · Numerama · VentureBeat\n\n#OpenAI #ChatGPT #Skydive #IA #AgentIA #Mac",
+  "next_time": 1797613200,
+  "storage": "release",
+  "threads_caption": "Skydive, c'est le nouveau mode de ChatGPT sur Mac : vous parlez, et l'IA pilote elle-même votre ordinateur, en direct. 🖥️\n\nAvant, il enchaînait capture d'écran, réflexion, clic, nouvelle capture. Skydive reçoit un flux vidéo continu du bureau, votre voix en direct, et peut dessiner par-dessus vos logiciels pour montrer où cliquer.\n\nSources : The Decoder · OpenAI · TechCrunch · Numerama · VentureBeat\n\n#OpenAI",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
