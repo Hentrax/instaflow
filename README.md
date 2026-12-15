@@ -1,6 +1,10 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 15/12/2026 15:16:58
+✅ **Dernier run sans erreur** — 15/12/2026 15:45:41
+
+## ⚠️ Avertissements (best effort, non bloquants)
+
+- `cyberpunk_story: Instagram 117b6945-4c05-4c5c-9c40-d0ec70a2e538 -> médias lisibles, échec côté Meta, reprise au prochain run : IG /media (item carousel) → HTTP 400 : {"message": "Only photo or video can be accepted as media type.", "code": 9004, "type": "OAuthException", "error_subcode": 2207052, "is_transient": false, "error_user_msg": "Impossible de récupérer le contenu multimédia à partir de cette URI : https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_117b6945_slide_271_02.jpg.Consultez la section sur les limitations dans notre document relatif au développement pour en savoir plus : https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating", "error_user_title": "Le téléchargement du contenu multimédia a échoué. L’URI du contenu multimédia ne répond pas à nos exigences.", "fbtrace_id": "Af7E-qotW_fz5pnmewVRwNy"}`
 
 📦 **Total publiés historiquement :** 1058
 
