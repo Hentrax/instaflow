@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "691def86-6b4f-4057-8fea-bee9fbd632fc",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_691def86_video_388.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Sometimes, the tiny tools just aren't enough for the task at hand. A little help from the 'Large' side makes for the perfect flip. 🍳✨",
+  "next_time": 1798012800,
+  "storage": "release",
+  "threads_caption": "Sometimes, the tiny tools just aren't enough for the task at hand. A little help from the 'Large' side makes for the perfect flip. 🍳✨",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Sometimes, the tiny tools just aren't enough for the task at hand. A little help from the 'Large' side makes for the perfect flip. 🍳✨"
+}
