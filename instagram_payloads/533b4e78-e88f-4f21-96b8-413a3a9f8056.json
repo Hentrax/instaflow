@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "533b4e78-e88f-4f21-96b8-413a3a9f8056",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_533b4e78_video_1455.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I aimed the cocoa dredger at mug dusting and flooded the kitchen with cocoa-and-sprinkle mass. 😼\nMy North Pole followers saw the dignity: uniform intact, snow on the window, and the tall red tin paying for my masterpiece. 🎄 #NorthPole #ChristmasEveCountdown #NiceList #SantaWorkshop",
+  "next_time": 1797930000,
+  "storage": "release",
+  "threads_caption": "I aimed the cocoa dredger at mug dusting and flooded the kitchen with cocoa-and-sprinkle mass. 😼\nMy North Pole followers saw the dignity: uniform intact, snow on the window, and the tall red tin paying for my masterpiece.\n\n🎄 #NorthPole",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "I aimed the cocoa dredger at mug dusting and flooded the kitchen with cocoa-and-sprinkle mass. 😼\nMy North Pole followers saw the dignity: uniform intact, snow on the window, and the tall red tin paying for my masterpiece. 🎄 #NorthPole #ChristmasEveCountdown #NiceList #SantaWorkshop"
+}
