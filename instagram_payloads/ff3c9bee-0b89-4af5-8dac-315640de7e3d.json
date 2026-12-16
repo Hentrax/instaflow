@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "This is a miniature of the backrooms. But once you look inside, the model stops being a model: in there, the place is real. Somewhere at the end of the long, repeating corridor, a lone inhabitant is still searching for a way out."
+  "tiktok_text": "This is a miniature of the backrooms. But once you look inside, the model stops being a model: in there, the place is real. Somewhere at the end of the long, repeating corridor, a lone inhabitant is still searching for a way out.",
+  "instagram_tried": true,
+  "instagram_media_id": "18140548306710711",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18134174146852979",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b22a8d36ec9b5e19db22610",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
