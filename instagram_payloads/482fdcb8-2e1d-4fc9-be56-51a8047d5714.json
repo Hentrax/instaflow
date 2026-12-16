@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "482fdcb8-2e1d-4fc9-be56-51a8047d5714",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_482fdcb8_video_1245.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The heist of the century just hit a structural integrity snag. 🍉🐾 #catfail #watermelonwar #caracalchaos #kitchencatastrophe #wildlifefails #epicfail",
+  "next_time": 1798016400,
+  "storage": "release",
+  "threads_caption": "The heist of the century just hit a structural integrity snag.\n\n🍉🐾 #catfail",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The heist of the century just hit a structural integrity snag. 🍉🐾 #catfail #watermelonwar #caracalchaos #kitchencatastrophe #wildlifefails #epicfail"
+}
