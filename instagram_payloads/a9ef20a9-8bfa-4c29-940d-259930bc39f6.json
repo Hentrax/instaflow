@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "a9ef20a9-8bfa-4c29-940d-259930bc39f6",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_06.jpg"
+  ],
+  "caption": "Sur Mac, Apple allume un voyant bleu pour les agents IA — et il est impossible à éteindre 👁️\n\nAvec macOS 27.3, Apple découpe l'autorisation qui permettait à une app de piloter un Mac en deux : « Accessibilité » d'un côté, « Ignorer les protections du système et des apps » de l'autre 🔐. C'est cette seconde autorisation, celle dont ont besoin les agents comme Claude ou ChatGPT pour cliquer, taper et lire à votre place, qui déclenche un indicateur de transparence : une icône bleue avec un compteur, qui liste les apps et l'historique de leurs actions ⚠️. Sauf qu'elle s'allume aussi pour une simple souris sans fil, qu'aucun réglage ne permet de masquer, et que des développeurs ont publié des bidouilles gratuites pour la recouvrir 🖱️.\n\nDévs d'agents IA et utilisateurs de Mac : ce voyant reste la seule trace visible de ce que l'agent fait 👉\n\nSource : Numerama\n\n#Apple #macOS #AgentsIA #Confidentialité #Sécurité #Mac #IntelligenceArtificielle",
+  "next_time": 1797786000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_slide_8233_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_fb_reel_8233.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_story_slide_8233_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_story_slide_8233_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_story_slide_8233_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_story_slide_8233_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_story_slide_8233_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_story_slide_8233_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a9ef20a9_story_slide_8233_06.jpg"
+  ],
+  "threads_caption": "Sur Mac, Apple allume un voyant bleu pour les agents IA — et il est impossible à éteindre 👁️\n\nAvec macOS 27.3, Apple découpe l'autorisation qui permettait à une app de piloter un Mac en deux : « Accessibilité » d'un côté, « Ignorer les protections du système et des apps » de l'autre 🔐.\n\nSource : Numerama\n\n#Apple",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
