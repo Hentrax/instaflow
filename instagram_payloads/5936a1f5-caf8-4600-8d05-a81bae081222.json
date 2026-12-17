@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The village square was perfectly still until the workshop's 'mountain' decided to speak. A sudden, heavy blizzard of sawdust is currently drifting through our streets, turning an ordinary afternoon into a winter wonderland of wood shavings. You can almost hear the planer humming just out of reach. 🪵💨"
+  "tiktok_text": "The village square was perfectly still until the workshop's 'mountain' decided to speak. A sudden, heavy blizzard of sawdust is currently drifting through our streets, turning an ordinary afternoon into a winter wonderland of wood shavings. You can almost hear the planer humming just out of reach. 🪵💨",
+  "instagram_tried": true,
+  "instagram_media_id": "18224070511356454",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18441794383195010",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b2397999e2b71323a25405b",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
