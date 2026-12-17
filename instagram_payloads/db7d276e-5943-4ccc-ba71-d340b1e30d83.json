@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "db7d276e-5943-4ccc-ba71-d340b1e30d83",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_06.jpg"
+  ],
+  "caption": "Meta Muse Video 2 détrône Google et prend la tête des classements vidéo IA 🚀\n\nMeta a présenté Muse Video 2 et Muse Image 2, deux modèles capables de transformer une photo, un croquis ou une animation 3D rudimentaire en jusqu'à 30 secondes de vidéo, avec dialogues, musique et bruitages 🎬 Muse Video 2 s'installe en tête de deux classements Arena, devant Google, avec 56 points d'avance en texte-vers-video et 72 points quand on anime une image 📊 Comptez 2,40 $ les 30 secondes, soit 8 cents la seconde, et 1 centime l'image avec Muse Image 2 — même si celui-ci reste 7e derrière OpenAI sur l'image ⚠️ Deux réserves : pas d'accès à l'API depuis l'Illinois et le Texas, et la vidéo est exclue de la rétention zéro des données.\n\nAgences pub, e-commerçants et réalisateurs comme Henry Daubrez : un plan retouché sans repasser au tournage 🎬\n\nSources : VentureBeat · TechCrunch\n\n#Meta #IntelligenceArtificielle #VideoIA #MuseVideo2 #Publicité #Createurs",
+  "next_time": 1797750000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_slide_8215_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_fb_reel_8215.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_story_slide_8215_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_story_slide_8215_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_story_slide_8215_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_story_slide_8215_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_story_slide_8215_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_story_slide_8215_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_db7d276e_story_slide_8215_06.jpg"
+  ],
+  "threads_caption": "Meta Muse Video 2 détrône Google et prend la tête des classements vidéo IA 🚀\n\nMeta a présenté Muse Video 2 et Muse Image 2, deux modèles capables de transformer une photo, un croquis ou une animation 3D rudimentaire en jusqu'à 30 secondes de vidéo, avec dialogues, musique et bruitages 🎬 Muse Video 2 s'installe en tête de deux classements Arena, devant Google, avec 56 points d'avance en texte-vers-video et 72 points quand on anime une image 📊…\n\nSources : VentureBeat · TechCrunch\n\n#Meta",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
