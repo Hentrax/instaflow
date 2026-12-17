@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Borrowed a car, hit a fountain, made a clean getaway. 😼🚗\n#GTA6 #GTAVI #GTA"
+  "tiktok_text": "Borrowed a car, hit a fountain, made a clean getaway. 😼🚗\n#GTA6 #GTAVI #GTA",
+  "instagram_tried": true,
+  "instagram_media_id": "18102247811399820",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17986697595134749",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b240857587a3358294b6647",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
