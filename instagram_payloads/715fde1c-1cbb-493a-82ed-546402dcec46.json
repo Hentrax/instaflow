@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "715fde1c-1cbb-493a-82ed-546402dcec46",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_715fde1c_video_8253.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Plus de 300 mathématiciens demandent le boycott d'un chercheur d'Anthropic. 🧮\n\nLevent Alpöge a annoncé le 20 novembre avoir démontré avec Claude l'hypothèse de Riemann, une énigme vieille de 167 ans sur la répartition des nombres premiers. Le 16 décembre, Álvaro Lozano-Robledo, professeur de mathématiques au Connecticut, a publié une lettre ouverte : cesser de collaborer avec lui, un comportement qu'il dit antiscientifique. Ils l'ont signé, entre autres, Michael Harris, lauréat du prix Clay en 2007, et Ricardo Pérez-Marco, directeur de recherche au CNRS. Le reproche porte sur la forme : plus de 14 millions de lignes de code, publiées dans Lean, le langage qui permet à un ordinateur de vérifier chaque étape d'une démonstration. Et les noms des théorèmes remplacés par des codes, comme « w864104 ». Pour un ordinateur, ça ne change rien. Pour un humain, c'est illisible. Les 41 énoncés ont bien passé les vérifications formales. Mais les mathématiciens et les étudiants qui doivent comprendre ces preuves sont appelés, eux, à refuser du code rendu illisible volontairement.\n\nSource : Numerama\n\n#IA #IntelligenceArtificielle #Mathématiques #Anthropic #Claude #Recherche #Science",
+  "next_time": 1797768000,
+  "storage": "release",
+  "threads_caption": "Plus de 300 mathématiciens demandent le boycott d'un chercheur d'Anthropic. 🧮\n\nLevent Alpöge a annoncé le 20 novembre avoir démontré avec Claude l'hypothèse de Riemann, une énigme vieille de 167 ans sur la répartition des nombres premiers. Le 16 décembre, Álvaro Lozano-Robledo, professeur de mathématiques au Connecticut, a publié une lettre ouverte : cesser de collaborer avec lui, un comportement qu'il dit antiscientifique.\n\nSource : Numerama\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
