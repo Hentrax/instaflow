@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The residents of our little Scandinavian fishing village decided that the pixels weren't quite large enough for their ambitions today. They’ve staged a daring escape to give the \"Great Shimmering Mirrors\" a proper polish. A little secret for the owner: they’re making sure those shades are perfectly clear for your next trip."
+  "tiktok_text": "The residents of our little Scandinavian fishing village decided that the pixels weren't quite large enough for their ambitions today. They’ve staged a daring escape to give the \"Great Shimmering Mirrors\" a proper polish. A little secret for the owner: they’re making sure those shades are perfectly clear for your next trip.",
+  "instagram_tried": true,
+  "instagram_media_id": "18114289295297663",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17982473517156510",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b23fa263cc45767922951c5",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
