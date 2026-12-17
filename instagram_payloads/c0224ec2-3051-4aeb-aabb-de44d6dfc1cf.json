@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Why are these weird cats throwing sparks and water at each other? I didn't sign up for this circus. 🙄 #weirdcats #forestdrama #confusedcat"
+  "tiktok_text": "Why are these weird cats throwing sparks and water at each other? I didn't sign up for this circus. 🙄 #weirdcats #forestdrama #confusedcat",
+  "instagram_tried": true,
+  "instagram_media_id": "17987220579129898",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18115933967569440",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b23a58f92ff9b69bfb436c3",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
