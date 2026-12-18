@@ -42,5 +42,17 @@
       8
     ],
     "timezone": ""
-  }
+  },
+  "instagram_tried": true,
+  "instagram_media_id": "18456691315133233",
+  "done": {
+    "instagram": true,
+    "threads": true
+  },
+  "attempts": {},
+  "fetch_wait_since": {
+    "instagram_story": 1797583180,
+    "facebook": 1797583500
+  },
+  "threads_media_id": "18160525966548850"
 }
