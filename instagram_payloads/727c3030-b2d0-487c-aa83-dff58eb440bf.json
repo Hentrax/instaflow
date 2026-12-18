@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "727c3030-b2d0-487c-aa83-dff58eb440bf",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_727c3030_video_8262.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Mistral 5 Nano et Flash : deux modèles ouverts en préversion, lâchés en torrent. 63 et 258 gigaoctets à télécharger. 🐈\n\nNano, c'est 95 milliards de paramètres, dont 7 seulement actifs à chaque requête. Flash en compte 422, dont 24. Des modèles allégés, faits pour tourner moins cher. Flash prend 40,4 sur l'index d'intelligence d'Artificial Analysis : top 5 des modèles ouverts, au niveau de DeepSeek V4.1 Flash, et sept fois plus petit que Kimi K3.1. Nano, lui, dépasse des modèles plus gros comme Inkling 2 Small et se situe au niveau de Claude Haiku 5.5. Et ils tournent chez soi : Nano tient sur un seul GPU H100, Flash demande huit H100 ou deux B200. Mistral met en avant la cybersécurité : Nano égale le meilleur score des modèles ouverts sur le cyber, et refuse de 97 à 100 % des requêtes malveillantes. Les poids sont libres sur Hugging Face, sous une licence proche du MIT. Pour Pierre Stock, chez Mistral, ils visent les DSI qui gardent leurs données en interne, et les petits labs.\n\nSources : Numerama · Mistral AI · TechCrunch\n\n#Mistral #IA #ModelesOuverts #OpenSource #IAfrancaise #IntelligenceArtificielle",
+  "next_time": 1797836400,
+  "storage": "release",
+  "threads_caption": "Mistral 5 Nano et Flash : deux modèles ouverts en préversion, lâchés en torrent. 63 et 258 gigaoctets à télécharger. 🐈\n\nNano, c'est 95 milliards de paramètres, dont 7 seulement actifs à chaque requête. Flash en compte 422, dont 24. Des modèles allégés, faits pour tourner moins cher.\n\nSources : Numerama · Mistral AI · TechCrunch\n\n#Mistral",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
