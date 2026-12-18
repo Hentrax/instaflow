@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "f30a5baa-35dc-4444-8053-bd0b16faa677",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_f30a5baa_video_8248.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Google a présenté deux modèles pour parler à une IA en direct : Gemini Live 1 et Gemini Live Duplex 1. Ce dernier arrive premier au classement Speech-to-Speech d'Artificial Analysis. 🎙️\n\nDuplex 1 supprime le tour de parole strict : il écoute et il voit pendant qu'il parle, au lieu d'attendre la fin de votre phrase. Concrètement, vous pouvez l'interrompre en pleine réponse, et il peut reprendre la parole de lui-même, sans couper le flux vidéo. Live 1, lui, vise les agents en production : il parle plus de 70 langues et enchaîne les tâches et les appels d'outils plus fiablement. Les deux modèles donnent accès à plus de 2 000 voix, et appliquent 95 % de remise sur les tokens d'entrée mis en cache. Ils sont disponibles dans Google AI Studio et via l'API Live Interactions, et Live 1 arrive aussi dans l'application Gemini sur mobile. Chaque audio est marqué par un filigrane SynthID. Surtout utile aux développeurs d'agents vocaux et aux applications mobiles : une IA qui regarde ce qu'on lui montre et parle en même temps, sans attente.\n\nSource : The Decoder\n\n#IA #Google #Gemini #GeminiLive #Voix #IntelligenceArtificielle",
+  "next_time": 1797872400,
+  "storage": "release",
+  "threads_caption": "Google a présenté deux modèles pour parler à une IA en direct : Gemini Live 1 et Gemini Live Duplex 1. Ce dernier arrive premier au classement Speech-to-Speech d'Artificial Analysis. 🎙️\n\nDuplex 1 supprime le tour de parole strict : il écoute et il voit pendant qu'il parle, au lieu d'attendre la fin de votre phrase. Concrètement, vous pouvez l'interrompre en pleine réponse, et il peut reprendre la parole de lui-même, sans couper le flux vidéo.\n\nSource : The Decoder\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
