@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A meticulous reconstruction of Azure Heights, where wood and fabric textures create a tactile coastal dream. A quiet masterpiece capturing a moment of high-speed chaos. #GTA6 #GTAVI #GTA"
+  "tiktok_text": "A meticulous reconstruction of Azure Heights, where wood and fabric textures create a tactile coastal dream. A quiet masterpiece capturing a moment of high-speed chaos. #GTA6 #GTAVI #GTA",
+  "instagram_tried": true,
+  "instagram_media_id": "18494279710114564",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18362387908174761",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b254c74a836adf36fa20ad8",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
