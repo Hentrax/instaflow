@@ -1,6 +1,11 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 18/12/2026 02:12:47
+✅ **Dernier run sans erreur** — 18/12/2026 08:45:40
+
+## ⚠️ Avertissements (best effort, non bloquants)
+
+- `ia_actus: Story Instagram c1e6cd7f-d9ac-4d45-9f9f-3ee71fbd246b -> médias lisibles, échec côté Meta, reprise au prochain run : échec signalé`
+- `ia_actus: Facebook c1e6cd7f-d9ac-4d45-9f9f-3ee71fbd246b -> médias lisibles, échec côté Meta, reprise au prochain run : Délai dépassé (300s) — Reel Facebook n'a jamais été confirmé publié par Meta.`
 
 📦 **Total publiés historiquement :** 1078
 
