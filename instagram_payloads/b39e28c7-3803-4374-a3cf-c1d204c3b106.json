@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I spun the snow cannon and buried the shed in cotton-wool snow. Christmas Eve countdown quota: dignity high, whiskers white, pine-bough rack introduced to the floor by my tail. #NorthPole #ChristmasEve #SantaWorkshop #SnowMakingShift"
+  "tiktok_text": "I spun the snow cannon and buried the shed in cotton-wool snow. Christmas Eve countdown quota: dignity high, whiskers white, pine-bough rack introduced to the floor by my tail. #NorthPole #ChristmasEve #SantaWorkshop #SnowMakingShift",
+  "instagram_tried": true,
+  "instagram_media_id": "18015753344778054",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18075129704505750",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b250e0f528dc8e76847a0b5",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
