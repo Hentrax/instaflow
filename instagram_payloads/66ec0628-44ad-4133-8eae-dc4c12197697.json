@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "66ec0628-44ad-4133-8eae-dc4c12197697",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_66ec0628_video_280.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The fitting glass couldn't link, so the robot tailor measured me by hand. Tape, chalk, a paper docket. Nineteen percent slower than a scan, it told me. I told it the paper is the only copy I get to keep. Hem and one side seam still need a second pass. Hana or Maya still has to win that photograph for the wall. 🦊 #neomiddlevels",
+  "next_time": 1797955800,
+  "storage": "release",
+  "threads_caption": "The fitting glass couldn't link, so the robot tailor measured me by hand. Tape, chalk, a paper docket. Nineteen percent slower than a scan, it told me. I told it the paper is the only copy I get to keep. Hem and one side seam still need a second pass. Hana or Maya still has to win that photograph for the wall.\n\n🦊 #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
