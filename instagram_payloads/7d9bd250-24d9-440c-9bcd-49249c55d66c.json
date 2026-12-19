@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Bringing a bit of Manhattan to the kitchen counter for breakfast. It’s a perfectly scaled commute until a local 'behemoth' decides to make an appearance. #miniature #scalemodel #tiltshift #tinyworld #miniaturephotography"
+  "tiktok_text": "Bringing a bit of Manhattan to the kitchen counter for breakfast. It’s a perfectly scaled commute until a local 'behemoth' decides to make an appearance. #miniature #scalemodel #tiltshift #tinyworld #miniaturephotography",
+  "instagram_tried": true,
+  "instagram_media_id": "18127202662947575",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "17907051831372143",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b269d133f69accb1cd05e72",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
