@@ -1,0 +1,37 @@
+{
+  "compte": "miniature",
+  "pub_id": "c83b0b8f-accd-4823-afb1-086187b4e574",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_03.jpg"
+  ],
+  "caption": "Finding peace in the salt-crusted corners of a Norwegian fjord village. The air smells of cedar and old memories—or maybe just a very talented maker’s workshop. Which spot would you visit first? 1, 2, or 3?\n\n#miniatureworld #handcrafted #norwegianvillage #modelmaking #tinyarchitecture",
+  "next_time": 1798297200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_fb_reel_269.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_story_slide_269_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c83b0b8f_slide_269_03.jpg"
+  ],
+  "threads_caption": "Finding peace in the salt-crusted corners of a Norwegian fjord village. The air smells of cedar and old memories—or maybe just a very talented maker’s workshop. Which spot would you visit first? 1, 2, or 3?\n\n#miniatureworld",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  }
+}
