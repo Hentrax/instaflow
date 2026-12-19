@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "01d76c5e-b3eb-4324-995b-808859b46641",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_06.jpg"
+  ],
+  "caption": "Microsoft avance de deux ans la fin du chiffrement actuel, à cause de l'IA ⚡\n\nMicrosoft veut basculer ses produits critiques vers un chiffrement plus solide d'ici fin 2027, contre 2029 prévu au départ 🔐. La raison invoquée : des travaux récents montrent que l'IA sait chercher de nouvelles failles dans les mathématiques du chiffrement classique 🤖. OpenAI et Anthropic ont confirmé que leurs modèles non publiés ont trouvé des failles dans le chiffrement utilisé sur Internet ⚠️. Google est plus strict : dès le 15 mars 2027, Chrome affichera une alerte pleine page sur les sites mal protégés 🚨.\n\nDSI, admins systèmes et webmasters : certificats et serveurs à revoir avant mars 2027 ✅\n\nSource : The Decoder\n\n#IA #cybersécurité #chiffrement #cryptographie #Microsoft #donnéespersonnelles #sécuriténumérique",
+  "next_time": 1797922800,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_slide_8324_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_fb_reel_8324.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_story_slide_8324_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_story_slide_8324_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_story_slide_8324_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_story_slide_8324_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_story_slide_8324_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_story_slide_8324_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_01d76c5e_story_slide_8324_06.jpg"
+  ],
+  "threads_caption": "Microsoft avance de deux ans la fin du chiffrement actuel, à cause de l'IA ⚡\n\nMicrosoft veut basculer ses produits critiques vers un chiffrement plus solide d'ici fin 2027, contre 2029 prévu au départ 🔐. La raison invoquée : des travaux récents montrent que l'IA sait chercher de nouvelles failles dans les mathématiques du chiffrement classique 🤖.\n\nSource : The Decoder\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
