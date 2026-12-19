@@ -1,0 +1,37 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "7cab8a40-411a-48ce-a70d-cdbdbc5a35d9",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_03.jpg"
+  ],
+  "caption": "The tree is standing in the flat, lit, and the flat has a centre now.\nBrown paper off the root cradle. Cradle in a shallow tray by the window.\nThe needles hold amber all the way down the branch when I run my palm along it.\nChrome fox plush at the base. The paper photograph stays in its sleeve against the trunk, unframed. Hana says frame it, Maya says don't. Nobody has won it yet.\nThe cleaning robot spent the whole job trying to take the paper wrapping and pushed it in one slow circle before giving up.\nThe print wall caught some of the glow. That is the whole report. 🦊 #neomiddlevels",
+  "next_time": 1798050000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_03.jpg"
+  ],
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_story_slide_282_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_7cab8a40_slide_282_03.jpg"
+  ],
+  "threads_caption": "The tree is standing in the flat, lit, and the flat has a centre now.\nBrown paper off the root cradle. Cradle in a shallow tray by the window.\nThe needles hold amber all the way down the branch when I run my palm along it.\nChrome fox plush at the base. The paper photograph stays in its sleeve against the trunk, unframed. Hana says frame it, Maya says don't. Nobody has won it yet.\n\n🦊 #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  },
+  "story_only": true
+}
