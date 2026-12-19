@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Six nights of felting the little wool figures for the North Pole street, each hat bent by hand, each face given eyebrows fine enough to read at a glance. The toy workshop doors got sanded down twice, the candy-cane lamp posts got wound from paper, and the sleigh got loaded one parcel at a time until the reindeer could not shift it. Somebody in the house sprayed a little artificial snow over the outer street just for the photograph, so the whole village sits under a warm thin blanket of it and the little wool people are already claiming it back."
+  "tiktok_text": "Six nights of felting the little wool figures for the North Pole street, each hat bent by hand, each face given eyebrows fine enough to read at a glance. The toy workshop doors got sanded down twice, the candy-cane lamp posts got wound from paper, and the sleigh got loaded one parcel at a time until the reindeer could not shift it. Somebody in the house sprayed a little artificial snow over the outer street just for the photograph, so the whole village sits under a warm thin blanket of it and the little wool people are already claiming it back.",
+  "instagram_tried": true,
+  "instagram_media_id": "18149856286509657",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18094164026270091",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b263c1d26775268ff384364",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
