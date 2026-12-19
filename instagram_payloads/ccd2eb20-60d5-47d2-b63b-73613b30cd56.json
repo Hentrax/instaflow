@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "ccd2eb20-60d5-47d2-b63b-73613b30cd56",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_ccd2eb20_video_527.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A tiny woman works with unhurried precision: the collar is aligned, the needle is threaded, each stitch is drawn taut and the loose thread is trimmed. When the final fold settles, a finished collar waits on its little stand.",
+  "next_time": 1798272000,
+  "storage": "release",
+  "threads_caption": "A tiny woman works with unhurried precision: the collar is aligned, the needle is threaded, each stitch is drawn taut and the loose thread is trimmed. When the final fold settles, a finished collar waits on its little stand.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A tiny woman works with unhurried precision: the collar is aligned, the needle is threaded, each stitch is drawn taut and the loose thread is trimmed. When the final fold settles, a finished collar waits on its little stand."
+}
