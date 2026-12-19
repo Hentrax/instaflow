@@ -18,5 +18,23 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "He is flat on the floor, eyes huge, lining up my camera like it owes him nine lives. The wiggle has entered serious negotiations. 😼 #cat #serval #wigglewarning #floorstalker #deadpanpets #cameravictim"
+  "tiktok_text": "He is flat on the floor, eyes huge, lining up my camera like it owes him nine lives. The wiggle has entered serious negotiations. 😼 #cat #serval #wigglewarning #floorstalker #deadpanpets #cameravictim",
+  "instagram_tried": true,
+  "instagram_media_id": "18504289753108596",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "threads_media_id": "18660978238023927",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b2648abd0c4ec9f2a4bcdb2",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
