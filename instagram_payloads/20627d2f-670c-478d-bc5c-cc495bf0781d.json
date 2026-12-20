@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "20627d2f-670c-478d-bc5c-cc495bf0781d",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_20627d2f_video_1363.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The Great Silk Siege of 2024: when the pouch gives way, everyone loses their dignity but the silk is everywhere. 😹 #CatWars #SilkStorm #SavannahCat #BritishShorthair #ChaosInMotion #PetLife",
+  "next_time": 1798387200,
+  "storage": "release",
+  "threads_caption": "The Great Silk Siege of 2024: when the pouch gives way, everyone loses their dignity but the silk is everywhere.\n\n😹 #CatWars",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The Great Silk Siege of 2024: when the pouch gives way, everyone loses their dignity but the silk is everywhere. 😹 #CatWars #SilkStorm #SavannahCat #BritishShorthair #ChaosInMotion #PetLife"
+}
