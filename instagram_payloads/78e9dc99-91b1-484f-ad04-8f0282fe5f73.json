@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "78e9dc99-91b1-484f-ad04-8f0282fe5f73",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_78e9dc99_video_1295.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Living the dream of every lawn-care professional: zero effort, maximum spin. 🎡🐈 #AbyssinianAdventure #RobotMower #CatLife #GardenStyle #SpinCycle #WhimsicalPets",
+  "next_time": 1798362000,
+  "storage": "release",
+  "threads_caption": "Living the dream of every lawn-care professional: zero effort, maximum spin.\n\n🎡🐈 #AbyssinianAdventure",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Living the dream of every lawn-care professional: zero effort, maximum spin. 🎡🐈 #AbyssinianAdventure #RobotMower #CatLife #GardenStyle #SpinCycle #WhimsicalPets"
+}
