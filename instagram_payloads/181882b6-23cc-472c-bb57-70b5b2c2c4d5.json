@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "181882b6-23cc-472c-bb57-70b5b2c2c4d5",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_181882b6_video_449.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A quiet moment of domestic tension, where a simple gift becomes the center of a complex disagreement. Every fold of the velvet and every line in their faces tells a story of a long afternoon spent debating the past.",
+  "next_time": 1798383600,
+  "storage": "release",
+  "threads_caption": "A quiet moment of domestic tension, where a simple gift becomes the center of a complex disagreement. Every fold of the velvet and every line in their faces tells a story of a long afternoon spent debating the past.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A quiet moment of domestic tension, where a simple gift becomes the center of a complex disagreement. Every fold of the velvet and every line in their faces tells a story of a long afternoon spent debating the past."
+}
