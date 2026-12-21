@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "6f33fb55-a3dd-400e-8c20-4ee87bb2d147",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_6f33fb55_video_463.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "There is a certain magic in building Lumière Heights, block by block, trying to capture the sharp geometry of the Art Deco era. Every spire and promenade was a labor of love. I suppose I should have anticipated that a city this beautiful would naturally attract a bit of... gravity-based chaos.",
+  "next_time": 1798470000,
+  "storage": "release",
+  "threads_caption": "There is a certain magic in building Lumière Heights, block by block, trying to capture the sharp geometry of the Art Deco era. Every spire and promenade was a labor of love. I suppose I should have anticipated that a city this beautiful would naturally attract a bit of... gravity-based chaos.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "There is a certain magic in building Lumière Heights, block by block, trying to capture the sharp geometry of the Art Deco era. Every spire and promenade was a labor of love. I suppose I should have anticipated that a city this beautiful would naturally attract a bit of... gravity-based chaos."
+}
