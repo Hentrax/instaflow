@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "531d0566-59a1-42a1-8212-2c1ecaa4b090",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_531d0566_video_1365.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "My Maine Coon thinks that jumping spider is real and just wants to hunt it! 🤣 I can't stop laughing at his face. Who else has a tech-obsessed cat? #MaineCoon #FunnyCats #CatLogic #TechCat",
+  "next_time": 1798448400,
+  "storage": "release",
+  "threads_caption": "My Maine Coon thinks that jumping spider is real and just wants to hunt it! 🤣 I can't stop laughing at his face. Who else has a tech-obsessed cat?\n\n#MaineCoon",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "My Maine Coon thinks that jumping spider is real and just wants to hunt it! 🤣 I can't stop laughing at his face. Who else has a tech-obsessed cat? #MaineCoon #FunnyCats #CatLogic #TechCat"
+}

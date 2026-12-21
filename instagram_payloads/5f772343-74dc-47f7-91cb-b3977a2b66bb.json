@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "5f772343-74dc-47f7-91cb-b3977a2b66bb",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_5f772343_video_1127.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "My cat hit the button on the stand mixer and created a mountain of whipped cream. 🍰🐾 He made enough to feed a village, then decided the vase didn't belong there. #pastrychef #kitchenchaos",
+  "next_time": 1798473600,
+  "storage": "release",
+  "threads_caption": "My cat hit the button on the stand mixer and created a mountain of whipped cream. 🍰🐾 He made enough to feed a village, then decided the vase didn't belong there.\n\n#pastrychef",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "My cat hit the button on the stand mixer and created a mountain of whipped cream. 🍰🐾 He made enough to feed a village, then decided the vase didn't belong there. #pastrychef #kitchenchaos"
+}
