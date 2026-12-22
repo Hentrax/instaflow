@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "65546f3d-0492-4417-8858-c1cbc2fc148b",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_65546f3d_video_383.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Exploring the frozen needle-felted caves. The silver star certainly gave him a growth spurt!",
+  "next_time": 1798531200,
+  "storage": "release",
+  "threads_caption": "Exploring the frozen needle-felted caves. The silver star certainly gave him a growth spurt!",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Exploring the frozen needle-felted caves. The silver star certainly gave him a growth spurt!"
+}
