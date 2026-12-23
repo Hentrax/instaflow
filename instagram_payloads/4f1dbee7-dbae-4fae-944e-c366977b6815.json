@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "4f1dbee7-dbae-4fae-944e-c366977b6815",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_4f1dbee7_video_273.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The midday sun feels particularly heavy today. It’s amazing how a small heater in the corner of the workshop can make the whole village feel like it’s melting.",
+  "next_time": 1798642800,
+  "storage": "release",
+  "threads_caption": "The midday sun feels particularly heavy today. It’s amazing how a small heater in the corner of the workshop can make the whole village feel like it’s melting.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The midday sun feels particularly heavy today. It’s amazing how a small heater in the corner of the workshop can make the whole village feel like it’s melting."
+}
