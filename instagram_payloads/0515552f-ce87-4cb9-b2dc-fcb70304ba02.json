@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "0515552f-ce87-4cb9-b2dc-fcb70304ba02",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_0515552f_video_1181.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Dropping the hottest laundry-day anthem yet! 🎤🫧 My voice is as smooth as these towels. #LaundromatLive #CatSinger #LaundryDayVibes",
+  "next_time": 1798621200,
+  "storage": "release",
+  "threads_caption": "Dropping the hottest laundry-day anthem yet! 🎤🫧 My voice is as smooth as these towels.\n\n#LaundromatLive",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Dropping the hottest laundry-day anthem yet! 🎤🫧 My voice is as smooth as these towels. #LaundromatLive #CatSinger #LaundryDayVibes"
+}
