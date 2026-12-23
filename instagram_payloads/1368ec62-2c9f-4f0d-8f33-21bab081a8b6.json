@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "1368ec62-2c9f-4f0d-8f33-21bab081a8b6",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_1368ec62_video_1296.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "My cat is literally ironing my laundry right now. 🐈‍⬛ I think he's trying to steal my job! #catsoftiktok #domesticworker #caughtintheact",
+  "next_time": 1798646400,
+  "storage": "release",
+  "threads_caption": "My cat is literally ironing my laundry right now. 🐈‍⬛ I think he's trying to steal my job!\n\n#catsoftiktok",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "My cat is literally ironing my laundry right now. 🐈‍⬛ I think he's trying to steal my job! #catsoftiktok #domesticworker #caughtintheact"
+}
