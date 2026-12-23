@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "9dd266c6-f56b-4aaa-bfd5-f7a1270645ea",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9dd266c6_video_290.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Late train to the hot springs. Guard shuffled the cars and I won the lower bunk out loud, in front of everyone. I'm carrying nothing. Again. ♨️ #neomiddlevels #nighttrain",
+  "next_time": 1798320000,
+  "storage": "release",
+  "threads_caption": "Late train to the hot springs. Guard shuffled the cars and I won the lower bunk out loud, in front of everyone. I'm carrying nothing. Again.\n\n♨️ #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
