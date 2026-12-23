@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "fd0bffe4-e227-4117-8a3d-a771ed02be42",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_fd0bffe4_video_8440.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Mistral 5 Nano tient sur un simple ordinateur portable d'étudiant. Ce petit modèle a dépassé le seuil de la médaille d'or de l'Olympiade internationale de maths, pour environ deux dollars. 🧮\n\nMistral en annonce un autre : Discovery, une équipe d'une douzaine de scientifiques dédiée à la recherche scientifique. Sur CritPt et RiemannBench, deux bancs de physique et de maths de niveau recherche, Mistral domine les modèles à poids ouverts et passe devant Claude Fable 5.1. À l'Olympiade internationale de maths, Mistral 5 Flash a signé 42 points sur 42, comme Claude Fable 5. Moins d'un dollar de son côté, 51 dollars de l'autre. Au concours Putnam, le 5 décembre, les deux modèles ont résolu 11 problèmes sur 12, sans accès au web ni à aucun outil. L'équipe veut aussi des instruments : simulations de la matière quantique avec l'École polytechnique, et un projet avec le CERN, un modèle entraîné sur des milliards de collisions simulées. Pour les doctorants et les laboratoires publics, qui n'ont pas le budget des géants, Mistral publie ses méthodes, ses données et ses traces de raisonnement.\n\nSource : Mistral AI\n\n#IA #Mistral #Recherche #Science #OpenSource #Maths #Physique",
+  "next_time": 1798268400,
+  "storage": "release",
+  "threads_caption": "Mistral 5 Nano tient sur un simple ordinateur portable d'étudiant. Ce petit modèle a dépassé le seuil de la médaille d'or de l'Olympiade internationale de maths, pour environ deux dollars. 🧮\n\nMistral en annonce un autre : Discovery, une équipe d'une douzaine de scientifiques dédiée à la recherche scientifique.\n\nSource : Mistral AI\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
