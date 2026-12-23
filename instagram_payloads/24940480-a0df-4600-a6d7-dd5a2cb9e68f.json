@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "On the top treetop spar above the square, I stepped a crumb of ice off the edge and leaned into the sky 😼 Santa's helper panics with all his little bells while I sit, face the lens, and take the view like furniture. #ChristmasEve #HighWalk #CatView"
+  "tiktok_text": "On the top treetop spar above the square, I stepped a crumb of ice off the edge and leaned into the sky 😼 Santa's helper panics with all his little bells while I sit, face the lens, and take the view like furniture. #ChristmasEve #HighWalk #CatView",
+  "instagram_tried": true,
+  "instagram_media_id": "18138463150764533",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_24940480_video_1458.mp4",
+      "video_id": "1448776943690694",
+      "finishing_at": 1798041966
+    },
+    "threads": {
+      "created_at": 1798041998,
+      "kind": "VIDEO",
+      "container_id": "18113302166327981"
+    }
+  },
+  "threads_media_id": "18165418756506988",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b2bf1aebe4c8a3c25d0ab4b",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
