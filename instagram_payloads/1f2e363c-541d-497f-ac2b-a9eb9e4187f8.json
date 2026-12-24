@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "1f2e363c-541d-497f-ac2b-a9eb9e4187f8",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_1f2e363c_video_460.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A little sled and a big chair led to a very unplanned winter rehearsal! ❄️😂\n\n#miniatures #wintersports #handcrafted",
+  "next_time": 1798729200,
+  "storage": "release",
+  "threads_caption": "A little sled and a big chair led to a very unplanned winter rehearsal!\n\n❄️😂 #miniatures",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A little sled and a big chair led to a very unplanned winter rehearsal! ❄️😂\n\n#miniatures #wintersports #handcrafted"
+}
