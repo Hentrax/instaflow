@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "358b3387-3131-47c8-b2ec-731c6073e999",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_358b3387_video_777.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "He’s not evicting the catnip, he’s launching the business of chaos! 😼🚀 Who’s hiring for a demolition expert? #CatBoss #WorkLifeBalance #FelineFun #ActionShot #InstaStory #TunaTime",
+  "next_time": 1798732800,
+  "storage": "release",
+  "threads_caption": "He’s not evicting the catnip, he’s launching the business of chaos! 😼🚀 Who’s hiring for a demolition expert?\n\n#CatBoss",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "He’s not evicting the catnip, he’s launching the business of chaos! 😼🚀 Who’s hiring for a demolition expert? #CatBoss #WorkLifeBalance #FelineFun #ActionShot #InstaStory #TunaTime"
+}
