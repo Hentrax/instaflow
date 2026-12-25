@@ -1,0 +1,20 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "8b09fd2b-90c8-4da4-aba4-35be34b30473",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_8b09fd2b_video_289.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The entry arch won: it fired sideways and soaked me on the last stretch home.\nTwo days in the mountains, last train down, and the walkway still wet from the melt off the ridge.\nThe fox is chrome and fine. I am soaked at the ankle.\nCounting it as a disciplined end to the week. 🦊",
+  "next_time": 1798410000,
+  "storage": "release",
+  "threads_caption": "The entry arch won: it fired sideways and soaked me on the last stretch home.\nTwo days in the mountains, last train down, and the walkway still wet from the melt off the ridge.\nThe fox is chrome and fine. I am soaked at the ankle.\nCounting it as a disciplined end to the week. 🦊",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  },
+  "story_only": true
+}
