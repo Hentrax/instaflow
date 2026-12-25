@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "80cd24f3-5ee9-4bf6-9d35-824f9f7e659f",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_80cd24f3_video_8458.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Muse arrive sur Mac dans toute l'Europe 🖥️ L'agent IA de Meta, qui tournait en Europe sans sa version ordinateur, la débride enfin.\n\nMuse tournait en Europe sans sa version Mac, en place aux États-Unis depuis septembre. Levée le 21 décembre, annoncée par le responsable des produits IA de Meta, Vishal Shah. Sur Mac, Muse ne travaille plus dans le cloud : il se sert de votre propre ordinateur. Vous partez, il continue, à condition que le Mac soit allumé et l'application ouverte. Le piège : avec l'accès complet au disque, ce que Muse lit peut transiter par le cloud de Meta, captures d'écran comprises. Laissez désactivé ce dont il n'a pas besoin. À qui ça sert : à ceux qui laissent un Mac allumé au bureau. L'app se télécharge sur le site de Meta, et vous gardez la main : Vishal Shah rappelle qu'on valide chaque action.\n\nSource : Numerama\n\n#IA #Meta #Muse #AgentIA #Mac #IntelligenceArtificielle",
+  "next_time": 1798480800,
+  "storage": "release",
+  "threads_caption": "Muse arrive sur Mac dans toute l'Europe 🖥️ L'agent IA de Meta, qui tournait en Europe sans sa version ordinateur, la débride enfin.\n\nMuse tournait en Europe sans sa version Mac, en place aux États-Unis depuis septembre. Levée le 21 décembre, annoncée par le responsable des produits IA de Meta, Vishal Shah. Sur Mac, Muse ne travaille plus dans le cloud : il se sert de votre propre ordinateur.\n\nSource : Numerama\n\n#IA",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
