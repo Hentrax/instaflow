@@ -1,6 +1,12 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 25/12/2026 08:17:33
+✅ **Dernier run sans erreur** — 25/12/2026 09:06:28
+
+## 🔑 Tokens à renouveler
+
+- ⚠️ **CYBERPUNK_STORY** — token Threads expire dans **10 j**
+
+> Renouveler dans 👤 Réglages → 🔑 Connexion → 🧵 Threads → ♻️ Prolonger de 60 jours, puis 📤 Envoyer les IDs vers GitHub.
 
 📦 **Total publiés historiquement :** 1138
 
