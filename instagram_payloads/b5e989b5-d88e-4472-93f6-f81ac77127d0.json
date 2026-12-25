@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "b5e989b5-d88e-4472-93f6-f81ac77127d0",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_b5e989b5_video_8482.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Anthropic a publié d'un seul coup 222 notes de recherche sur la cryptographie, toutes signées d'un commit au nom de Claude. 📚\n\nLa plus commentée, la note 11, étudie un plan pour protéger Bitcoin des futurs ordinateurs quantiques : une clé classique au quotidien, une clé de secours bien plus solide. Claude y repère une faille : si la sortie de secours n'a été préparée qu'avec la clé classique, la désactiver permettrait de bloquer les bitcoins de l'autre partie. Autre obstacle, la place : la clé de secours est très volumineuse, et un bloc Bitcoin passerait d'environ 4 700 paiements à un peu plus de 300. Sur les solutions post-quantiques, Claude annonce 57 % de schémas cassés quand ils reposent sur une astuce propre à leur conception, contre 7 % pour des problèmes bien étudiés. Les réactions divergent : le cryptographe Nadim Kobeissi parle de « slop », du contenu produit à la chaîne ; Yehuda Lindell, chez Coinbase, voit une « formidable conférence ». Pour les cryptographes et les développeurs de Bitcoin, l'essentiel reste à valider. Charles Guillemet, chez Ledger, parle d'un goulot d'étranglement : la validation humaine.\n\nSource : Numerama\n\n#IA #Anthropic #Claude #Cryptographie #Bitcoin #Quantique #Sécurité #Cryptomonnaie",
+  "next_time": 1798354800,
+  "storage": "release",
+  "threads_caption": "Anthropic a publié d'un seul coup 222 notes de recherche sur la cryptographie, toutes signées d'un commit au nom de Claude. 📚\n\nLa plus commentée, la note 11, étudie un plan pour protéger Bitcoin des futurs ordinateurs quantiques : une clé classique au quotidien, une clé de secours bien plus solide. Claude y repère une faille : si la sortie de secours n'a été préparée qu'avec la clé classique, la désactiver permettrait de bloquer les bitcoins de l'autre partie.\n\nSource : Numerama\n\n#IA",
+  "schedule": {
+    "delay_hours": 5.0,
+    "quiet_hours": [
+      23,
+      8
+    ],
+    "timezone": ""
+  }
+}
