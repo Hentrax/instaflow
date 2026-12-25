@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "a51d7bc7-f069-405a-89b2-9fa422743a8a",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a51d7bc7_video_8454.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Cloudflare annonce une explosion des appels à son équipe de réponse aux piratages : 3 000 % depuis le 1er décembre. La cause : des attaquants qui s'appuient sur des IA autonomes. 🚨\n\nCette équipe, l'unité REACT, a été lancée en octobre 2025 : elle met les entreprises en contact avec des vétérans de la sécurité pour gérer une intrusion. Cloudflare décrit des outils d'attaque pilotés par des agents IA, qui accélèrent fortement les campagnes. Des États sont concernés, avec des cibles gouvernementales. Et ces attaques commencent par le plus faible : les sites hors production, en développement, en test ou en recette, sont pris en priorité. Ces environnements n'ont ni la surveillance, ni les correctifs, ni les contrôles d'accès des systèmes en production. Cloudflare juge que ça doit changer. Sur une attaque réelle racontée anonymement, l'IA a enchaîné les techniques et parcouru d'immenses listes d'identifiants jusqu'à trouver une porte ouverte. Le réflexe conseillé : recenser chaque domaine, sous-domaine et API, y compris les environnements oubliés. Pour les équipes sécurité et les DSI, c'est à faire maintenant.\n\nSource : TechCrunch\n\n#IA #cybersécurité #Cloudflare #piratage #sécuritéinformatique",
+  "next_time": 1798376400,
+  "storage": "release",
+  "threads_caption": "Cloudflare annonce une explosion des appels à son équipe de réponse aux piratages : 3 000 % depuis le 1er décembre. La cause : des attaquants qui s'appuient sur des IA autonomes. 🚨\n\nCette équipe, l'unité REACT, a été lancée en octobre 2025 : elle met les entreprises en contact avec des vétérans de la sécurité pour gérer une intrusion. Cloudflare décrit des outils d'attaque pilotés par des agents IA, qui accélèrent fortement les campagnes.\n\nSource : TechCrunch\n\n#IA",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
