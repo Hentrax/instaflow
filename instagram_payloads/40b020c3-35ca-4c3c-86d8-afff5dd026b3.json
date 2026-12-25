@@ -1,0 +1,23 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "40b020c3-35ca-4c3c-86d8-afff5dd026b3",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_40b020c3_video_1496.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Last walk of the year. One bulb went off under my paw, I stepped over it, no drama 😼\nThe whole city started shouting above me and I sat down and the sign said something else, so fine, 2027. #newyeve #rooftop #cat #2027",
+  "next_time": 1798754400,
+  "storage": "release",
+  "new_year": true,
+  "threads_caption": "Last walk of the year. One bulb went off under my paw, I stepped over it, no drama 😼\nThe whole city started shouting above me and I sat down and the sign said something else, so fine, 2027.\n\n#newyeve",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Last walk of the year. One bulb went off under my paw, I stepped over it, no drama 😼\nThe whole city started shouting above me and I sat down and the sign said something else, so fine, 2027. #newyeve #rooftop #cat #2027"
+}
