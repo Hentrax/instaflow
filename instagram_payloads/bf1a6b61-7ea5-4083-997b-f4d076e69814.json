@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A bustling train station captured in every tiny detail, from the stone paving to the weary travelers. It is quite a mess on the platform now, but the commute is still going."
+  "tiktok_text": "A bustling train station captured in every tiny detail, from the stone paving to the weary travelers. It is quite a mess on the platform now, but the commute is still going.",
+  "instagram_tried": true,
+  "instagram_media_id": "18087528212753776",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_bf1a6b61_video_438.mp4",
+      "video_id": "1876894086646690",
+      "finishing_at": 1798186337
+    },
+    "threads": {
+      "created_at": 1798186362,
+      "kind": "VIDEO",
+      "container_id": "18110208146360235"
+    }
+  },
+  "threads_media_id": "18203928061415963",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b2e259a3b7750b7ea77dff6",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
