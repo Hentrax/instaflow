@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "70d191ee-bf98-4858-8a80-3d2aac0e7d19",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_06.jpg"
+  ],
+  "caption": "Le Congrès américain vient de voter à l'unanimité le paquet de restrictions sur les puces IA le plus strict jamais adopté ⚡\n\nSénat puis Chambre des représentants, qui a voté 331 voix contre zéro, ont fusionné trois textes — AI OVERWATCH, Chip Security et Match Act — dans une seule loi d'exportation 👉 licence obligatoire pour envoyer des puces IA avancées vers la Chine, l'Iran ou tout « pays de préoccupation », traçage imposé des puces chez les fabricants comme Nvidia 📍, et alliés européens et japonais tenus d'aligner leurs règles sous peine de perdre l'accès aux puces américaines 🌍. L'UE dit « regretter » cette portée extraterritoriale, et la trêve commerciale entre Donald Trump et Xi Jinping, qui expire le 10 janvier, se retrouve fragilisée ⏳.\n\nPour Nvidia et Jensen Huang : traçage obligatoire des puces ⚠️. Pour les industriels européens, l'accès aux puces US se joue à Washington.\n\nSources : TechCrunch · Ars Technica\n\n#SemiConducteurs #Puces #EtatsUnis #Chine #Exportation #Nvidia #IA",
+  "next_time": 1798459200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_slide_8419_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_fb_reel_8419.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_story_slide_8419_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_story_slide_8419_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_story_slide_8419_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_story_slide_8419_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_story_slide_8419_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_story_slide_8419_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_70d191ee_story_slide_8419_06.jpg"
+  ],
+  "threads_caption": "Le Congrès américain vient de voter à l'unanimité le paquet de restrictions sur les puces IA le plus strict jamais adopté ⚡\n\nSénat puis Chambre des représentants, qui a voté 331 voix contre zéro, ont fusionné trois textes — AI OVERWATCH, Chip Security et Match Act — dans une seule loi d'exportation 👉 licence obligatoire pour envoyer des puces IA avancées vers la Chine, l'Iran ou tout « pays de préoccupation », traçage imposé des puces…\n\nSources : TechCrunch · Ars Technica\n\n#SemiConducteurs",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
