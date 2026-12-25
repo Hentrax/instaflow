@@ -1,0 +1,23 @@
+{
+  "compte": "miniature",
+  "pub_id": "d5198607-b98d-4637-9671-6a87551f0115",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_d5198607_video_544.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The old 2026 went down in one avalanche of real snow, and a brass 2027 took its place in a single knock. The little town erupted in cheers. ❄️🎉 #miniatures #scalemodel #newyear #minitown #winterdiorama",
+  "next_time": 1798754400,
+  "storage": "release",
+  "new_year": true,
+  "threads_caption": "The old 2026 went down in one avalanche of real snow, and a brass 2027 took its place in a single knock. The little town erupted in cheers.\n\n❄️🎉 #miniatures",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The old 2026 went down in one avalanche of real snow, and a brass 2027 took its place in a single knock. The little town erupted in cheers. ❄️🎉 #miniatures #scalemodel #newyear #minitown #winterdiorama"
+}
