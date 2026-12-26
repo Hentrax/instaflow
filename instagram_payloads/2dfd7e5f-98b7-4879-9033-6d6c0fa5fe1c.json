@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "2dfd7e5f-98b7-4879-9033-6d6c0fa5fe1c",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_2dfd7e5f_video_8523.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Les lunettes connectées à IA de Meta sont interdites de vente aux Pays-Bas. 🚫 Un tribunal néerlandais ordonne d'arrêter la commercialisation, immédiatement.\n\nLe motif: le design trop discret de ces lunettes, et un voyant d'enregistrement jugé peu clair, rendent plus facile de filmer quelqu'un sans qu'il le sache. La justice cite des reportages: des vidéos filmées à l'insu de centaines de femmes circulaient dans un groupe Telegram de 32 000 membres. Autre grief, le RGPD: Meta n'a pas expliqué comment elle traite les données personnelles des personnes filmées, ni sur quelle base légale. Sur l'assistant IA, le tribunal ajoute que masquer les visages ne suffit pas à anonymiser les données. Concrètement, Meta ne peut plus traiter les enregistrements des personnes vivant aux Pays-Bas, ni les utiliser pour entraîner ses modèles. Après le 18 janvier 2027: 100 000 € d'amende par jour, jusqu'à 10 millions. Meta conteste la décision et va faire appel. Pour les acheteurs de lunettes connectées et les fabricants d'objets qui filment, la question du consentement change de nature.\n\nSource : The Decoder\n\n#IA #Meta #LunettesConnectées #RGPD #Justice #ViePrivée",
+  "next_time": 1798567200,
+  "storage": "release",
+  "threads_caption": "Les lunettes connectées à IA de Meta sont interdites de vente aux Pays-Bas. 🚫 Un tribunal néerlandais ordonne d'arrêter la commercialisation, immédiatement.\n\nLe motif: le design trop discret de ces lunettes, et un voyant d'enregistrement jugé peu clair, rendent plus facile de filmer quelqu'un sans qu'il le sache. La justice cite des reportages: des vidéos filmées à l'insu de centaines de femmes circulaient dans un groupe Telegram de 32 000 membres.\n\nSource : The Decoder\n\n#IA",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
