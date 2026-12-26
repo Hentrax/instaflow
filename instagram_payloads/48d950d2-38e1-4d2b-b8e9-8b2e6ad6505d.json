@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "48d950d2-38e1-4d2b-b8e9-8b2e6ad6505d",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_48d950d2_video_415.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A quiet afternoon in a village that seems to fold into itself. A single piece of paper offers a glimpse into the unknown, and the traveler finds herself briefly caught in the illusion.",
+  "next_time": 1798902000,
+  "storage": "release",
+  "threads_caption": "A quiet afternoon in a village that seems to fold into itself. A single piece of paper offers a glimpse into the unknown, and the traveler finds herself briefly caught in the illusion.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A quiet afternoon in a village that seems to fold into itself. A single piece of paper offers a glimpse into the unknown, and the traveler finds herself briefly caught in the illusion."
+}
