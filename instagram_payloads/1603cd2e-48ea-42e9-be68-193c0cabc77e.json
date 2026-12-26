@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Four wraps of tape and a spring clamp, and he still had a corkscrew 😹 one bottle left on the floor though. #cat #abyssinian #kitchencat #corkpop #catsbeingcriminals #driedfish"
+  "tiktok_text": "Four wraps of tape and a spring clamp, and he still had a corkscrew 😹 one bottle left on the floor though. #cat #abyssinian #kitchencat #corkpop #catsbeingcriminals #driedfish",
+  "instagram_tried": true,
+  "instagram_media_id": "17973266784238934",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_1603cd2e_video_1484.mp4",
+      "video_id": "1153879987448368",
+      "finishing_at": 1798301063
+    },
+    "threads": {
+      "created_at": 1798301094,
+      "kind": "VIDEO",
+      "container_id": "18113893616327981"
+    }
+  },
+  "threads_media_id": "18194000257424833",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b2fe5c93b7750b7ea0e3dc2",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
