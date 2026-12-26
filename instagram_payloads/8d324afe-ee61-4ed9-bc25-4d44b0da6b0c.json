@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "8d324afe-ee61-4ed9-bc25-4d44b0da6b0c",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_8d324afe_video_1501.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "We lowered one of our own on a rope for the chicken thigh. Someone banged a broom at the ceiling and the thigh came back with us, so nobody lost anything except the plan. 🐾🍗 #heist #catcrew #chickenthief #ropeaccess #nightshift #mainecoon",
+  "next_time": 1798880400,
+  "storage": "release",
+  "threads_caption": "We lowered one of our own on a rope for the chicken thigh. Someone banged a broom at the ceiling and the thigh came back with us, so nobody lost anything except the plan.\n\n🐾🍗 #heist",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "We lowered one of our own on a rope for the chicken thigh. Someone banged a broom at the ceiling and the thigh came back with us, so nobody lost anything except the plan. 🐾🍗 #heist #catcrew #chickenthief #ropeaccess #nightshift #mainecoon"
+}
