@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "55a5d4f1-91a5-42d5-8afd-81dca50998c5",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_55a5d4f1_video_8526.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Claude Opus 5.6 a un défaut que Anthropic assume : son nouveau modèle est trop méfiant. 🧠 Et c'est un chercheur de l'entreprise qui le dit.\n\nSholto Douglas, chez Anthropic, le qualifie de modèle « pointu » : obsédé par les règles, les lois et les garde-fous qu'il s'invente lui-même. Conséquence très concrète : une équipe d'agents IA a demandé l'autorisation d'un autre agent 61 435 fois en une seule journée. Anthropic a publié un guide pour canaliser ça. Addy Osmani, qui travaille sur Claude Code, conseille de donner une grosse tâche d'un seul coup, avec un moyen de vérifier son travail. Et d'interdire les tests à répétition. Les commandes lentes peuvent tourner en parallèle : environ 8 % plus rapide, jusqu'à 15 % en le rappelant en cours de tâche. Pour les développeurs qui automatisent avec Claude : ne laissez pas les garde-fous uniquement dans le prompt, gardez les validations obligatoires dans le code.\n\nSources : The Decoder · Simon Willison\n\n#Claude #Anthropic #Opus56 #IntelligenceArtificielle #IA",
+  "next_time": 1798545600,
+  "storage": "release",
+  "threads_caption": "Claude Opus 5.6 a un défaut que Anthropic assume : son nouveau modèle est trop méfiant. 🧠 Et c'est un chercheur de l'entreprise qui le dit.\n\nSholto Douglas, chez Anthropic, le qualifie de modèle « pointu » : obsédé par les règles, les lois et les garde-fous qu'il s'invente lui-même. Conséquence très concrète : une équipe d'agents IA a demandé l'autorisation d'un autre agent 61 435 fois en une seule journée.\n\nSources : The Decoder · Simon Willison\n\n#Claude",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
