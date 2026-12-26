@@ -1,0 +1,40 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "aff217f8-983d-47ec-b051-bc7a020d84ca",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_04.jpg"
+  ],
+  "caption": "The drowned-street frame is printed, and it's on my wall now, beside the drone frame.\nOne matte sheet left in the platen, so one print — no spare to hang, none to give away.\nIt came out warm. The fir's light runs along both of them.\nStill open: whether the two water frames stay side by side or one of them moves. 🦊 #neomiddlevels",
+  "next_time": 1798667700,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_04.jpg"
+  ],
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_story_slide_293_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_aff217f8_slide_293_04.jpg"
+  ],
+  "threads_caption": "The drowned-street frame is printed, and it's on my wall now, beside the drone frame.\nOne matte sheet left in the platen, so one print — no spare to hang, none to give away.\nIt came out warm. The fir's light runs along both of them.\nStill open: whether the two water frames stay side by side or one of them moves.\n\n🦊 #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  },
+  "story_only": true
+}
