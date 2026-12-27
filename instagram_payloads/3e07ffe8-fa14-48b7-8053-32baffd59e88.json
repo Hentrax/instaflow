@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "3e07ffe8-fa14-48b7-8053-32baffd59e88",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_3e07ffe8_image_8446.png",
+  "media_type": "IMAGE",
+  "image_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_3e07ffe8_image_8446.png",
+  "caption": "Toute l'équipe vous souhaite une très belle année 2027 ! 🎉\n\nMerci de nous avoir lus en 2026. L'intelligence artificielle n'a pas fini de faire parler d'elle, et nous continuerons à vous l'expliquer simplement, une actualité à la fois.\n\nBonne année à toutes et à tous ✨\n\n#bonneannee #2027 #intelligenceartificielle #IA #actualiteIA",
+  "next_time": 1798754400,
+  "storage": "release",
+  "threads_caption": "Toute l'équipe vous souhaite une très belle année 2027 ! 🎉\n\nMerci de nous avoir lus en 2026. L'intelligence artificielle n'a pas fini de faire parler d'elle, et nous continuerons à vous l'expliquer simplement, une actualité à la fois.\n\nBonne année à toutes et à tous\n\n✨ #bonneannee",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
