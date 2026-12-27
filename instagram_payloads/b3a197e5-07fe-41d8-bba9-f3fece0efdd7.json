@@ -18,5 +18,37 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The village finally has its gateway to the water. A gift from the maker to the harbor workers, who seem eager to put it to use immediately."
+  "tiktok_text": "The village finally has its gateway to the water. A gift from the maker to the harbor workers, who seem eager to put it to use immediately.",
+  "instagram_tried": true,
+  "instagram_media_id": "17910356406674331",
+  "done": {
+    "instagram": true,
+    "facebook": true,
+    "threads": true
+  },
+  "attempts": {
+    "instagram_story": 1,
+    "facebook_story": 1
+  },
+  "fetch_wait_since": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_b3a197e5_video_466.mp4",
+      "video_id": "1194948996835381",
+      "finishing_at": 1798358915
+    },
+    "threads": {
+      "created_at": 1798358935,
+      "kind": "VIDEO",
+      "container_id": "18110589404360235"
+    }
+  },
+  "threads_media_id": "18502425790128380",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b30c7b8eecc05c0d3df1d39",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
