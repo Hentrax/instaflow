@@ -1,0 +1,43 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "0b0a150b-8395-4ff4-aea0-18a4f35913c5",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_05.jpg"
+  ],
+  "caption": "Huit fois moins cher pour un résultat presque équivalent : Tencent lance Hy4.1 Flash ⚡\n\nTencent a publié Hy4.1 Flash, un modèle à poids ouverts pensé pour le travail de bureau et l'usage d'un ordinateur 💻. Il lit du texte et des images, accepte un million de tokens de contexte et n'active que 12 milliards de ses 220 milliards de paramètres ⚙️. Sur le benchmark de bureau interne WorkIndex 2.0, il se place juste derrière Deepseek V4.1-Flash et le modèle phare Hy4, mais chaque tâche coûte environ 5 centimes contre près de 40 centimes pour Deepseek 💸. En pilotage d'ordinateur (OSWorld 2.1), il réussit 74,9 % des tâches contre 83,3 % à Deepseek 🖱️. Les poids sont téléchargeables sur Hugging Face.\n\nPoids en téléchargement sur Hugging Face : pour les devs qui automatisent diaporamas et tableurs, l'essai ne coûte presque rien ✅\nSource : The Decoder\n#Tencent #Hy41Flash #IA #ModelesOuverts #Deepseek #Bureautique #AgentsIA",
+  "next_time": 1798632000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_slide_8543_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_fb_reel_8543.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_story_slide_8543_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_story_slide_8543_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_story_slide_8543_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_story_slide_8543_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_story_slide_8543_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_0b0a150b_story_slide_8543_05.jpg"
+  ],
+  "threads_caption": "Huit fois moins cher pour un résultat presque équivalent : Tencent lance Hy4.1 Flash ⚡\n\nTencent a publié Hy4.1 Flash, un modèle à poids ouverts pensé pour le travail de bureau et l'usage d'un ordinateur 💻. Il lit du texte et des images, accepte un million de tokens de contexte et n'active que 12 milliards de ses 220 milliards de paramètres ⚙️.\n\nSource : The Decoder\n\n#Tencent",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
