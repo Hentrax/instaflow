@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "664a3a3e-1e4c-4b24-b7e6-e60cd31c2f62",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_664a3a3e_video_401.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Every block in this Rio de Janeiro model took months to assemble, from the intricate textures of the buildings to the sprawling layout of the districts. It's a piece of history captured in miniature, though a very unexpected visitor just arrived in the center of the city.",
+  "next_time": 1798988400,
+  "storage": "release",
+  "threads_caption": "Every block in this Rio de Janeiro model took months to assemble, from the intricate textures of the buildings to the sprawling layout of the districts. It's a piece of history captured in miniature, though a very unexpected visitor just arrived in the center of the city.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Every block in this Rio de Janeiro model took months to assemble, from the intricate textures of the buildings to the sprawling layout of the districts. It's a piece of history captured in miniature, though a very unexpected visitor just arrived in the center of the city."
+}
