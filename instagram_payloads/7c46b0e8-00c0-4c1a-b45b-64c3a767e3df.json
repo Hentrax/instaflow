@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "7c46b0e8-00c0-4c1a-b45b-64c3a767e3df",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_7c46b0e8_video_1352.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Management is trying to optimize the inventory rotation, but the new manager is a bit of a whirlwind. 🌀🐈 #catlife #inventorymanagement #spinning #caracal #chaos #workshop",
+  "next_time": 1798966800,
+  "storage": "release",
+  "threads_caption": "Management is trying to optimize the inventory rotation, but the new manager is a bit of a whirlwind.\n\n🌀🐈 #catlife",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Management is trying to optimize the inventory rotation, but the new manager is a bit of a whirlwind. 🌀🐈 #catlife #inventorymanagement #spinning #caracal #chaos #workshop"
+}
