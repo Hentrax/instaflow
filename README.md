@@ -1,6 +1,13 @@
 # 📊 Dashboard de Publication
 
-✅ **Dernier run sans erreur** — 27/12/2026 07:30:08
+✅ **Dernier run sans erreur** — 27/12/2026 08:09:40
+
+## ⚠️ Avertissements (best effort, non bloquants)
+
+- `miniature: Story Instagram b3a197e5-07fe-41d8-bba9-f3fece0efdd7 -> Command '['sudo', 'apt-get', 'install', '-y', 'ffmpeg']' timed out after 300 seconds`
+- `miniature: Story Facebook b3a197e5-07fe-41d8-bba9-f3fece0efdd7 -> installation FFmpeg échouée : E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 2668 (apt-get)
+E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?
+`
 
 📦 **Total publiés historiquement :** 1152
 
@@ -13,4 +20,11 @@
 | MINIATURE | **13** | 27/12 09:00 | 02/01 16:00 | 6 j | <a href='https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_b3a197e5_video_466.mp4' target='_blank'>🎬</a> |
 
 > ⚠️ **File bientôt vide** (moins de 3 jours de programmation) : **IA_ACTUS** (2 j) — pense à générer de nouveaux posts.
+
+### 🔁 Publications en cours de reprise
+| Compte | Pub | Tentatives échouées | Déjà publié sur |
+| :--- | :--- | :--- | :--- |
+| MINIATURE | `b3a197e5` | facebook_story×1, instagram_story×1 | facebook, instagram, threads |
+
+> Chaque réseau est réessayé indépendamment : ce qui est déjà publié ne repart pas.
 
