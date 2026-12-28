@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "7700562d-5ddd-49e0-8a17-bd66dca928a1",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_7700562d_video_1219.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A Savannah cat uses a leaf blower to clear the porch and ends up buried in a mountain of crunchy leaves. 🍂 It then sends the leaf blower into orbit with one swift paw.",
+  "next_time": 1799139600,
+  "storage": "release",
+  "threads_caption": "A Savannah cat uses a leaf blower to clear the porch and ends up buried in a mountain of crunchy leaves. 🍂 It then sends the leaf blower into orbit with one swift paw.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A Savannah cat uses a leaf blower to clear the porch and ends up buried in a mountain of crunchy leaves. 🍂 It then sends the leaf blower into orbit with one swift paw."
+}
