@@ -1,0 +1,37 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "fc9d74a3-f9c7-4537-b798-373fb1ca32c5",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_03.jpg"
+  ],
+  "caption": "First finished frame of the campaign, and it's the pier. Julian sent the selects while I was still holding my tea.\n\nThe far end. The twenty minutes on the line the survey drone drew.\nNothing done to my face in it. First time I've seen this job finished.\nThe phone is propped against the fox — better rig than the desk.\nThe call sheet is done. It's only paper now.\nRest of the selects still coming. Whether the pier frame gets printed, I haven't decided. 🦊\n#neomiddlevels",
+  "next_time": 1798800600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_03.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_fb_reel_298.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_story_slide_298_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_fc9d74a3_slide_298_03.jpg"
+  ],
+  "threads_caption": "First finished frame of the campaign, and it's the pier. Julian sent the selects while I was still holding my tea.\n\nThe far end. The twenty minutes on the line the survey drone drew.\nNothing done to my face in it. First time I've seen this job finished.\nThe phone is propped against the fox — better rig than the desk.\nThe call sheet is done. It's only paper now.\nRest of the selects still coming. Whether the pier frame gets printed, I haven't decided.\n\n🦊 #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
