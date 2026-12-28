@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "a37922cf-a6de-4e95-b596-cbaf6434fa00",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_a37922cf_slide_297_00.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The campaign is shot. Last mast down, the pier dark behind me, and I'm eating off the concrete.\n\nThe far end got its twenty minutes. On the line the survey drone drew, not the one we argued about in pencil. Julian said it over a closed case, then went to send selects when he's back up.\n\nTray bought for cash one level up — the stall opened its warm-air cabinet for the crew. Call sheet marked up twice now. I haven't seen one finished frame. Still open. 🧊\n#neomiddlevels #RawSignal",
+  "next_time": 1798754700,
+  "storage": "release",
+  "threads_caption": "The campaign is shot. Last mast down, the pier dark behind me, and I'm eating off the concrete.\n\nThe far end got its twenty minutes. On the line the survey drone drew, not the one we argued about in pencil. Julian said it over a closed case, then went to send selects when he's back up.\n\nTray bought for cash one level up — the stall opened its warm-air cabinet for the crew. Call sheet marked up twice now. I haven't seen one finished frame. Still open.\n\n🧊 #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
