@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "There is a certain magic in building Lumière Heights, block by block, trying to capture the sharp geometry of the Art Deco era. Every spire and promenade was a labor of love. I suppose I should have anticipated that a city this beautiful would naturally attract a bit of... gravity-based chaos."
+  "tiktok_text": "There is a certain magic in building Lumière Heights, block by block, trying to capture the sharp geometry of the Art Deco era. Every spire and promenade was a labor of love. I suppose I should have anticipated that a city this beautiful would naturally attract a bit of... gravity-based chaos.",
+  "instagram_tried": true,
+  "instagram_media_id": "17924988261532579",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_6f33fb55_video_463.mp4",
+      "video_id": "1718911310017446",
+      "finishing_at": 1798470442
+    },
+    "threads": {
+      "created_at": 1798470473,
+      "kind": "VIDEO",
+      "container_id": "18110803919360235"
+    }
+  },
+  "threads_media_id": "18033496412696274",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b327b6b326e2938d62c42d6",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
