@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "a4790db2-3ecd-4a79-bcae-66915b3baf20",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_a4790db2_video_1217.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Just a casual stroll on this high-altitude fin. I leaned way out for the view and sat back like a queen. 🐈✨ #HighAltitudeLife #CatLogic",
+  "next_time": 1799053200,
+  "storage": "release",
+  "threads_caption": "Just a casual stroll on this high-altitude fin. I leaned way out for the view and sat back like a queen.\n\n🐈✨ #HighAltitudeLife",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Just a casual stroll on this high-altitude fin. I leaned way out for the view and sat back like a queen. 🐈✨ #HighAltitudeLife #CatLogic"
+}
