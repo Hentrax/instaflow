@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "37b70388-9587-4a1b-a4a2-5ae09bec0de6",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_37b70388_video_479.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "This is a miniature of the backrooms. Once you look inside, the model stops being a model; in there the wallpaper, stained carpet and failing fluorescent light are real, and one woman is still walking toward a way out she has not found.",
+  "next_time": 1799136000,
+  "storage": "release",
+  "threads_caption": "This is a miniature of the backrooms. Once you look inside, the model stops being a model; in there the wallpaper, stained carpet and failing fluorescent light are real, and one woman is still walking toward a way out she has not found.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "This is a miniature of the backrooms. Once you look inside, the model stops being a model; in there the wallpaper, stained carpet and failing fluorescent light are real, and one woman is still walking toward a way out she has not found."
+}
