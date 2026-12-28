@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "45ee59d1-668e-47af-af59-769557be70eb",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_45ee59d1_video_300.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Made it back up from the waterfront with four minutes to spare.\n\nThe figures they spent last night fixing dropped straight over my gate. Right on time, this time.\n\nStill in the shoot clothes. Still haven't seen one frame. Happy new year from under the arch. 🦊\n#neondistrict",
+  "next_time": 1798758300,
+  "storage": "release",
+  "threads_caption": "Made it back up from the waterfront with four minutes to spare.\n\nThe figures they spent last night fixing dropped straight over my gate. Right on time, this time.\n\nStill in the shoot clothes. Still haven't seen one frame. Happy new year from under the arch.\n\n🦊 #neondistrict",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
