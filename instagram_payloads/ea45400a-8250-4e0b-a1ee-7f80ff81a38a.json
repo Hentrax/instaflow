@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "I definitely didn't 'panic' when I saw a mystical quartz grotto opening under my paws; I was simply checking the structural integrity.\nJust doing my daily safety inspection of the city's foundations. 💅✨ #BarcelonaBound #CatLogic #StreetArt"
+  "tiktok_text": "I definitely didn't 'panic' when I saw a mystical quartz grotto opening under my paws; I was simply checking the structural integrity.\nJust doing my daily safety inspection of the city's foundations. 💅✨ #BarcelonaBound #CatLogic #StreetArt",
+  "instagram_tried": true,
+  "instagram_media_id": "18160863892521816",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_ea45400a_video_1357.mp4",
+      "video_id": "2268404454553142",
+      "finishing_at": 1798535077
+    },
+    "threads": {
+      "created_at": 1798535122,
+      "kind": "VIDEO",
+      "container_id": "18114355811327981"
+    }
+  },
+  "threads_media_id": "18161933677538851",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b3377f228d8733306f9e106",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
