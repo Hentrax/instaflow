@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "d761b457-9589-435d-a64d-44ba1a81345e",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_d761b457_video_1321.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "My Abyssinian is literally mowing the lawn right now. 😹 I am crying. #catsoftiktok #funnycat #gardenlife",
+  "next_time": 1799312400,
+  "storage": "release",
+  "threads_caption": "My Abyssinian is literally mowing the lawn right now. 😹 I am crying.\n\n#catsoftiktok",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "My Abyssinian is literally mowing the lawn right now. 😹 I am crying. #catsoftiktok #funnycat #gardenlife"
+}
