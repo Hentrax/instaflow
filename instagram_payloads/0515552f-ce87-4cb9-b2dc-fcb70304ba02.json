@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "Dropping the hottest laundry-day anthem yet! 🎤🫧 My voice is as smooth as these towels. #LaundromatLive #CatSinger #LaundryDayVibes"
+  "tiktok_text": "Dropping the hottest laundry-day anthem yet! 🎤🫧 My voice is as smooth as these towels. #LaundromatLive #CatSinger #LaundryDayVibes",
+  "instagram_tried": true,
+  "instagram_media_id": "18086310395740606",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_0515552f_video_1181.mp4",
+      "video_id": "2335167920598953",
+      "finishing_at": 1798623481
+    },
+    "threads": {
+      "created_at": 1798623507,
+      "kind": "VIDEO",
+      "container_id": "18114527648327981"
+    }
+  },
+  "threads_media_id": "18011890431041556",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b34d134816c717eb7928364",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
