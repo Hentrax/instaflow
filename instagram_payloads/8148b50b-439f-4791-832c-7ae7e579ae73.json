@@ -1,0 +1,19 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "8148b50b-439f-4791-832c-7ae7e579ae73",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_8148b50b_video_299.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Back in the studio tonight. Ten days off and one day standing on concrete, so the low step went wide and the turn came late.\nRin slowed it once. The third time it landed. Not clean yet.\nThe rest of Julian's selects still haven't come through. I haven't decided on the pier frame. 🦊 #neomiddlevels",
+  "next_time": 1798922100,
+  "storage": "release",
+  "threads_caption": "Back in the studio tonight. Ten days off and one day standing on concrete, so the low step went wide and the turn came late.\nRin slowed it once. The third time it landed. Not clean yet.\nThe rest of Julian's selects still haven't come through. I haven't decided on the pier frame.\n\n🦊 #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
