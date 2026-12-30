@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "b9c39d2a-382f-4ca2-9e8c-858abad6b83f",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_b9c39d2a_video_337.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A bit of a bubble-filled afternoon in the village today. The atmosphere is quite floaty, thanks to a little help from our workshop neighbor.",
+  "next_time": 1799334000,
+  "storage": "release",
+  "threads_caption": "A bit of a bubble-filled afternoon in the village today. The atmosphere is quite floaty, thanks to a little help from our workshop neighbor.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A bit of a bubble-filled afternoon in the village today. The atmosphere is quite floaty, thanks to a little help from our workshop neighbor."
+}
