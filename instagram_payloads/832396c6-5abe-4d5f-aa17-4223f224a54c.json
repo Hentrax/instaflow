@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "832396c6-5abe-4d5f-aa17-4223f224a54c",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_832396c6_video_467.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "When the villagers of the Mediterranean coast found the gate to the great beyond, they didn't just leave—they brought their ambition with them. They’ve spent the afternoon engineering a magnificent bridge over a canyon in the walnut plains, a feat of engineering that even the owner of the phone would find impressive.",
+  "next_time": 1799222400,
+  "storage": "release",
+  "threads_caption": "When the villagers of the Mediterranean coast found the gate to the great beyond, they didn't just leave—they brought their ambition with them. They’ve spent the afternoon engineering a magnificent bridge over a canyon in the walnut plains, a feat of engineering that even the owner of the phone would find impressive.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "When the villagers of the Mediterranean coast found the gate to the great beyond, they didn't just leave—they brought their ambition with them. They’ve spent the afternoon engineering a magnificent bridge over a canyon in the walnut plains, a feat of engineering that even the owner of the phone would find impressive."
+}
