@@ -19,5 +19,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "The old 2026 went down in one avalanche of real snow, and a brass 2027 took its place in a single knock. The little town erupted in cheers. ❄️🎉 #miniatures #scalemodel #newyear #minitown #winterdiorama"
+  "tiktok_text": "The old 2026 went down in one avalanche of real snow, and a brass 2027 took its place in a single knock. The little town erupted in cheers. ❄️🎉 #miniatures #scalemodel #newyear #minitown #winterdiorama",
+  "instagram_tried": true,
+  "instagram_media_id": "18424026925090612",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_d5198607_video_544.mp4",
+      "video_id": "2390202875099544",
+      "finishing_at": 1798754725
+    },
+    "threads": {
+      "created_at": 1798754751,
+      "kind": "VIDEO",
+      "container_id": "18111400805360235"
+    }
+  },
+  "threads_media_id": "18088332818419844",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b36d1e01ce30ac4b7b56c53",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
