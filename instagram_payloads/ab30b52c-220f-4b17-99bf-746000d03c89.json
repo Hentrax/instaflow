@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "ab30b52c-220f-4b17-99bf-746000d03c89",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_06.jpg"
+  ],
+  "caption": "Claude Opus 5.6 n'est plus « zéro conservation » : Anthropic garde 30 jours les prompts des entreprises ⚠️\n\nAnthropic étend sa conservation par défaut de 30 jours des prompts et des réponses à Claude Opus 5.6, y compris pour les clients business qui ont signé un accord « zéro conservation » 🔒. L'entreprise invoque la sécurité : certaines attaques, comme le jailbreaking « best-of-N », n'apparaissent qu'en croisant des centaines de requêtes 👀. Quand un système signale une menace, quelques employés autorisés relisent les logs, puis tout est supprimé au bout de 30 jours, sans servir à entraîner les modèles 🗓️. Les particuliers des applis Claude ne sont pas touchés, et Opus 5.5 reste exempté.\n\nPour les DSI et RSSI : l'accord « zéro conservation » ne couvre plus Opus 5.6 → dérogation, Opus 5.5 ou safeguards à tester.\n\nSource : The Decoder\n\n#Anthropic #Claude #DonnéesPersonnelles #Entreprises #Sécurité #IntelligenceArtificielle #Confidentialité",
+  "next_time": 1798977600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_slide_8655_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_fb_reel_8655.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_story_slide_8655_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_story_slide_8655_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_story_slide_8655_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_story_slide_8655_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_story_slide_8655_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_story_slide_8655_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_ab30b52c_story_slide_8655_06.jpg"
+  ],
+  "threads_caption": "Claude Opus 5.6 n'est plus « zéro conservation » : Anthropic garde 30 jours les prompts des entreprises ⚠️\n\nAnthropic étend sa conservation par défaut de 30 jours des prompts et des réponses à Claude Opus 5.6, y compris pour les clients business qui ont signé un accord « zéro conservation » 🔒. L'entreprise invoque la sécurité : certaines attaques, comme le jailbreaking « best-of-N », n'apparaissent qu'en croisant des centaines de requêtes 👀.\n\nSource : The Decoder\n\n#Anthropic",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
