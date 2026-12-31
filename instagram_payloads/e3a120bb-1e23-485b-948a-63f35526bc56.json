@@ -1,0 +1,43 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "e3a120bb-1e23-485b-948a-63f35526bc56",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_05.jpg"
+  ],
+  "caption": "Anthropic s'excuse : Claude Desktop inspectait en douce des PC d'utilisateurs, et la société supprime les données ⚠️\n\nAnthropic a reconnu avoir caché dans Claude Desktop un module de vérification des machines, « Umber Finch », et s'excuse 🙇. La société supprime les données collectées, désactive le code et révèle pour la première fois que les applis Claude pour iPhone et Android embarquaient le même test 📱. Moins de 10 % des comptes personnels ont été concernés, du 15 au 27 décembre ; les comptes d'entreprise et l'API étaient exclus 📊.\nCompte perso sur un PC d'entreprise : vous pouviez être concerné ; l'IT doit pousser les mises à jour 💼\nSource : The Decoder\n#Anthropic #Claude #ViePrivée #DonnéesPersonnelles #IA #Sécurité",
+  "next_time": 1798999200,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_slide_8640_05.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_fb_reel_8640.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_story_slide_8640_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_story_slide_8640_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_story_slide_8640_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_story_slide_8640_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_story_slide_8640_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e3a120bb_story_slide_8640_05.jpg"
+  ],
+  "threads_caption": "Anthropic s'excuse : Claude Desktop inspectait en douce des PC d'utilisateurs, et la société supprime les données ⚠️\n\nAnthropic a reconnu avoir caché dans Claude Desktop un module de vérification des machines, « Umber Finch », et s'excuse 🙇. La société supprime les données collectées, désactive le code et révèle pour la première fois que les applis Claude pour iPhone et Android embarquaient le même test 📱.\n\nSource : The Decoder\n\n#Anthropic",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
