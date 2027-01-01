@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "c640ed4f-ef29-4ef5-966e-67b78628b6fe",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_c640ed4f_video_495.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "A canyon amphitheatre in cork and walnut shell, small enough to shelter under a teacup, holding one very hot battle. Blaziken took the circle by the end; Gyarados is still cooling its pride in the sand.",
+  "next_time": 1799395200,
+  "storage": "release",
+  "threads_caption": "A canyon amphitheatre in cork and walnut shell, small enough to shelter under a teacup, holding one very hot battle. Blaziken took the circle by the end; Gyarados is still cooling its pride in the sand.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "A canyon amphitheatre in cork and walnut shell, small enough to shelter under a teacup, holding one very hot battle. Blaziken took the circle by the end; Gyarados is still cooling its pride in the sand."
+}
