@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A little sled and a big chair led to a very unplanned winter rehearsal! ❄️😂\n\n#miniatures #wintersports #handcrafted"
+  "tiktok_text": "A little sled and a big chair led to a very unplanned winter rehearsal! ❄️😂\n\n#miniatures #wintersports #handcrafted",
+  "instagram_tried": true,
+  "instagram_media_id": "18112564088642548",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_1f2e363c_video_460.mp4",
+      "video_id": "1707816660891950",
+      "finishing_at": 1798816031
+    },
+    "threads": {
+      "created_at": 1798816060,
+      "kind": "VIDEO",
+      "container_id": "18111556523360235"
+    }
+  },
+  "threads_media_id": "18294648094288944",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b37c15e85d68a419c40f931",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
