@@ -12,7 +12,7 @@
     "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_de093720_slide_8553_06.jpg"
   ],
   "caption": "Vibe, l'agent de Mistral, a été infiltré début novembre — et l'e-mail d'alerte est arrivé 50 jours plus tard ⚠️\n\nUn inconnu est entré dans des sandboxes de Vibe, l'agent de Mistral, créées les 3 et 4 novembre. L'entreprise le confirme par courriel le 24 décembre, soit cinquante jours après les faits 🔒. Code source venu de GitHub, fichiers déposés, historique des sessions, mots de passe et clés ont pu être copiés : le vol lui-même n'est pas établi 👉. Point sensible : chaque sandbox de Vibe Code reçoit un jeton GitHub qui permet de lire les dépôts choisis et d'y envoyer du code au nom de l'utilisateur 🔑. Mistral demande de remplacer tous les mots de passe et clés et de surveiller l'activité du compte. Ni le nombre de personnes touchées ni la méthode de l'intrus ne sont connus.\n\nDéveloppeurs qui confient leurs dépôts GitHub à Vibe Code : vos clés de production doivent être remplacées dès maintenant 🔑\nSource : ActuIA\n#Mistral #Vibe #Sécurité #GitHub #FuiteDeDonnées #IA #Développeurs",
-  "next_time": 1798826400,
+  "next_time": 1798891200,
   "storage": "release",
   "fb_children": [
     "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_de093720_slide_8553_00.jpg",
