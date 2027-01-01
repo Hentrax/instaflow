@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "42985f0b-b132-48d0-9535-3e626260b341",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_42985f0b_video_1192.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "I nudged the Hourglass of Eons and watched the Clockwork Tower drown in a sea of gold. ⏳✨ My favorite bronze gear moved, but a masterpiece like this demands a small sacrifice!",
+  "next_time": 1799398800,
+  "storage": "release",
+  "threads_caption": "I nudged the Hourglass of Eons and watched the Clockwork Tower drown in a sea of gold. ⏳✨ My favorite bronze gear moved, but a masterpiece like this demands a small sacrifice!",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "I nudged the Hourglass of Eons and watched the Clockwork Tower drown in a sea of gold. ⏳✨ My favorite bronze gear moved, but a masterpiece like this demands a small sacrifice!"
+}
