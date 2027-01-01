@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "a22e2dbe-a57d-407f-b761-dc2d5970a359",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_06.jpg"
+  ],
+  "caption": "Claude a partagé les titres de vos conversations pendant plus de deux ans ⚠️\nAnthropic révèle une deuxième fuite Claude : de juin 2024 à décembre 2026, les titres, les URL, les projets et les artefacts de Claude web et Desktop — dont Claude Code et Claude Duet — ont été transmis au prestataire anti-fraude Sift, parfois avec des messages repris mot pour mot ou la position de mobiles. Les conversations complètes, les requêtes API et les services cloud n'étaient pas concernés, et Anthropic corrige la fuite, fait supprimer les données et audite ses autres prestataires. ⚠️ 👉 ✅ 🔧\nLes utilisateurs de Claude web et Desktop doivent savoir que leurs titres ont pu être partagés. 👉\nSource : The Decoder\n#IntelligenceArtificielle #Claude #Anthropic #DonneesPersonnelles #FuiteDeDonnees #IA #Confidentialite",
+  "next_time": 1799085600,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_slide_8690_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_fb_reel_8690.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_story_slide_8690_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_story_slide_8690_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_story_slide_8690_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_story_slide_8690_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_story_slide_8690_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_story_slide_8690_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_a22e2dbe_story_slide_8690_06.jpg"
+  ],
+  "threads_caption": "Claude a partagé les titres de vos conversations pendant plus de deux ans ⚠️\nAnthropic révèle une deuxième fuite Claude : de juin 2024 à décembre 2026, les titres, les URL, les projets et les artefacts de Claude web et Desktop — dont Claude Code et Claude Duet — ont été transmis au prestataire anti-fraude Sift, parfois avec des messages repris mot pour mot ou la position de mobiles.\n\nSource : The Decoder\n\n#IntelligenceArtificielle",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
