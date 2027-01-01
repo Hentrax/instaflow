@@ -1,0 +1,40 @@
+{
+  "compte": "cyberpunk_story",
+  "pub_id": "9126633f-86e0-4916-8ced-4baab9b97575",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_04.jpg"
+  ],
+  "caption": "Caught the apricot before it hit the mist rail.\n\nLate morning on a suspended fern terrace above the tram line — a new garden level I'd heard about. Out of the flat, alone, to photograph it in morning light.\n\nThe vat-grown apricot basket tilted, one rolled toward the mist rail, and I caught it laughing. Held it up, and it shifted pale gold to pink in the sun.\n\nThen the mist rail fogged the fern path ankle-deep while I photographed the basket and the path.\n\nPrint this frame or keep it on the card? Come back at sunset or not? Undecided on both. 🦊\n#neomiddlevels",
+  "next_time": 1799063100,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_04.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_fb_reel_302.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_story_slide_302_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/cyberpunk_story_9126633f_slide_302_04.jpg"
+  ],
+  "threads_caption": "Caught the apricot before it hit the mist rail.\n\nLate morning on a suspended fern terrace above the tram line — a new garden level I'd heard about. Out of the flat, alone, to photograph it in morning light.\n\nThe vat-grown apricot basket tilted, one rolled toward the mist rail, and I caught it laughing. Held it up, and it shifted pale gold to pink in the sun.\n\nThen the mist rail fogged the fern path ankle-deep while I photographed the basket and the path.\n\n🦊 #neomiddlevels",
+  "schedule": {
+    "delay_hours": 25.0,
+    "quiet_hours": [
+      22,
+      9
+    ],
+    "timezone": ""
+  }
+}
