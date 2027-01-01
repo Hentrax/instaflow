@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "He’s not evicting the catnip, he’s launching the business of chaos! 😼🚀 Who’s hiring for a demolition expert? #CatBoss #WorkLifeBalance #FelineFun #ActionShot #InstaStory #TunaTime"
+  "tiktok_text": "He’s not evicting the catnip, he’s launching the business of chaos! 😼🚀 Who’s hiring for a demolition expert? #CatBoss #WorkLifeBalance #FelineFun #ActionShot #InstaStory #TunaTime",
+  "instagram_tried": true,
+  "instagram_media_id": "18121037795237133",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_358b3387_video_777.mp4",
+      "video_id": "1912865183179023",
+      "finishing_at": 1798819679
+    },
+    "threads": {
+      "created_at": 1798819705,
+      "kind": "VIDEO",
+      "container_id": "18115038701327981"
+    }
+  },
+  "threads_media_id": "18115293880934998",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b37cf9a85d68a419c479325",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
