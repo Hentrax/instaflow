@@ -1,0 +1,46 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "582caaa3-9854-4dc1-864c-9a986a2a5ee4",
+  "media_type": "CAROUSEL",
+  "children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_06.jpg"
+  ],
+  "caption": "SpaceX aurait entraîné Grok sur les réponses de Claude, selon une enquête du New York Times ⚡\n\nLe New York Times affirme, après avoir interrogé une douzaine d'employés et ex-employés de SpaceX et consulté des notes internes, que les équipes de l'entreprise ont passé plus d'un an à comparer Grok aux réponses de Claude, parfois utilisées comme données d'entraînement 👀. La technique a un nom : la distillation, et les conditions d'utilisation d'Anthropic l'interdisent 🚫. Le journal raconte que des ingénieurs se seraient rabattus sur des comptes personnels quand Anthropic a coupé l'accès ⚠️. Elon Musk dément toute l'affaire et parle de « demi-vérités et de purs mensonges ».\n\nElon Musk dément : « demi-vérités et purs mensonges ». Il assure avoir coupé Claude lui-même et parle d'exemples « microscopiques » face aux 130 000 milliards de tokens de Grok ⚡\nSources : The Decoder · Numerama\n#IA #Grok #Claude #Anthropic #SpaceX #ElonMusk #Distillation",
+  "next_time": 1799172000,
+  "storage": "release",
+  "fb_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_00.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_slide_8669_06.jpg"
+  ],
+  "fb_reel_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_fb_reel_8669.mp4",
+  "story_slides": true,
+  "story_children": [
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_story_slide_8669_00.mp4",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_story_slide_8669_01.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_story_slide_8669_02.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_story_slide_8669_03.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_story_slide_8669_04.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_story_slide_8669_05.jpg",
+    "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_582caaa3_story_slide_8669_06.jpg"
+  ],
+  "threads_caption": "SpaceX aurait entraîné Grok sur les réponses de Claude, selon une enquête du New York Times ⚡\n\nLe New York Times affirme, après avoir interrogé une douzaine d'employés et ex-employés de SpaceX et consulté des notes internes, que les équipes de l'entreprise ont passé plus d'un an à comparer Grok aux réponses de Claude, parfois utilisées comme données d'entraînement 👀.\n\nSources : The Decoder · Numerama\n\n#IA",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
