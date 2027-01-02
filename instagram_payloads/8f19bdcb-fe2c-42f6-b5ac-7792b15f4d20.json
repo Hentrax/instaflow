@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "8f19bdcb-fe2c-42f6-b5ac-7792b15f4d20",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_8f19bdcb_video_1347.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Even for a wild feline, the 'whisk' of fate is a bit too much to handle. 🙀🥣 #CaracalChef #KitchenChaos #WildCooking #CatFail #CulinaryAdventure",
+  "next_time": 1799510400,
+  "storage": "release",
+  "threads_caption": "Even for a wild feline, the 'whisk' of fate is a bit too much to handle.\n\n🙀🥣 #CaracalChef",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Even for a wild feline, the 'whisk' of fate is a bit too much to handle. 🙀🥣 #CaracalChef #KitchenChaos #WildCooking #CatFail #CulinaryAdventure"
+}
