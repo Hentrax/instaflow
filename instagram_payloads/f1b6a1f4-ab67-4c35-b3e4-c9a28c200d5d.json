@@ -1,0 +1,22 @@
+{
+  "compte": "miniature",
+  "pub_id": "f1b6a1f4-ab67-4c35-b3e4-c9a28c200d5d",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_f1b6a1f4_video_457.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The construction site in the narrow alleyway captures the honest labor of building, where every brick and plank feels placed with intent. A sudden, joyful tide of blue has turned the work into a moment of unexpected play.",
+  "next_time": 1799481600,
+  "storage": "release",
+  "threads_caption": "The construction site in the narrow alleyway captures the honest labor of building, where every brick and plank feels placed with intent. A sudden, joyful tide of blue has turned the work into a moment of unexpected play.",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      17,
+      9
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The construction site in the narrow alleyway captures the honest labor of building, where every brick and plank feels placed with intent. A sudden, joyful tide of blue has turned the work into a moment of unexpected play."
+}
