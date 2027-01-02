@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "dbf45ccb-3476-472e-bce8-29439c15a72a",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_dbf45ccb_video_1090.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "The ultimate power struggle for the ultimate prize: the left slipper. One cat wants the comfort, the other just wants to win. 🐾\n\n#catlife #felinefeud #caturday #catsoftiktok #petparent #domesticchaos",
+  "next_time": 1799658000,
+  "storage": "release",
+  "threads_caption": "The ultimate power struggle for the ultimate prize: the left slipper. One cat wants the comfort, the other just wants to win.\n\n🐾 #catlife",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "The ultimate power struggle for the ultimate prize: the left slipper. One cat wants the comfort, the other just wants to win. 🐾\n\n#catlife #felinefeud #caturday #catsoftiktok #petparent #domesticchaos"
+}
