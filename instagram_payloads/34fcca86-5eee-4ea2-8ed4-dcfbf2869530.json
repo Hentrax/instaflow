@@ -1,0 +1,22 @@
+{
+  "compte": "meowgineeredai",
+  "pub_id": "34fcca86-5eee-4ea2-8ed4-dcfbf2869530",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/meowgineeredai_34fcca86_video_1427.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Stole the red one. It didn't go as planned. 🏎️💨\n\n#GTA6 #GTAVI #GTA",
+  "next_time": 1799485200,
+  "storage": "release",
+  "threads_caption": "Stole the red one. It didn't go as planned.\n\n🏎️💨 #GTA6",
+  "schedule": {
+    "delay_hours": 7.0,
+    "quiet_hours": [
+      20,
+      10
+    ],
+    "timezone": ""
+  },
+  "publish_tiktok": true,
+  "publish_youtube": false,
+  "tiktok_text": "Stole the red one. It didn't go as planned. 🏎️💨\n\n#GTA6 #GTAVI #GTA"
+}
