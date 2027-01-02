@@ -1,0 +1,19 @@
+{
+  "compte": "ia_actus",
+  "pub_id": "e209e479-7758-46b2-b9aa-0db4b3638771",
+  "media_url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/ia_actus_e209e479_video_8702.mp4",
+  "media_type": "VIDEO",
+  "image_url": null,
+  "caption": "Grok 5, le nouveau modèle de SpaceXSI, progresse vite — mais son raisonnement devient moins lisible. 🧩\n\nSes calculs passent plusieurs fois dans les mêmes couches : le raisonnement se déplace dans des nombres internes, invisibles pour un humain. Au Royaume-Uni, l'institut de sécurité de l'IA constate que la surveillance du raisonnement écrit devient moins fiable, plus vite que prévu. SpaceXSI ne dit pas comment contrôler Grok 5. Il promet plus de détails dans sa fiche, et des garde-fous contre les usages offensifs en cybersécurité. Le modèle est pourtant fiable : 6 % d'hallucinations relevées par Artificial Analysis, l'un des taux les plus bas du marché. Grok 5 mène FrontierRSI, le test qui mesure la capacité à améliorer les modèles de langage : 83,4 sur 150, très loin devant Claude Opus 5.6. Pour les développeurs d'agents de code : 68 % des tâches de Terminal-Bench réussies, contre 25 % pour Grok 4.7, devant GPT-6.3 Astra et Gemini 4 Neon.\n\nSource : The Decoder\n\n#IA #Grok5 #SpaceX #LLM #Sécurité #IntelligenceArtificielle",
+  "next_time": 1799150400,
+  "storage": "release",
+  "threads_caption": "Grok 5, le nouveau modèle de SpaceXSI, progresse vite — mais son raisonnement devient moins lisible. 🧩\n\nSes calculs passent plusieurs fois dans les mêmes couches : le raisonnement se déplace dans des nombres internes, invisibles pour un humain. Au Royaume-Uni, l'institut de sécurité de l'IA constate que la surveillance du raisonnement écrit devient moins fiable, plus vite que prévu. SpaceXSI ne dit pas comment contrôler Grok 5.\n\nSource : The Decoder\n\n#IA",
+  "schedule": {
+    "delay_hours": 6.0,
+    "quiet_hours": [
+      20,
+      13
+    ],
+    "timezone": ""
+  }
+}
