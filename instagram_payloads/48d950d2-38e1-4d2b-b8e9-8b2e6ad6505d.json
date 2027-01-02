@@ -18,5 +18,35 @@
   },
   "publish_tiktok": true,
   "publish_youtube": false,
-  "tiktok_text": "A quiet afternoon in a village that seems to fold into itself. A single piece of paper offers a glimpse into the unknown, and the traveler finds herself briefly caught in the illusion."
+  "tiktok_text": "A quiet afternoon in a village that seems to fold into itself. A single piece of paper offers a glimpse into the unknown, and the traveler finds herself briefly caught in the illusion.",
+  "instagram_tried": true,
+  "instagram_media_id": "18192432985423994",
+  "done": {
+    "instagram": true,
+    "instagram_story": true,
+    "facebook": true,
+    "facebook_story": true,
+    "threads": true
+  },
+  "attempts": {},
+  "resume": {
+    "facebook": {
+      "url": "https://github.com/Hentrax/instaflow/releases/download/media-storage/miniature_48d950d2_video_415.mp4",
+      "video_id": "1872945060491042",
+      "finishing_at": 1798902230
+    },
+    "threads": {
+      "created_at": 1798902256,
+      "kind": "VIDEO",
+      "container_id": "18111707573360235"
+    }
+  },
+  "threads_media_id": "18086679533731941",
+  "buffer_posts": {
+    "tiktok": {
+      "post_id": "6b3912164ded4d9c91942cd5",
+      "status": "sending",
+      "creation_uncertain": false
+    }
+  }
 }
